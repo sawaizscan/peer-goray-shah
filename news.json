@@ -1,187 +1,217 @@
 {
-  "generated": "2026-11-28T12:38:43Z",
+  "generated": "2026-11-28T20:42:17Z",
   "world": [
     {
-      "title": "U.N. Warns Hunger Will Deepen In The Middle East As War, Fuel Costs And Aid Cuts Collide",
-      "desc": "The United Nations’ food agencies place Sudan, Yemen, South Sudan, Somalia and northern Nigeria at the highest level of concern.",
-      "source": "HuffPost",
-      "url": "https://www.huffpost.com/entry/ap-ml-un-hunger-report_n_6b09771ce4b084fa2e17d9ac",
-      "time": "2026-11-27T12:37:32",
-      "country": "Yemen",
-      "title_ur": "اقوام متحدہ نے خبردار کیا ہے کہ جنگ، ایندھن کے اخراجات اور امداد میں کٹوتی کے نتیجے میں مشرق وسطیٰ میں بھوک بڑھ جائے گی",
-      "desc_ur": "اقوام متحدہ کے فوڈ ایجنسیوں نے سوڈان، یمن، جنوبی سوڈان، صومالیہ اور شمالی نائیجیریا کو تشویش کی بلند ترین سطح پر رکھا ہے۔"
-    },
-    {
-      "title": "Israel strikes four Hamas depots in Gaza",
-      "desc": "The Israel Defense Forces stated on Friday that it struck four depots in Gaza that Hamas used to stash weapons and other related equipment.In an X post, the IDF said the operation was conducted by the...",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/11acdf5f66c3fbca",
-      "time": "2026-11-27T12:37:05",
-      "country": "Israel",
-      "title_ur": "اسرائیل نے غزہ میں حماس کے چار ڈپووں پر حملہ کیا۔",
-      "desc_ur": "اسرائیل کی دفاعی افواج نے جمعے کے روز بتایا کہ اس نے غزہ میں چار ڈپووں کو نشانہ بنایا جن میں حماس ہتھیار اور دیگر متعلقہ سازوسامان چھپانے کے لیے استعمال کرتی تھی۔ ایک X پوسٹ میں، IDF نے کہا کہ یہ کارروائی"
-    },
-    {
-      "title": "Kremlin urges Armenia to choose between EU and Moscow-led bloc",
-      "desc": "Russia has previously warned the former Soviet republic against joining the EU while remaining in the Moscow-led Eurasian Economic Union (EEU).",
-      "source": "Free Malaysia Today",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/11/27/kremlin-urges-armenia-to-choose-between-eu-and-moscow-led-bloc",
-      "time": "2026-11-27T12:37:00",
-      "country": "Russia",
-      "title_ur": "کریملن نے آرمینیا پر زور دیا کہ وہ یورپی یونین اور ماسکو کی قیادت والے بلاک میں سے کسی ایک کا انتخاب کرے۔",
-      "desc_ur": "روس اس سے قبل سابق سوویت جمہوریہ کو ماسکو کی زیر قیادت یوریشین اکنامک یونین (EEU) میں رہتے ہوئے یورپی یونین میں شامل ہونے کے خلاف خبردار کر چکا ہے۔"
-    },
-    {
-      "title": "In Fiery Video Of Chaos And Destruction, Iran State Media Warns Amazon, Microsoft And SpaceX: \"Repent\" Or Face Consequences",
-      "desc": "In Fiery Video Of Chaos And Destruction, Iran State Media Warns Amazon, Microsoft And SpaceX: \"Repent\" Or Face Consequences\n \nIran's state-sponsored Mehr News Agency marked Thanksgiving with an AI-generated video of drones blowing up the headquarters of Amazo…",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/0479fc4062b89338",
-      "time": "2026-11-27T12:36:31",
-      "country": "Iran",
-      "title_ur": "افراتفری اور تباہی کی آگ کی ویڈیو میں، ایران کے سرکاری میڈیا نے ایمیزون، مائیکروسافٹ اور اسپیس ایکس کو خبردار کیا: \"توبہ\" یا نتائج کا سامنا",
-      "desc_ur": "افراتفری اور تباہی کی آگ کی ویڈیو میں، ایران کے سرکاری میڈیا نے ایمیزون، مائیکروسافٹ اور اسپیس ایکس کو خبردار کیا: \"توبہ\" یا نتائج کا سامنا\n \nایران کی سرکاری سرپرستی میں چلنے والی مہر نیوز ایجنسی نے تھینکس گیونگ کو ایمیزو کے ہیڈ کوارٹر کو ڈرون سے اڑانے کی AI سے تیار کردہ ویڈیو کے ساتھ نشان زد کیا…"
-    },
-    {
-      "title": "Stockpiling Will Support Oil Prices in 2027, Energy Aspects Says",
-      "desc": "Depleted inventories are setting the stage for a major stockpiling push next year, which will support oil prices despite an expected market surplus, Energy Aspect’s founder and director Amrita Sen told Bloomberg TV in an interview on Friday. China will lead t…",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Stockpiling-Will-Support-Oil-Prices-in-2027-Energy-Aspects-Says.html",
-      "time": "2026-11-27T12:30:00",
-      "country": "China",
-      "title_ur": "توانائی کے پہلوؤں کا کہنا ہے کہ ذخیرہ اندوزی 2027 میں تیل کی قیمتوں کو سہارا دے گی۔",
-      "desc_ur": "انرجی اسپیکٹ کی بانی اور ڈائریکٹر امریتا سین نے جمعہ کو ایک انٹرویو میں بلومبرگ ٹی وی کو بتایا کہ ختم ہونے والی انوینٹریز اگلے سال ایک بڑے ذخیرہ اندوزی کے لیے مرحلہ طے کر رہی ہیں، جو کہ متوقع مارکیٹ سرپلس کے باوجود تیل کی قیمتوں کو سہارا دے گی۔ چین قیادت کرے گا…"
-    },
-    {
-      "title": "Baghdad Moves to Seize Control of Kurdish Oil and Borders",
-      "desc": "Politics, Geopolitics & Conflict Baghdad has ordered a federal takeover of Kurdish oil exports, border crossings and the oilfields under Kurdish security control, and Iraq's Federal Supreme Court has ruled that borders, customs and oversight of oil exports be…",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Energy-General/Baghdad-Moves-to-Seize-Control-of-Kurdish-Oil-and-Borders.html",
-      "time": "2026-11-27T12:30:00",
-      "country": "Iraq",
-      "title_ur": "بغداد نے کرد تیل اور سرحدوں پر کنٹرول حاصل کرنے کے لیے پیش قدمی کی۔",
-      "desc_ur": "سیاست، جغرافیائی سیاست اور تنازعات بغداد نے کردوں کے تیل کی برآمدات، سرحدی گزرگاہوں اور کرد سیکیورٹی کنٹرول کے تحت آئل فیلڈز کو وفاقی قبضے میں لینے کا حکم دیا ہے، اور عراق کی وفاقی سپریم کورٹ نے فیصلہ دیا ہے کہ تیل کی برآمدات کی سرحدیں، کسٹم اور نگرانی…"
-    },
-    {
-      "title": "Influencers behaving badly: Andy Burnham’s social media strategy offers reach, but at what cost?",
-      "desc": "UK prime minister feels heat over social media strategy after influencer’s viral video meme featuring lewd lyrics",
-      "source": "The Irish Times",
-      "url": "https://www.irishtimes.com/world/uk/2026/11/27/influencers-behaving-badly-andy-burnhams-social-media-strategy-offers-reach-but-at-what-cost/",
-      "time": "2026-11-27T12:28:18",
-      "country": "UK",
-      "title_ur": "اثر انداز کرنے والے برا سلوک کر رہے ہیں: اینڈی برنہم کی سوشل میڈیا حکمت عملی رسائی کی پیشکش کرتی ہے، لیکن کس قیمت پر؟",
-      "desc_ur": "برطانیہ کے وزیر اعظم سوشل میڈیا کی حکمت عملی پر اثر انداز ہونے والے کے وائرل ویڈیو میم کے بعد گرمی محسوس کر رہے ہیں جس میں فحش دھنیں ہیں"
-    },
-    {
-      "title": "Trump backs Iraqi PM's crackdown on oil smuggling, risking clash with Iran allies",
-      "desc": "Iraqi Prime Minister Ali al-Zaidi is working to consolidate Baghdad's control over oil exports and armed groups. Tensions are rising with Kurdish authorities amid these centralizing efforts, which have sparked protests. The Iraqi government has shut two borde…",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/trump-backs-iraqi-pms-crackdown-on-oil-smuggling-risking-clash-with-iran-allies/articleshow/136221197.cms",
-      "time": "2026-11-27T12:21:49",
-      "country": "Iran",
-      "title_ur": "ٹرمپ نے تیل کی اسمگلنگ کے خلاف عراقی وزیر اعظم کے کریک ڈاؤن کی حمایت کی، ایران کے اتحادیوں کے ساتھ تصادم کا خطرہ",
-      "desc_ur": "عراقی وزیر اعظم علی الزیدی تیل کی برآمدات اور مسلح گروپوں پر بغداد کے کنٹرول کو مستحکم کرنے کے لیے کام کر رہے ہیں۔ مرکزیت کی ان کوششوں کے درمیان کرد حکام کے ساتھ تناؤ بڑھ رہا ہے، جس نے مظاہروں کو جنم دیا ہے۔ عراقی حکومت نے دو بارڈر بند کر دیے ہیں۔"
-    },
-    {
-      "title": "Vance and Rubio learn the price of loyalty to Trump",
-      "desc": "JD Vance and Marco Rubio are the Republicans most likely to run to succeed President Trump. But the past few weeks have shown how saddled each would be by decisions he made against their advice.\nWhy it matters: Trump's unpopularity cost Republicans their cong…",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/df7a8af1f1c443fb",
-      "time": "2026-11-27T12:21:24",
-      "country": "US",
-      "title_ur": "وانس اور روبیو ٹرمپ کے ساتھ وفاداری کی قیمت سیکھتے ہیں۔",
-      "desc_ur": "جے ڈی وینس اور مارکو روبیو ایسے ریپبلکن ہیں جو صدر ٹرمپ کی جانشینی کے لیے انتخاب لڑ سکتے ہیں۔ لیکن پچھلے چند ہفتوں نے یہ ظاہر کیا ہے کہ ہر ایک ان کے مشورے کے خلاف کیے گئے فیصلوں سے کتنا متاثر ہوگا۔\nیہ کیوں اہمیت رکھتا ہے: ٹرمپ کی غیر مقبولیت نے ریپبلکنز کو ان کی کانگریس کو نقصان پہنچایا…"
-    },
-    {
-      "title": "Now hackers breach US Air Force most important online database... and military didn't even realize until they did routine maintenance",
-      "desc": "Reuters reported Friday that the breach of the Air Force's Cloud One software wasn't even discovered until routine maintenance was performed.",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16326671/Now-hackers-breach-US-Air-Force-important-online-database-military-didnt-realize-did-routine-maintenance.html",
-      "time": "2026-11-27T12:18:04",
-      "country": "US",
-      "title_ur": "اب ہیکرز امریکی فضائیہ کے سب سے اہم آن لائن ڈیٹا بیس کی خلاف ورزی کرتے ہیں... اور فوج کو اس وقت تک احساس نہیں ہوا جب تک کہ وہ معمول کی دیکھ بھال نہ کر لیں۔",
-      "desc_ur": "رائٹرز نے جمعہ کو اطلاع دی کہ ایئر فورس کے کلاؤڈ ون سافٹ ویئر کی خلاف ورزی اس وقت تک دریافت نہیں کی گئی جب تک کہ معمول کی دیکھ بھال نہ کی جائے۔"
-    },
-    {
-      "title": "Liberals blame Israel's crimes in Gaza on the rise of religion and Kahanism. This military expert has another take",
-      "desc": "Military sociologist Yagil Levy explains how the pursuit of revenge, the campaign to free the hostages and faith in military technology enabled a devastating war that met with remarkably little domestic opposition",
+      "title": "Lebanese prime minister says proposal underway to have UN peacekeepers stay on",
+      "desc": "France is preparing a UN resolution to let the UNIFIL peacekeepers continue some tasks during a drawdown, the Prime Minister Nawaf Salam told AP. The plan comes as Israel and Lebanon prepare to resume stalled talks",
       "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-security/2026-11-27/ty-article-magazine/.highlight/the-great-sin-of-the-israeli-left-how-liberals-enabled-the-gaza-war/000001a2-12c1-dbd9-abeb-fef347530000",
-      "time": "2026-11-27T12:15:59",
+      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-11-27/ty-article/lebanese-prime-minister-says-proposal-underway-to-have-un-peacekeepers-stay-on/000001a2-1e30-d402-a5b3-9f7eada60000",
+      "time": "2026-11-27T20:41:30",
       "country": "Israel",
-      "title_ur": "لبرل غزہ میں اسرائیل کے جرائم کو مذہب اور کاہانیت کے عروج پر ٹھہراتے ہیں۔ اس فوجی ماہر کا ایک اور طریقہ ہے۔",
-      "desc_ur": "فوجی ماہر سماجیات یگل لیوی بتاتے ہیں کہ کس طرح بدلہ لینے کی کوشش، یرغمالیوں کو آزاد کرنے کی مہم اور فوجی ٹیکنالوجی پر یقین نے ایک تباہ کن جنگ کو فعال بنایا جس میں بہت کم گھریلو مخالفت کا سامنا کرنا پڑا۔"
+      "title_ur": "لبنانی وزیر اعظم کا کہنا ہے کہ اقوام متحدہ کے امن دستوں کو برقرار رکھنے کی تجویز زیر غور ہے۔",
+      "desc_ur": "وزیر اعظم نواف سلام نے اے پی کو بتایا کہ فرانس اقوام متحدہ کی ایک قرارداد تیار کر رہا ہے تاکہ UNIFIL کے امن فوجیوں کو انخلا کے دوران کچھ کام جاری رکھے۔ یہ منصوبہ ایسے وقت میں سامنے آیا ہے جب اسرائیل اور لبنان تعطل کا شکار مذاکرات دوبارہ شروع کرنے کی تیاری کر رہے ہیں۔"
     },
     {
-      "title": "Trump Weighs-in on Veto Power, Nvidia, Iran War and Putin",
-      "desc": "While making calls to U.S. troops for Thanksgiving, President Donald Trump addressed a number of issues, including how he plans to work with a Democrat-controlled congress, what he expects from AI chipmaker Nvidia’s future now that Jensen Huang has been reins…",
-      "source": "TODAY",
-      "url": "https://www.today.com/video/trump-weighs-in-on-veto-power-nvidia-iran-war-and-putin-274257989639",
-      "time": "2026-11-27T12:15:08",
+      "title": "Iran threatens action in air and at sea as it vows to break US blockade",
+      "desc": "Senior Iranian officials threaten military action and vow to break the US naval blockade while ruling out the reopening of the Strait of Hormuz.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/437282",
+      "time": "2026-11-27T20:32:25",
       "country": "Iran",
-      "title_ur": "ٹرمپ ویٹو پاور، نیوڈیا، ایران جنگ اور پوتن پر وزن رکھتے ہیں۔",
-      "desc_ur": "تھینکس گیونگ کے لیے امریکی فوجیوں کو کال کرتے ہوئے، صدر ڈونلڈ ٹرمپ نے کئی مسائل پر توجہ دی، بشمول وہ ڈیموکریٹ کے زیر کنٹرول کانگریس کے ساتھ کیسے کام کرنے کا ارادہ رکھتے ہیں، وہ AI چپ میکر Nvidia کے مستقبل سے کیا توقع رکھتے ہیں جب کہ Jensen Huang کو لگام دی گئی ہے…"
+      "title_ur": "ایران نے امریکی ناکہ بندی توڑنے کا عزم کرتے ہوئے ہوائی اور سمندری کارروائی کی دھمکی دی ہے۔",
+      "desc_ur": "اعلی ایرانی حکام نے فوجی کارروائی کی دھمکی دی اور آبنائے ہرمز کو دوبارہ کھولنے کو مسترد کرتے ہوئے امریکی بحری ناکہ بندی کو توڑنے کا عزم کیا۔"
     },
     {
-      "title": "European football violence causes concern with far-right claim in UEFA game",
-      "desc": "Claims of Nazi salutes at UEFA Europa League game in Marseille headline night of further violence in European football.",
+      "title": "Zelensky’s Libya attack, Merz freezes battle in Brussels, the USAID propaganda machine exposed: RT’s top stories of the week",
+      "desc": "RT’s top stories of the last seven days included Vladimir Zelensky’s attacks in Africa and the Baltic Sea and the exposure of the USAID/Soros/big tech propaganda machine",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/649427-rt-top-stories-zelensky-eu-usaid/",
+      "time": "2026-11-27T20:31:46",
+      "country": "US",
+      "title_ur": "زیلنسکی کا لیبیا پر حملہ، مرز نے برسلز میں جنگ کو منجمد کر دیا، یو ایس ایڈ کی پروپیگنڈہ مشین بے نقاب: RT کی ہفتے کی اہم کہانیاں",
+      "desc_ur": "RT کی گزشتہ سات دنوں کی سرفہرست کہانیوں میں ولادیمیر زیلنسکی کے افریقہ اور بحیرہ بالٹک میں حملے اور USAID/Soros/بگ ٹیک پروپیگنڈا مشین کی نمائش شامل تھی۔"
+    },
+    {
+      "title": "US Ends Support for Kurdish Peshmerga Forces, Leaving America’s Ally Dependent on Baghdad",
+      "desc": "The United States has ended direct financial support for the Kurdish Peshmerga forces, and the Kurdistan Regional Government (KRG) is asking Baghdad to pay its fighters.\nThe post US Ends Support for Kurdish Peshmerga Forces, Leaving America’s Ally Dependent o…",
+      "source": "Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/11/us-ends-support-kurdish-peshmerga-forces-leaving-americas/",
+      "time": "2026-11-27T20:20:38",
+      "country": "Iraq",
+      "title_ur": "امریکہ نے بغداد پر امریکہ کے اتحادی کو چھوڑ کر کرد پیشمرگا فورسز کی حمایت ختم کردی",
+      "desc_ur": "امریکہ نے کرد پیشمرگا فورسز کی براہ راست مالی امداد ختم کر دی ہے، اور کردستان کی علاقائی حکومت (KRG) بغداد سے اپنے جنگجوؤں کو ادائیگی کرنے کو کہہ رہی ہے۔\nThe post امریکا نے کرد پیشمرگا فورسز کی حمایت ختم کردی، امریکا کا اتحادی چھوڑ کر…"
+    },
+    {
+      "title": "Meet the Israeli-born Vedic practitioner who spent twelve years in a gurukul and now carries that discipline into bodybuilding",
+      "desc": "Tamal Krishna Kripa Das, or Tamal Rizhavski, embodies a unique blend of bodybuilding and spirituality. Relocating from Israel to India at the age of 10 for Vedic education, he embarked on a transformative journey. Completing his studies at a gurukul left him …",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/life-style/people/meet-the-israeli-born-vedic-practitioner-who-spent-twelve-years-in-a-gurukul-and-now-carries-that-discipline-into-bodybuilding/articleshow/136232896.cms",
+      "time": "2026-11-27T20:13:14",
+      "country": "Israel",
+      "title_ur": "اسرائیلی نژاد ویدک پریکٹیشنر سے ملو جس نے بارہ سال گروکل میں گزارے اور اب اس نظم کو باڈی بلڈنگ میں لے جاتا ہے۔",
+      "desc_ur": "تمل کرشنا کرپا داس، یا تمل رضواوسکی، باڈی بلڈنگ اور روحانیت کا ایک انوکھا امتزاج ہے۔ ویدک تعلیم کے لیے 10 سال کی عمر میں اسرائیل سے ہندوستان منتقل ہو کر، اس نے ایک تبدیلی کا سفر شروع کیا۔ ایک گروکل میں اپنی تعلیم مکمل کرنے نے اسے چھوڑ دیا…"
+    },
+    {
+      "title": "NBC Won’t Air Ad Opposing US Military Aid to Israel Again After Backlash",
+      "desc": "The network says it is reviewing its approval process after airing the IMEU Policy Project spot during “Saturday Night Live” this week\nThe post NBC Won’t Air Ad Opposing US Military Aid to Israel Again After Backlash appeared first on TheWrap.",
+      "source": "TheWrap",
+      "url": "https://www.thewrap.com/culture-lifestyle/culture/nbc-snl-israel-ad-review-backlash/",
+      "time": "2026-11-27T20:12:00",
+      "country": "Israel",
+      "title_ur": "این بی سی ردعمل کے بعد دوبارہ اسرائیل کو امریکی فوجی امداد کی مخالفت کرنے والا اشتہار نشر نہیں کرے گا۔",
+      "desc_ur": "نیٹ ورک کا کہنا ہے کہ وہ اس ہفتے \"سیٹر ڈے نائٹ لائیو\" کے دوران IMEU پالیسی پروجیکٹ کی جگہ نشر کرنے کے بعد اپنی منظوری کے عمل کا جائزہ لے رہا ہے۔\nThe post این بی سی ردعمل کے بعد دوبارہ اسرائیل کو امریکی فوجی امداد کی مخالفت کرنے والا اشتہار نشر نہیں کرے گا appeared first on TheWrap."
+    },
+    {
+      "title": "‘An advocate for Russia’: Kushner’s Putin comments spark outrage in Europe",
+      "desc": "A lawmaker in Kyiv called for the U.S. president's son-in-law to be replaced as peace envoy, while a German MEP said he is repeating \"pure Kremlin propaganda.\"",
+      "source": "POLITICO.eu",
+      "url": "https://www.politico.eu/article/an-advocate-for-russia-jared-kushner-vladimir-putin-comments-spark-outrage-europe/",
+      "time": "2026-11-27T20:10:58",
+      "country": "Russia",
+      "title_ur": "'روس کے لیے ایک وکیل': کشنر کے پوتن کے تبصروں نے یورپ میں غم و غصے کو جنم دیا۔",
+      "desc_ur": "کیف میں ایک قانون ساز نے امریکی صدر کے داماد کو امن ایلچی کے طور پر تبدیل کرنے کا مطالبہ کیا، جب کہ ایک جرمن ایم ای پی نے کہا کہ وہ \"خالص کریملن پروپیگنڈا\" کو دہرا رہے ہیں۔"
+    },
+    {
+      "title": "Will The Blue Wave Be Followed By A Green Wave?",
+      "desc": "Buoyed by the Democrats’ sweeping victories in the midterms, climate alarmists are hoping the U.S. will soon return to “climate collectivism.”",
+      "source": "The Daily Caller",
+      "url": "https://dailycaller.com/2026/11/27/opinion-democrats-midterms-green-wave-bonner-cohen/",
+      "time": "2026-11-27T20:08:29",
+      "country": "International",
+      "title_ur": "کیا نیلی لہر کے بعد سبز لہر ہوگی؟",
+      "desc_ur": "وسط مدتی انتخابات میں ڈیموکریٹس کی شاندار فتوحات سے خوش ہو کر، موسمیاتی خطرے سے دوچار افراد امید کر رہے ہیں کہ امریکہ جلد ہی \"موسمیاتی اجتماعیت\" کی طرف لوٹ آئے گا۔"
+    },
+    {
+      "title": "Boy went to hospital with stomach pain — doctors found a ‘fetal skeleton’ growing inside his belly",
+      "desc": "Talk about a stomach-turning surprise.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/11/27/health/doctors-find-fetal-skeleton-growing-inside-boys-belly/",
+      "time": "2026-11-27T20:03:38",
+      "country": "International",
+      "title_ur": "لڑکا پیٹ میں درد کے ساتھ ہسپتال گیا - ڈاکٹروں کو اس کے پیٹ کے اندر ایک 'جنین کا کنکال' بڑھتا ہوا پایا",
+      "desc_ur": "پیٹ پھیرنے والے حیرت کے بارے میں بات کریں۔"
+    },
+    {
+      "title": "Is Iraq facing renewed instability?",
+      "desc": "PM asserts state control over resources in semi-autonomous Kurdish region",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/sports/2026/11/27/european-football-violence-fuels-concern-as-marseille-far-right-claim-made",
-      "time": "2026-11-27T12:12:56",
-      "country": "US",
-      "title_ur": "یوروپی فٹ بال تشدد UEFA گیم میں انتہائی دائیں بازو کے دعوے کے ساتھ تشویش کا باعث ہے۔",
-      "desc_ur": "مارسیل میں یو ای ایف اے یوروپا لیگ کے کھیل میں نازی سلامی کے دعوے یورپی فٹ بال میں مزید تشدد کی سرخی والی رات۔"
+      "url": "https://www.aljazeera.com/video/inside-story/2026/11/27/is-iraq-facing-renewed-instability",
+      "time": "2026-11-27T19:56:35",
+      "country": "Iraq",
+      "title_ur": "کیا عراق کو دوبارہ عدم استحکام کا سامنا ہے؟",
+      "desc_ur": "وزیر اعظم نے نیم خودمختار کرد علاقے میں وسائل پر ریاستی کنٹرول پر زور دیا۔"
     },
     {
-      "title": "Spanish PM in bid to beat the right ahead of key poll",
-      "desc": "Spain's Socialist Prime Minister Pedro Sanchez is making a final push to overcome the odds on the last day of campaigning for an election this weekend expected to deliver a victory for conservatives and the far right.",
-      "source": "RTE",
-      "url": "https://www.rte.ie/news/2026/1127/1600889-sanchez-spain-elections/",
-      "time": "2026-11-27T12:10:14",
-      "country": "US",
-      "title_ur": "کلیدی رائے شماری سے قبل ہسپانوی وزیر اعظم کو ہرانے کی کوشش",
-      "desc_ur": "اسپین کے سوشلسٹ وزیر اعظم پیڈرو سانچیز اس ہفتے کے آخر میں ہونے والے انتخابات کے لیے مہم کے آخری دن مشکلات پر قابو پانے کے لیے ایک حتمی کوشش کر رہے ہیں جس سے قدامت پسندوں اور انتہائی دائیں بازو کی جیت کی توقع ہے۔"
+      "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike",
+      "desc": "Four of Khalil al-Hayya's other sons were previously killed by Israeli forces, according to the Palestinian group.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike",
+      "time": "2026-11-27T19:53:25",
+      "country": "Israel",
+      "title_ur": "اسرائیل نے غزہ میں حماس کے سربراہ الحیا کے بیٹے کے حملے میں چار افراد کو ہلاک کر دیا۔",
+      "desc_ur": "فلسطینی گروپ کے مطابق، خلیل الحیا کے دیگر چار بیٹوں کو اس سے قبل اسرائیلی فورسز نے ہلاک کر دیا تھا۔"
     },
     {
-      "title": "NAA dan Zink Kurangkan Gugur Buah",
-      "desc": "Pengenalan Gugur buah (fruit drop) ialah salah satu masalah utama dalam pengeluaran sitrus kerana buah",
-      "source": "Fazlisyam.com",
-      "url": "https://fazlisyam.com/naa-dan-zink-kurangkan-gugur-buah/",
-      "time": "2026-11-27T12:09:00",
-      "country": "US",
-      "title_ur": "NAA dan Zink Kurangkan Gugur Buah",
-      "desc_ur": "Pengenalan Gugur buah (Fruit drop) ialah salah satu masalaah utama dalam pengeluaran sitrus kerana buah"
+      "title": "NBC pulls ‘anti-Israel’ ad after backlash for airing on ‘Saturday Night Live’",
+      "desc": "NBC is pulling a controversial anti-Israel ad that aired during a “Saturday Night Live” Thanksgiving special after facing heated backlash online, The Post has learned. A source familiar with the matter told The Post on Friday that senior management was not aw…",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/11/27/media/nbc-pulls-anti-israel-ad-after-backlash-for-airing-on-saturday-night-live/",
+      "time": "2026-11-27T19:45:46",
+      "country": "Israel",
+      "title_ur": "این بی سی نے 'سیٹر ڈے نائٹ لائیو' پر نشر ہونے پر ردعمل کے بعد 'اسرائیل مخالف' اشتہار کھینچ لیا",
+      "desc_ur": "این بی سی ایک متنازعہ اسرائیل مخالف اشتہار کھینچ رہا ہے جو آن لائن شدید ردعمل کا سامنا کرنے کے بعد \"سیٹر ڈے نائٹ لائیو\" تھینکس گیونگ اسپیشل کے دوران نشر کیا گیا تھا، پوسٹ نے سیکھا ہے۔ اس معاملے سے واقف ایک ذریعہ نے جمعہ کے روز دی پوسٹ کو بتایا کہ سینئر انتظامیہ نہیں تھی…"
+    },
+    {
+      "title": "Iranian Analyst Accuses Ukraine of ‘False Flag’ Attack on Kuwait",
+      "desc": "University of Tehran professor Mohammad Marandi, a former adviser to Ukraine’s nuclear negotiations team, on Thursday floated a conspiracy theory that the Iranian drone attack on a Kuwaiti military installation that killed two Italian nationals could have bee…",
+      "source": "Breitbart News",
+      "url": "https://www.breitbart.com/middle-east/2026/11/27/iranian-analyst-accuses-ukraine-of-false-flag-attack-on-kuwait/",
+      "time": "2026-11-27T19:43:32",
+      "country": "Iran",
+      "title_ur": "ایرانی تجزیہ کار نے یوکرین پر کویت پر 'فالس فلیگ' حملے کا الزام لگایا ہے۔",
+      "desc_ur": "تہران یونیورسٹی کے پروفیسر محمد مراندی، جو کہ یوکرین کی جوہری مذاکراتی ٹیم کے سابق مشیر ہیں، نے جمعرات کو ایک سازشی تھیوری پیش کی کہ کویتی فوجی تنصیب پر ایرانی ڈرون حملہ جس میں دو اطالوی شہری ہلاک ہوئے تھے، مکھی ہو سکتی ہے۔"
+    },
+    {
+      "title": "Costa Rica bars UN special rapporteur on Palestinian territories from entering country over ‘links to terrorist acts’ | CNN",
+      "desc": "Costa Rica has denied entry to Francesca Albanese, UN special rapporteur on human rights in Palestinian territories, citing national security concerns after she was subject to an “international alert over links to terrorist acts.”",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/11/27/americas/costa-rica-francesca-albanese-un-palestinians-intl-latam",
+      "time": "2026-11-27T19:41:32",
+      "country": "Europe",
+      "title_ur": "کوسٹاریکا نے فلسطینی علاقوں سے متعلق اقوام متحدہ کے خصوصی نمائندے کو 'دہشت گردانہ کارروائیوں سے روابط' کے الزام میں ملک میں داخل ہونے سے روک دیا سی این این",
+      "desc_ur": "کوسٹا ریکا نے فلسطینی علاقوں میں انسانی حقوق سے متعلق اقوام متحدہ کی خصوصی نمائندہ فرانسسکا البانیس کو قومی سلامتی کے خدشات کا حوالہ دیتے ہوئے داخلے سے انکار کر دیا ہے جب وہ \"دہشت گردانہ کارروائیوں سے روابط پر بین الاقوامی الرٹ\" کا شکار تھیں۔"
+    },
+    {
+      "title": "No place to walk: Digging begins on road along Marine Drive for laying cables to augment south Mumbai’s power supply infrastructure",
+      "desc": "Digging on Marine Drive begins to lay Tata Power 220-kV underground cables from Mahalaxmi to Backbay; 450m N S Road stretch under excavation Nov 19–Dec 18.",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/no-place-to-walk-digging-begins-on-road-along-marine-drive-for-laying-cables-to-augment-south-mumbais-power-supply-infrastructure/articleshow/136230164.cms",
+      "time": "2026-11-27T19:39:00",
+      "country": "International",
+      "title_ur": "چلنے کی جگہ نہیں: جنوبی ممبئی کے بجلی کی فراہمی کے بنیادی ڈھانچے کو بڑھانے کے لیے کیبل بچھانے کے لیے میرین ڈرائیو کے ساتھ سڑک پر کھدائی شروع",
+      "desc_ur": "میرین ڈرائیو پر کھدائی کا کام مہالکشمی سے بیک بے تک ٹاٹا پاور 220-kV کی زیر زمین کیبل بچھانے کا کام شروع ہو گیا ہے۔ 19 نومبر تا 18 دسمبر تک کھدائی کے تحت 450m N S روڈ کا حصہ۔"
     }
   ],
   "pakistan": [
     {
-      "title": "Pakistan to host high-level meeting of Makkah trilateral alliance",
-      "desc": "Pakistan is set to host a two-day meeting of the trilateral Makkah Defence Alliance starting on Friday. The meeting will focus on the conflict involving Yemen's Houthi militia and security measures for Saudi Arabia. Ministers from Pakistan, Saudi Arabia, and …",
+      "title": "U.S. Says Military Disabled Ship That Tried To Speed Past Blockade On Iranian Ports",
+      "desc": "The Trump administration has been weighing options on how to proceed in the long-simmering conflict with Iran.",
+      "source": "HuffPost",
+      "url": "https://www.huffpost.com/entry/us-says-military-disabled-ship-that-tried-to-speed-past-blockade-on-iranian-ports_n_6b09e23ce4b084fa2e182ef4",
+      "time": "2026-11-27T20:09:01",
+      "country": "Pakistan",
+      "title_ur": "امریکہ کا کہنا ہے کہ فوجی ناکارہ جہاز جس نے ایرانی بندرگاہوں پر ماضی کی ناکہ بندی کو تیز کرنے کی کوشش کی تھی",
+      "desc_ur": "ٹرمپ انتظامیہ ایران کے ساتھ طویل عرصے سے ابلتے ہوئے تنازعہ میں آگے بڑھنے کے طریقوں پر غور کر رہی ہے۔"
+    },
+    {
+      "title": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day - Fox News",
+      "desc": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving DayFox News US military says it disabled another ship that tried to breach naval blockade on Iranian portsAP News US disables ship trying to leave Iran, as Tehran vows t…",
+      "source": "Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186886715",
+      "time": "2026-11-27T19:53:11",
+      "country": "Pakistan",
+      "title_ur": "امریکی فوج نے تھینکس گیونگ ڈے پر ایران کی ناکہ بندی سے پھسلنے کی کوشش کرنے والے ٹینکر جہاز کو ناکارہ بنا دیا – فاکس نیوز",
+      "desc_ur": "امریکی فوج نے تھینکس گیونگ ڈے فاکس نیوز پر ایران کی ناکہ بندی سے پھسلنے کی کوشش کرنے والے ٹینکر جہاز کو ناکارہ کردیا امریکی فوج کا کہنا ہے کہ اس نے ایک اور جہاز کو ناکارہ کردیا جس نے ایرانی بندرگاہوں پر بحری ناکہ بندی کی خلاف ورزی کرنے کی کوشش کی"
+    },
+    {
+      "title": "Turkey: Mecca partners agreed on new member principles",
+      "desc": "Turkish Foreign Minister Hakan Fidan shared in a statement on Friday that Turkey, Pakistan, and Saudi Arabia, which are all part of the Mecca defense pact, agreed on some principles for admitting new ...",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/b87aad68f55cbf3e",
+      "time": "2026-11-27T19:26:32",
+      "country": "Pakistan",
+      "title_ur": "ترکی: مکہ کے شراکت داروں نے نئے رکن اصولوں پر اتفاق کیا۔",
+      "desc_ur": "ترکی کے وزیر خارجہ ہاکان فیدان نے جمعہ کے روز ایک بیان میں کہا کہ ترکی، پاکستان اور سعودی عرب، جو کہ مکہ دفاعی معاہدے کا حصہ ہیں، نے کچھ اصولوں پر اتفاق کیا ہے۔"
+    },
+    {
+      "title": "pypsx 2.9.0",
+      "desc": "Pakistan Stock Exchange (PSX) Trading SDK for Paper Trading and Backtesting",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/pypsx/2.9.0/",
+      "time": "2026-11-27T19:12:37",
+      "country": "Pakistan",
+      "title_ur": "pypsx 2.9.0",
+      "desc_ur": "پاکستان اسٹاک ایکسچینج (PSX) ٹریڈنگ SDK برائے پیپر ٹریڈنگ اور بیک ٹیسٹنگ"
+    },
+    {
+      "title": "Turkey, Pakistan, Saudi Arabia agree principles for new Mecca alliance members",
+      "desc": "\"We held discussions on what kind of a roadmap should be followed for other countries wanting to become members... We took decisions on some principles. In short, everything is going very well,\" Turkish Foreign Minster Hakan Fidan said after the talks, which …",
       "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/news/defence/pakistan-to-host-high-level-meeting-of-makkah-trilateral-alliance/articleshow/136222200.cms",
-      "time": "2026-11-27T12:24:14",
+      "url": "https://m.economictimes.com/news/defence/turkey-pakistan-saudi-arabia-agree-principles-for-new-mecca-alliance-members/articleshow/136232128.cms",
+      "time": "2026-11-27T18:53:02",
       "country": "Pakistan",
-      "title_ur": "پاکستان مکہ مکرمہ سہ فریقی اتحاد کے اعلیٰ سطحی اجلاس کی میزبانی کرے گا۔",
-      "desc_ur": "پاکستان جمعہ سے شروع ہونے والے سہ فریقی مکہ دفاعی اتحاد کے دو روزہ اجلاس کی میزبانی کرنے والا ہے۔ اجلاس میں یمن کی حوثی ملیشیا کے تنازع اور سعودی عرب کے لیے حفاظتی اقدامات پر توجہ مرکوز کی جائے گی۔ پاکستان، سعودی عرب اور…"
+      "title_ur": "ترکی، پاکستان اور سعودی عرب نے مکہ اتحاد کے نئے ارکان کے لیے اصولوں پر اتفاق کیا ہے۔",
+      "desc_ur": "ترکی کے وزیر خارجہ ہاکان فیدان نے بات چیت کے بعد کہا، \"ہم نے اس بات پر بات چیت کی کہ دوسرے ممالک جو رکن بننے کے خواہشمند ہیں، ان کے لیے کس قسم کے روڈ میپ پر عمل کیا جانا چاہیے... ہم نے کچھ اصولوں پر فیصلے کیے، مختصر یہ کہ سب کچھ ٹھیک چل رہا ہے،\" ترک وزیر خارجہ ہاکان فیدان نے بات چیت کے بعد کہا، جس نے…"
     },
     {
-      "title": "Death toll in Pakistan building collapse rises to 8",
-      "desc": "An emergency services official said three bodies and 14 injured people were retrieved on Wednesday, while five more bodies had been recovered over the past two days.",
-      "source": "Free Malaysia Today",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/11/27/death-toll-in-pakistan-building-collapse-rises-to-8",
-      "time": "2026-11-27T12:13:09",
+      "title": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day",
+      "desc": "CENTCOM video shows a U.S. strike disabling a commercial vessel in the Gulf of Oman after it tried to evade the naval blockade of all Iranian ports.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/us-military-disables-tanker-ship-attempting-slip-through-iran-blockade-thanksgiving-day",
+      "time": "2026-11-27T18:48:07",
       "country": "Pakistan",
-      "title_ur": "پاکستان میں عمارت گرنے سے مرنے والوں کی تعداد 8 ہو گئی۔",
-      "desc_ur": "ہنگامی خدمات کے ایک اہلکار نے بتایا کہ بدھ کو تین لاشیں اور 14 زخمی افراد کو بازیافت کیا گیا، جب کہ گزشتہ دو دنوں میں مزید پانچ لاشیں نکالی گئی ہیں۔"
-    },
-    {
-      "title": "Trump backs Iraqi leader's efforts to assert more state authority",
-      "desc": "\"We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state,\" Trump said in a Truth Social post on Friday (N…",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/trump-backs-iraqi-leader-ali-al-zaidi-state-authority-6587671",
-      "time": "2026-11-27T12:07:39",
-      "country": "Pakistan",
-      "title_ur": "ٹرمپ نے عراقی رہنما کی مزید ریاستی اتھارٹی پر زور دینے کی کوششوں کی حمایت کی۔",
-      "desc_ur": "ٹرمپ نے جمعہ کو ایک سچائی سوشل پوسٹ میں کہا، \"ہم عراقی وزیر اعظم علی الزیدی کی عراق بھر میں ریاستی عملداری کو یقینی بنانے، عراقی تیل کی اسمگلنگ کو روکنے، بدعنوانی کے خاتمے، اور تمام ہتھیاروں کو ریاست کے خصوصی کنٹرول میں لانے کی کوششوں کی حمایت کرتے ہیں۔\""
+      "title_ur": "امریکی فوج نے تھینکس گیونگ ڈے پر ایران کی ناکہ بندی سے پھسلنے کی کوشش کرنے والے ٹینکر جہاز کو ناکارہ بنا دیا۔",
+      "desc_ur": "CENTCOM ویڈیو میں دکھایا گیا ہے کہ امریکی حملہ خلیج عمان میں ایک تجارتی جہاز کو غیر فعال کر رہا ہے جب اس نے تمام ایرانی بندرگاہوں کی بحری ناکہ بندی سے بچنے کی کوشش کی۔"
     }
   ],
   "business": {
@@ -194,18 +224,9 @@
     "city_ur": "لاہور",
     "forecast": [
       {
-        "date": "2026-11-28",
-        "day": "ہفتہ",
-        "high": 24,
-        "low": 12,
-        "condition": "Clear",
-        "condition_ur": "صاف",
-        "precip": 0
-      },
-      {
         "date": "2026-11-29",
         "day": "اتوار",
-        "high": 23,
+        "high": 24,
         "low": 12,
         "condition": "Partly Cloudy",
         "condition_ur": "جزوی ابر آلود",
@@ -224,7 +245,7 @@
         "date": "2026-12-01",
         "day": "منگل",
         "high": 23,
-        "low": 12,
+        "low": 13,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
         "precip": 0
@@ -233,7 +254,7 @@
         "date": "2026-12-02",
         "day": "بدھ",
         "high": 22,
-        "low": 12,
+        "low": 13,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
         "precip": 0
@@ -241,8 +262,8 @@
       {
         "date": "2026-12-03",
         "day": "جمعرات",
-        "high": 22,
-        "low": 12,
+        "high": 21,
+        "low": 13,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
         "precip": 0
@@ -251,16 +272,25 @@
         "date": "2026-12-04",
         "day": "جمعہ",
         "high": 20,
-        "low": 12,
+        "low": 13,
         "condition": "Light Drizzle",
         "condition_ur": "ہلکی بوندا باندی",
+        "precip": 10
+      },
+      {
+        "date": "2026-12-05",
+        "day": "ہفتہ",
+        "high": 21,
+        "low": 13,
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
         "precip": 10
       }
     ]
   },
   "date": {
-    "gregorian": "Saturday, 28 November 2026",
-    "hijri": "18 Jumādá al-ākhirah 1448",
-    "hijri_ur": "18 جُمادى الآخرة 1448"
+    "gregorian": "Sunday, 29 November 2026",
+    "hijri": "19 Jumādá al-ākhirah 1448",
+    "hijri_ur": "19 جُمادى الآخرة 1448"
   }
 }
