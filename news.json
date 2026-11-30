@@ -1,277 +1,177 @@
 {
-  "generated": "2026-11-30T09:20:20Z",
+  "generated": "2026-11-30T22:48:19Z",
   "world": [
     {
-      "title": "EWTN News explains: What is Advent anyway?",
-      "desc": "Need a refresher on Advent? Here’s some info that can help you live the season of Advent this year.",
-      "source": "Ewtnnews.com",
-      "url": "https://www.ewtnnews.com/world/us/ewtn-news-explains-what-is-advent-anyway",
-      "time": "2026-11-29T09:00:00",
-      "country": "International",
-      "title_ur": "EWTN نیوز وضاحت کرتا ہے: ویسے بھی ایڈونٹ کیا ہے؟",
-      "desc_ur": "ایڈونٹ پر ریفریشر کی ضرورت ہے؟ یہاں کچھ معلومات ہیں جو آپ کو اس سال آمد کے سیزن کو جینے میں مدد کر سکتی ہیں۔"
+      "title": "China’s military suffers from ‘peace disease’ despite massive spending on weapons, and even training lacks the ‘smell of gunpowder,’ think tank says",
+      "desc": "China has not fought a major war since its border dispute with Vietnam nearly 50 years ago, \"and it performed relatively poorly in that conflict,\" CSIS said.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/11/29/chinese-military-buildup-peace-disease-defense-spending-weapons-combat-experience-training/",
+      "time": "2026-11-29T22:43:32",
+      "country": "China",
+      "title_ur": "China’s military suffers from ‘peace disease’ despite massive spending on weapons, and even training lacks the ‘smell of gunpowder,’ think tank says",
+      "desc_ur": "China has not fought a major war since its border dispute with Vietnam nearly 50 years ago, \"and it performed relatively poorly in that conflict,\" CSIS said."
     },
     {
-      "title": "Israel leadership rivals find deep divide at coalition talks",
-      "desc": "Benjamin Netanyahu and Gadi Eisenkot held talks on Sunday, after Netanyahu proposed a unity government with a rotating premiership led first by Eisenkot.",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/netanyahu-eisenkot-israel-coalition-talks-6590566",
-      "time": "2026-11-29T08:58:00",
+      "title": "Elections in Spain: End of an era for Sanchez, People’s Party and Vox reach 185 seats and an absolute majority, with 95% of votes counted – Turnout at 78.26%",
+      "desc": "Major setback for the Spanish left: Just 10 seats for the Broad Front, while Podemos appears to be shut out of Parliament - Sweeping victory for the right in Urda one month after the deadly railway disaster: People's Party and Vox reach a combined 63.7%\nThe p…",
+      "source": "Protothema.gr",
+      "url": "https://en.protothema.gr/2026/11/30/elections-in-spain-end-of-an-era-for-sanchez-peoples-party-and-vox-reach-185-seats-and-an-absolute-majority-with-95-of-votes-counted-turnout-at-78-26/",
+      "time": "2026-11-29T22:42:39",
+      "country": "US",
+      "title_ur": "Elections in Spain: End of an era for Sanchez, People’s Party and Vox reach 185 seats and an absolute majority, with 95% of votes counted – Turnout at 78.26%",
+      "desc_ur": "Major setback for the Spanish left: Just 10 seats for the Broad Front, while Podemos appears to be shut out of Parliament - Sweeping victory for the right in Urda one month after the deadly railway disaster: People's Party and Vox reach a combined 63.7%\nThe p…"
+    },
+    {
+      "title": "Conservative And Far-right Parties Claim Victory In Spain's National Elections",
+      "desc": "Conservative and far-right parties are poised to end Pedro Sánchez’s eight-year tenure as Spain’s prime minister.",
+      "source": "HuffPost",
+      "url": "https://www.huffpost.com/entry/spain-election-far-right-victory_n_6b0ca932e4b09440882521b0",
+      "time": "2026-11-29T22:41:46",
+      "country": "International",
+      "title_ur": "Conservative And Far-right Parties Claim Victory In Spain's National Elections",
+      "desc_ur": "Conservative and far-right parties are poised to end Pedro Sánchez’s eight-year tenure as Spain’s prime minister."
+    },
+    {
+      "title": "Iran accessed Starlink to target US troops: WaPo",
+      "desc": "Iran exploited Elon Musk’s Starlink service to target US troops at the beginning of the war, The Washington Post reported, raising further questions about the satellite constellation’s use in warfare.\nSpaceX denied the report, which comes after outlets disclo…",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/eea42d31a2bbb96e",
+      "time": "2026-11-29T22:40:09",
+      "country": "Iran",
+      "title_ur": "Iran accessed Starlink to target US troops: WaPo",
+      "desc_ur": "Iran exploited Elon Musk’s Starlink service to target US troops at the beginning of the war, The Washington Post reported, raising further questions about the satellite constellation’s use in warfare.\nSpaceX denied the report, which comes after outlets disclo…"
+    },
+    {
+      "title": "Iran’s currency collapses as US sanctions, inflation bite",
+      "desc": "The Iranian rial plunged to a record low of 3 million against the dollar on Saturday as US sanctions and crippling inflation intensified the country’s economic crisis.\nFacing a US blockade, Iran announced new austerity measures including electricity rationing…",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/4fb4e253cd874fed",
+      "time": "2026-11-29T22:39:58",
+      "country": "Iran",
+      "title_ur": "Iran’s currency collapses as US sanctions, inflation bite",
+      "desc_ur": "The Iranian rial plunged to a record low of 3 million against the dollar on Saturday as US sanctions and crippling inflation intensified the country’s economic crisis.\nFacing a US blockade, Iran announced new austerity measures including electricity rationing…"
+    },
+    {
+      "title": "Under pressure from U.S., Israel approves Gaza peace force deployment",
+      "desc": "The Israeli security cabinet decided Sunday to allow an initial deployment of the International Stabilization Force (ISF) into Gaza, the Israeli prime minister's office said. \nWhy it matters: The decision came after significant pressure from the White House a…",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/0f3cd2e1ab7406c1",
+      "time": "2026-11-29T22:39:33",
       "country": "Israel",
-      "title_ur": "اسرائیلی قیادت کے حریف اتحادی مذاکرات میں گہری تقسیم پاتے ہیں۔",
-      "desc_ur": "بنجمن نیتن یاہو اور گاڈی آئزن کوٹ نے اتوار کے روز بات چیت کی، جب نیتن یاہو نے سب سے پہلے آئزن کوٹ کی قیادت میں گھومنے والی وزیر اعظم کے ساتھ اتحاد کی حکومت کی تجویز پیش کی۔"
+      "title_ur": "Under pressure from U.S., Israel approves Gaza peace force deployment",
+      "desc_ur": "The Israeli security cabinet decided Sunday to allow an initial deployment of the International Stabilization Force (ISF) into Gaza, the Israeli prime minister's office said. \nWhy it matters: The decision came after significant pressure from the White House a…"
     },
     {
-      "title": "Gold prices today, 29 November: Compare 24K, 22K, 18K rates across jewellers—Check Tanishq, Malabar, Kalyan, Joyalukkas",
-      "desc": "Gold prices today, on 29 November: Bullion was trading at ₹1,27,510 per 10 grams, while Silver was at ₹1,56,160 per kg, as per the official site. Check and compare 24K, 22K, 18K rates across top jewellers.&nbsp;",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/money/gold-prices-today-29-november-compare-24k-22k-18k-rates-across-jewellers-check-tanishq-malabar-kalyan-joyalukkas-11795940120164.html",
-      "time": "2026-11-29T08:55:24",
-      "country": "UK",
-      "title_ur": "آج سونے کی قیمتیں، 29 نومبر: جیولرز میں 24K، 22K، 18K کی قیمتوں کا موازنہ کریں — تنشک، مالابار، کلیان، جویالکاس کو چیک کریں",
-      "desc_ur": "سونے کی قیمت آج، 29 نومبر کو: بلین ₹1,27,510 فی 10 گرام پر ٹریڈ کر رہا تھا، جبکہ چاندی کی قیمت ₹1,56,160 فی کلوگرام تھی، سرکاری سائٹ کے مطابق۔ ٹاپ جیولرز میں 24K، 22K، 18K ریٹس چیک کریں اور ان کا موازنہ کریں۔ "
-    },
-    {
-      "title": "2026 SkS Weekly Climate Change & Global Warming News Roundup #48",
-      "desc": "A listing of 28 news and opinion articles we found interesting and shared on social media during the past week: Sun, November 22, 2026 thru Sat, November 28, 2026.\nStories we promoted this week, by category:\nClimate Change Impacts (7 items)\n<ul>\n<li>Crazy Hot…",
-      "source": "Skepticalscience.com",
-      "url": "https://skepticalscience.com/2026-SkS-Weekly-News-Roundup_48.html",
-      "time": "2026-11-29T08:50:02",
-      "country": "International",
-      "title_ur": "2026 SkS ہفتہ وار موسمیاتی تبدیلی اور گلوبل وارمنگ نیوز راؤنڈ اپ #48",
-      "desc_ur": "گزشتہ ہفتے کے دوران ہمیں سوشل میڈیا پر دلچسپ اور شیئر کیے گئے 28 خبروں اور آراء مضامین کی فہرست: اتوار 22 نومبر 2026 سے ہفتہ 28 نومبر 2026 تک۔\nوہ کہانیاں جو ہم نے اس ہفتے پروموٹ کی ہیں، زمرہ کے لحاظ سے:\nموسمیاتی تبدیلی کے اثرات (7 اشیاء)\n<ul>\n<li>پاگل گرم…"
-    },
-    {
-      "title": "3 days after new joining, UP cop dies after roadways bus hits motorcycle",
-      "desc": "UP sub-inspector Rajveer Singh, transferred to Bulandshahr 3 days earlier, died after a roadways bus hit his motorcycle on Meerut-Budaun highway.",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/meerut/3-days-after-new-joining-up-cop-dies-after-roadways-bus-hits-motorcycle/articleshow/136263102.cms",
-      "time": "2026-11-29T08:40:43",
-      "country": "US",
-      "title_ur": "نئی شمولیت کے 3 دن بعد، روڈ ویز کی بس کی موٹر سائیکل کو ٹکر سے یوپی پولیس اہلکار کی موت",
-      "desc_ur": "یوپی کے سب انسپکٹر راجویر سنگھ، جن کا 3 دن پہلے بلند شہر منتقل کیا گیا تھا، میرٹھ-بڈاؤن ہائی وے پر روڈ ویز کی بس کی موٹر سائیکل کو ٹکر کے بعد اس کی موت ہو گئی۔"
-    },
-    {
-      "title": "No arrests in 105 Kedarnath heli booking fraud complaints, RTI shows",
-      "desc": "RTI reveals no arrests in 105 Kedarnath heli booking fraud complaints; only 2 FIRs filed and Rs 48,800 recovered from over Rs 27 lakh lost in 2026 yatra.",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/dehradun/no-arrests-in-105-kedarnath-heli-booking-fraud-complaints-rti-shows/articleshow/136263094.cms",
-      "time": "2026-11-29T08:40:37",
-      "country": "International",
-      "title_ur": "RTI سے پتہ چلتا ہے کہ 105 کیدارناتھ ہیلی بکنگ دھوکہ دہی کی شکایات میں کوئی گرفتاری نہیں ہوئی ہے۔",
-      "desc_ur": "RTI سے پتہ چلتا ہے کہ 105 کیدارناتھ ہیلی بکنگ دھوکہ دہی کی شکایات میں کوئی گرفتاری نہیں ہوئی ہے۔ 2026 یاترا میں کھوئے گئے 27 لاکھ روپے سے صرف 2 ایف آئی آر درج اور 48,800 روپے برآمد ہوئے۔"
-    },
-    {
-      "title": "As Russia Pounds Ukraine, The Lights Go Out In Kyiv Restaurants",
-      "desc": "Russia’s intensified campaign of drone and missile strikes on Ukrainian cities is hitting the economy hard. One area that’s suffering badly is hospitality, with a 20 percent fall in visits to cafes and restaurants over the last year.",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "url": "https://www.rferl.org/a/russian-attacks-and-frequent-air-raid-alerts-are-disrupting-shopping-mall-operations-cutting-opening-hours-and-keeping-diners-away-/33905794.html",
-      "time": "2026-11-29T08:24:10",
-      "country": "Russia",
-      "title_ur": "جیسے ہی روس نے یوکرین کو پاؤنڈ کیا، کیف کے ریستوراں میں روشنیاں ختم ہو گئیں۔",
-      "desc_ur": "یوکرین کے شہروں پر ڈرون اور میزائل حملوں کی روس کی تیز مہم معیشت کو سخت نقصان پہنچا رہی ہے۔ ایک ایسا شعبہ جو بری طرح متاثر ہو رہا ہے وہ مہمان نوازی ہے، پچھلے سال کے دوران کیفے اور ریستوراں کے دوروں میں 20 فیصد کمی واقع ہوئی ہے۔"
-    },
-    {
-      "title": "Maharashtra to spend Rs 100 crore on modern two-storey toilet complexes at select ST bus stands, with separate facilities for men and women, bathing rooms for overnight passengers and dedicated staff to ensure round-the-clock cleanliness and maintenance",
-      "desc": "The Maharashtra State Road Transport Corporation (MSRTC) is set to build modern, two-story toilet complexes at select bus stands throughout the state. These facilities will include separate restrooms for men and women, alongside bathing areas for overnight tr…",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/maharashtra-to-spend-rs-100-crore-on-modern-two-storey-toilet-complexes-at-select-st-bus-stands-with-separate-facilities-for-men-and-women-bathing-rooms-for-overnight-passengers-and-dedicated-staff-to-ensure-round-the-clock-cleanliness-and-maintenance/articleshow/136262208.cms",
-      "time": "2026-11-29T08:10:10",
-      "country": "US",
-      "title_ur": "مہاراشٹرا منتخب ایس ٹی بس اسٹینڈز پر جدید دو منزلہ بیت الخلا کمپلیکس پر 100 کروڑ روپے خرچ کرے گا، جس میں مردوں اور عورتوں کے لیے الگ الگ سہولیات، رات بھر مسافروں کے لیے غسل خانے اور چوبیس گھنٹے صفائی اور دیکھ بھال کو یقینی بنانے کے لیے وقف عملہ",
-      "desc_ur": "مہاراشٹر اسٹیٹ روڈ ٹرانسپورٹ کارپوریشن (MSRTC) ریاست بھر میں منتخب بس اسٹینڈز پر جدید، دو منزلہ بیت الخلا کمپلیکس تعمیر کرنے کے لیے تیار ہے۔ ان سہولیات میں مردوں اور عورتوں کے لیے الگ الگ بیت الخلاء شامل ہوں گے، ساتھ ہی رات بھر کے لیے نہانے کی جگہیں شامل ہوں گی۔"
-    },
-    {
-      "title": "The History of Pottery",
-      "desc": "Podcast Transcript Long before humans planted their first crops, built their first cities, or learned to work with metal, they learned to transform one of Earth’s most common substances into something remarkably useful. This technological breakthrough emerged…",
-      "source": "Everything-everywhere.com",
-      "url": "https://everything-everywhere.com/the-history-of-pottery/",
-      "time": "2026-11-29T08:04:30",
-      "country": "US",
-      "title_ur": "مٹی کے برتنوں کی تاریخ",
-      "desc_ur": "پوڈ کاسٹ ٹرانسکرپٹ انسانوں کے اپنی پہلی فصلیں لگانے، اپنے پہلے شہر بنانے، یا دھات کے ساتھ کام کرنا سیکھنے سے بہت پہلے، انہوں نے زمین کے سب سے عام مادے میں سے ایک کو قابل ذکر مفید چیز میں تبدیل کرنا سیکھا۔ یہ تکنیکی پیش رفت سامنے آئی…"
-    },
-    {
-      "title": "Netanyahu, Eisenkot to meet at IDF HQ amid dispute over power-sharing terms",
-      "desc": "Talks between Israeli caretaker prime minister Benjamin Netanyahu and Yashar party chairman Gadi Eisenkot will begin with a security briefing at the",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/netanyahu-eisenkot-to-meet-at-idf-hq-amid-dispute-over-power-sharing-terms/articleshow/136262570.cms",
-      "time": "2026-11-29T08:04:15",
+      "title": "Israel welcomes Spanish right's election victory as Sánchez concedes defeat",
+      "desc": "Israel-critic Sánchez conceded defeat to the conservative Popular Party's leader. Foreign Minister Sa'ar congratulated both the PP and far-right Vox, saying that 'we can restore the Israeli-Spanish relations, so important for both countries'",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/world-news/europe/2026-11-30/ty-article/israel-welcomes-spanish-rights-election-victory-as-sanchez-concedes-defeat/000001a2-28d6-d41a-abaf-3af753d80000",
+      "time": "2026-11-29T22:39:33",
       "country": "Israel",
-      "title_ur": "نتن یاہو، آئزن کوٹ آئی ڈی ایف ہیڈکوارٹر میں ملاقات کریں گے، اقتدار کی شراکت کی شرائط پر تنازعہ کے درمیان",
-      "desc_ur": "اسرائیل کے نگراں وزیر اعظم بنجمن نیتن یاہو اور یاشار پارٹی کے چیئرمین گاڈی آئزن کوٹ کے درمیان مذاکرات کا آغاز سیکیورٹی بریفنگ سے ہوگا۔"
+      "title_ur": "Israel welcomes Spanish right's election victory as Sánchez concedes defeat",
+      "desc_ur": "Israel-critic Sánchez conceded defeat to the conservative Popular Party's leader. Foreign Minister Sa'ar congratulated both the PP and far-right Vox, saying that 'we can restore the Israeli-Spanish relations, so important for both countries'"
     },
     {
-      "title": "Spain votes in snap election dominated by housing and immigration issues",
-      "desc": "Polls open in high-stakes general election that could bring the far right into the national government.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues",
-      "time": "2026-11-29T08:01:46",
+      "title": "Board of Peace warns Netanyahu it will return Gaza mandate if he doesn’t uphold commitments - The Times of Israel",
+      "desc": "Board of Peace warns Netanyahu it will return Gaza mandate if he doesn’t uphold commitmentsThe Times of Israel Israel says it will allow an initial pilot of International Stabilization Force into GazaCNBC Netanyahu convenes security cabinet to talk Gaza peace…",
+      "source": "Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186909341",
+      "time": "2026-11-29T22:32:36",
+      "country": "Israel",
+      "title_ur": "Board of Peace warns Netanyahu it will return Gaza mandate if he doesn’t uphold commitments - The Times of Israel",
+      "desc_ur": "Board of Peace warns Netanyahu it will return Gaza mandate if he doesn’t uphold commitmentsThe Times of Israel Israel says it will allow an initial pilot of International Stabilization Force into GazaCNBC Netanyahu convenes security cabinet to talk Gaza peace…"
+    },
+    {
+      "title": "New Hampshire’s Kitchen-Table Issues Carry the Weight of the World",
+      "desc": "Rising household costs, property taxes, underfunded schools, and global threats are putting pressure on New Hampshire families and demanding action from lawmakers.\nThe post New Hampshire’s Kitchen-Table Issues Carry the Weight of the World appeared first on T…",
+      "source": "The Good Men Project",
+      "url": "https://goodmenproject.com/featured-content/new-hampshires-kitchen-table-issues-carry-the-weight-of-the-world/",
+      "time": "2026-11-29T22:30:55",
       "country": "US",
-      "title_ur": "اسپین میں ہاؤسنگ اور امیگریشن کے مسائل کے زیر اثر سنیپ الیکشن میں ووٹ ڈالے گئے۔",
-      "desc_ur": "عام انتخابات میں پولز کھلے ہیں جو انتہائی دائیں بازو کو قومی حکومت میں لا سکتے ہیں۔"
+      "title_ur": "New Hampshire’s Kitchen-Table Issues Carry the Weight of the World",
+      "desc_ur": "Rising household costs, property taxes, underfunded schools, and global threats are putting pressure on New Hampshire families and demanding action from lawmakers.\nThe post New Hampshire’s Kitchen-Table Issues Carry the Weight of the World appeared first on T…"
     },
     {
-      "title": "Amazon CloudWatch now supports profiles (preview)",
-      "desc": "Today, AWS announces the public preview of profiles in Amazon CloudWatch, OpenTelemetry-native profiling that shows which functions consume the most processor time and memory. Identifying performance bottlenecks and troubleshooting slowdowns in a running appl…",
-      "source": "Amazon.com",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
-      "time": "2026-11-29T08:00:00",
-      "country": "International",
-      "title_ur": "ایمیزون کلاؤڈ واچ اب پروفائلز کو سپورٹ کرتا ہے (پیش نظارہ)",
-      "desc_ur": "آج، AWS Amazon CloudWatch، OpenTelemetry- مقامی پروفائلنگ میں پروفائلز کے عوامی پیش نظارہ کا اعلان کرتا ہے جو ظاہر کرتا ہے کہ کون سے فنکشنز پروسیسر کا سب سے زیادہ وقت اور میموری استعمال کرتے ہیں۔ چلتے ہوئے ایپل میں کارکردگی کی رکاوٹوں کی نشاندہی کرنا اور سست رویوں کا ازالہ کرنا…"
+      "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement - AP News",
+      "desc": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreementAP News No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks EndThe New York Times Eisenkot plays down prospect of forming unity government with NetanyahuAl Jazee…",
+      "source": "Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186909233",
+      "time": "2026-11-29T22:13:52",
+      "country": "Israel",
+      "title_ur": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement - AP News",
+      "desc_ur": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreementAP News No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks EndThe New York Times Eisenkot plays down prospect of forming unity government with NetanyahuAl Jazee…"
     },
     {
-      "title": "Spain's conservatives, right-wing on course to win snap election",
-      "desc": "Voter turnout reached 79%, surpassing the total turnout of the last election. The results could bring an end to Pedro Sanchez's center-left leadership. Polls have closed across Spain in snap elections, as Spaniards come out in numbers\nThe conservative PP is a…",
-      "source": "DW (English)",
-      "url": "https://www.dw.com/en/spains-conservatives-right-wing-on-course-to-win-snap-election/live-80088854",
-      "time": "2026-11-29T07:59:00",
-      "country": "International",
-      "title_ur": "اسپین کے قدامت پسند، دائیں بازو اسنیپ الیکشن جیتنے کے لیے میدان میں ہیں۔",
-      "desc_ur": "ووٹر ٹرن آؤٹ 79% تک پہنچ گیا، جو گزشتہ انتخابات کے کل ٹرن آؤٹ کو پیچھے چھوڑ گیا۔ نتائج پیڈرو سانچیز کی سینٹر لیفٹ قیادت کو ختم کر سکتے ہیں۔ اسپین بھر میں اچانک انتخابات میں پول بند ہو گئے ہیں، کیونکہ ہسپانوی بڑی تعداد میں سامنے آ رہے ہیں۔\nقدامت پسند پی پی ایک…"
+      "title": "Feline lucky! Cats take part in international beauty show in Athens",
+      "desc": "The Cat Expo Greece World Cat Federation show, hosted in Athens this year, brings together cats from all over the world including as far as Thailand and the United States.",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16331319/Feline-lucky-Cats-international-beauty-Athens.html",
+      "time": "2026-11-29T22:13:00",
+      "country": "US",
+      "title_ur": "Feline lucky! Cats take part in international beauty show in Athens",
+      "desc_ur": "The Cat Expo Greece World Cat Federation show, hosted in Athens this year, brings together cats from all over the world including as far as Thailand and the United States."
     },
     {
-      "title": "Polls close in Spain's snap election, as voters turn out in numbers",
-      "desc": "Voter turnout shortly before polls closed reached 68%, surpassing the total turnout of the last election. The results could bring an end to Pedro Sanchez's center-left leadership. Spaniards came out in numbers to vote in snap election on Sunday\nOpinion polls …",
-      "source": "DW (English)",
-      "url": "https://www.dw.com/en/polls-close-in-spains-snap-election-as-voters-turn-out-in-numbers/live-80088854",
-      "time": "2026-11-29T07:59:00",
-      "country": "International",
-      "title_ur": "سپین کے اسنیپ الیکشن میں پولنگ بند ہو گئی ہے، کیونکہ ووٹرز بڑی تعداد میں نکلے ہیں۔",
-      "desc_ur": "پول بند ہونے سے کچھ دیر پہلے ووٹر ٹرن آؤٹ 68% تک پہنچ گیا، جو گزشتہ انتخابات کے کل ٹرن آؤٹ کو پیچھے چھوڑ گیا۔ نتائج پیڈرو سانچیز کی سینٹر لیفٹ قیادت کو ختم کر سکتے ہیں۔ اتوار کو سنیپ الیکشن میں ووٹ ڈالنے کے لیے ہسپانوی بڑی تعداد میں باہر آئے\nرائے عامہ کے جائزے…"
+      "title": "Mladenov praises Israel's approval of Gaza force deployment: Critical and meaningful",
+      "desc": "Board of Peace envoy Nickolay Mladenov welcomes Israel's approval of the initial deployment of an international force in Gaza, calling it a critical step.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/437416",
+      "time": "2026-11-29T22:11:14",
+      "country": "Israel",
+      "title_ur": "Mladenov praises Israel's approval of Gaza force deployment: Critical and meaningful",
+      "desc_ur": "Board of Peace envoy Nickolay Mladenov welcomes Israel's approval of the initial deployment of an international force in Gaza, calling it a critical step."
     },
     {
-      "title": "Spain's conservatives, Sanchez's left neck-and-neck in snap election",
-      "desc": "Voter turnout reached 79%, surpassing the total turnout of the last election. The results could bring an end to Pedro Sanchez's center-left leadership.",
-      "source": "DW (English)",
-      "url": "https://www.dw.com/en/spains-conservatives-sanchezs-left-neck-and-neck-in-snap-election/live-80088854",
-      "time": "2026-11-29T07:59:00",
+      "title": "The 3 Best Non-MCU Movies From Each Original Avengers Actor, Ranked",
+      "desc": "The original six Avengers actors are all tied to the MCU forever, but they also have impressive careers outside of the superhero genre, too.",
+      "source": "Screen Rant",
+      "url": "https://screenrant.com/original-avengers-actors-best-non-mcu-movies-ranked/",
+      "time": "2026-11-29T22:10:18",
       "country": "International",
-      "title_ur": "اسپین کے قدامت پسند، سنیپ الیکشن میں سانچیز کی بائیں گردن اور گردن",
-      "desc_ur": "ووٹر ٹرن آؤٹ 79% تک پہنچ گیا، جو گزشتہ انتخابات کے کل ٹرن آؤٹ کو پیچھے چھوڑ گیا۔ نتائج پیڈرو سانچیز کی سینٹر لیفٹ قیادت کو ختم کر سکتے ہیں۔"
+      "title_ur": "The 3 Best Non-MCU Movies From Each Original Avengers Actor, Ranked",
+      "desc_ur": "The original six Avengers actors are all tied to the MCU forever, but they also have impressive careers outside of the superhero genre, too."
+    },
+    {
+      "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
+      "desc": "Flows of liquefied natural gas out of the Persian Gulf remain severely crimped, and this is hitting gas importers in Asia and Europe hard. There will, however, be no fast-acting relief for that crunch—and this will drive demand destruction and a return to coa…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
+      "time": "2026-11-29T22:00:00",
+      "country": "Europe",
+      "title_ur": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
+      "desc_ur": "Flows of liquefied natural gas out of the Persian Gulf remain severely crimped, and this is hitting gas importers in Asia and Europe hard. There will, however, be no fast-acting relief for that crunch—and this will drive demand destruction and a return to coa…"
+    },
+    {
+      "title": "Socialist Prime Minsiter Sanchez Falls as Right-Wing Bloc Soars to Victory in Spanish Election",
+      "desc": "The Socialist government of Prime Minister Pedro Sanchez appears to be coming to a close, with initial results from Sunday's general election pointing to a victory for the right-wing bloc of the centre-right People's Party (PP) and the populist VOX party.\nThe…",
+      "source": "Breitbart News",
+      "url": "https://www.breitbart.com/europe/2026/11/29/socialist-sanchez-falls-as-right-wing-bloc-soars-to-victory-in-spanish-election/",
+      "time": "2026-11-29T21:54:55",
+      "country": "International",
+      "title_ur": "Socialist Prime Minsiter Sanchez Falls as Right-Wing Bloc Soars to Victory in Spanish Election",
+      "desc_ur": "The Socialist government of Prime Minister Pedro Sanchez appears to be coming to a close, with initial results from Sunday's general election pointing to a victory for the right-wing bloc of the centre-right People's Party (PP) and the populist VOX party.\nThe…"
     }
   ],
   "pakistan": [
     {
-      "title": "France's election rules limit funding options for presidential candidates",
-      "desc": "There are no Elon Musk-like billionaire bankrollers in the race to succeed Emmanuel Macron as president of France.\nCampaign-financing rules that govern French elections are far more restrictive than those in the United States and largely exclude private money…",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/world-news/france-s-election-rules-limit-funding-options-for-presidential-candidates-126112900286_1.html",
-      "time": "2026-11-29T09:19:40",
+      "title": "‘The big investors are afraid’: US-Iran war prompts Pakistanis to rethink Dubai property bets",
+      "desc": "The war has shaken Dubai's reputation as a safe haven for Pakistani wealth, drawing fresh interest to Karachi's rising property market. Experts tell CNA the country’s investors are increasingly reconsidering where to put new funds rather than pulling out exis…",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/asia/big-investors-are-afraid-us-iran-war-prompts-pakistanis-rethink-dubai-property-bets-6587231",
+      "time": "2026-11-29T22:00:00",
       "country": "Pakistan",
-      "title_ur": "فرانس کے انتخابی قوانین صدارتی امیدواروں کے لیے فنڈنگ ​​کے اختیارات کو محدود کرتے ہیں۔",
-      "desc_ur": "فرانس کے صدر کے طور پر ایمانوئل میکرون کی جگہ لینے کی دوڑ میں ایلون مسک جیسا کوئی ارب پتی بینکرولر نہیں ہے۔\nمہم کی مالی اعانت کے قواعد جو فرانسیسی انتخابات پر حکومت کرتے ہیں وہ ریاستہائے متحدہ کے مقابلے میں کہیں زیادہ پابندی والے ہیں اور بڑی حد تک نجی رقم کو خارج کرتے ہیں…"
+      "title_ur": "‘The big investors are afraid’: US-Iran war prompts Pakistanis to rethink Dubai property bets",
+      "desc_ur": "The war has shaken Dubai's reputation as a safe haven for Pakistani wealth, drawing fresh interest to Karachi's rising property market. Experts tell CNA the country’s investors are increasingly reconsidering where to put new funds rather than pulling out exis…"
     },
     {
-      "title": "'Why has Bumrah's pace decreased?': Basit Ali targets Morne Morkel, opens up on Siraj's absence in NZ series",
-      "desc": "Former Pakistan batter Basit Ali took a dig at bowling coach Morne Morkel over Jasprit Bumrah's 125 kmph pace drop and India's \"unfair\" exclusion of Mohammed Siraj.",
-      "source": "Cricketnews.com",
-      "url": "https://www.cricketnews.com/en/cricket/news/bumrah-pace-basit-ali-dig-morne-morkel-siraj-absence-nz-series/443c109fe89499b1ac8e9a79",
-      "time": "2026-11-29T09:17:03",
+      "title": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikes - Euronews.com",
+      "desc": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikesEuronews.com Pakistan Sends Troops to Saudi Arabia for Defense Amid War With HouthisThe New York Times Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacksABC…",
+      "source": "Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186908753",
+      "time": "2026-11-29T20:52:57",
       "country": "Pakistan",
-      "title_ur": "'بمراہ کی رفتار کیوں کم ہوئی؟': باسط علی نے مورنے مورکل کو نشانہ بنایا، NZ سیریز میں سراج کی غیر موجودگی پر کھل کر بولے",
-      "desc_ur": "پاکستان کے سابق بلے باز باسط علی نے جسپریت بمراہ کے 125 کلومیٹر فی گھنٹہ کی رفتار میں کمی اور محمد سراج کو ہندوستان کی جانب سے \"غیر منصفانہ\" اخراج پر باؤلنگ کوچ مورنے مورکل پر تنقید کی۔"
-    },
-    {
-      "title": "'Double-tap' attacks: How Iran is making Strait of Hormuz riskier for ships",
-      "desc": "Iran has stepped up its attacks on vessels passing through the Strait of Hormuz, adopting what security experts term as a “double-tap” tactic.",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/double-tap-attacks-how-iran-is-making-strait-of-hormuz-riskier-for-ships/articleshow/136263248.cms",
-      "time": "2026-11-29T09:08:34",
-      "country": "Pakistan",
-      "title_ur": "'ڈبل ٹیپ' حملے: ایران کس طرح آبنائے ہرمز کو بحری جہازوں کے لیے خطرناک بنا رہا ہے",
-      "desc_ur": "ایران نے آبنائے ہرمز سے گزرنے والے بحری جہازوں پر اپنے حملوں کو تیز کر دیا ہے، جس کو سیکورٹی ماہرین \"ڈبل ٹیپ\" کے طور پر کہتے ہیں۔"
-    },
-    {
-      "title": "Pakistan to deploy troops to Saudi Arabia",
-      "desc": "Pakistan is deploying army troops to Saudi Arabia to strengthen the kingdom's defensive capabilities amid emerging security concerns, according to a military press release shared by Pakistan Armed For...",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/682e00ef760faad1",
-      "time": "2026-11-29T09:00:52",
-      "country": "Pakistan",
-      "title_ur": "پاکستان سعودی عرب میں فوج بھیجے گا۔",
-      "desc_ur": "پاکستان مسلح افواج کی جانب سے مشترکہ فوجی پریس ریلیز کے مطابق، ابھرتے ہوئے سیکیورٹی خدشات کے درمیان مملکت کی دفاعی صلاحیتوں کو مضبوط بنانے کے لیے پاکستان فوج کے دستے سعودی عرب میں تعینات کر رہا ہے۔"
-    },
-    {
-      "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-      "desc": "OPEC+ is expected to keep oil production targets unchanged for the first quarter of 2027 amid disruptions to Gulf exports due to the Iran war and disagreements among members over production capacity. The group has reached an agreement in principle, with Iraq …",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/industry/energy/oil-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/articleshow/136263005.cms",
-      "time": "2026-11-29T08:35:59",
-      "country": "Pakistan",
-      "title_ur": "اوپیک + تیل کی پیداوار کو برقرار رکھنے کے لئے تیار ہے کیونکہ ایران جنگ، صلاحیت میں دراڑ برقرار ہے۔",
-      "desc_ur": "OPEC+ سے توقع کی جاتی ہے کہ وہ 2027 کی پہلی سہ ماہی کے لیے تیل کی پیداوار کے اہداف کو برقرار رکھے گا کیونکہ ایران جنگ کی وجہ سے خلیجی برآمدات میں رکاوٹ اور پیداواری صلاحیت پر اراکین کے درمیان اختلاف رائے ہے۔ گروپ نے اصولی طور پر ایک معاہدہ کیا ہے، عراق کے ساتھ…"
-    },
-    {
-      "title": "Israeli President Herzog offers to mediate talks to end Netanyahu's corruption trial",
-      "desc": "Israeli President Isaac Herzog has renewed his offer to mediate talks between prosecutors and Prime Minister Benjamin Netanyahu's defense team. This initiative aims to reach a resolution regarding Netanyahu's protracted criminal trial, which began in 2020. Re…",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/israeli-president-herzog-offers-to-mediate-talks-to-end-netanyahus-corruption-trial/articleshow/136262567.cms",
-      "time": "2026-11-29T08:29:42",
-      "country": "Pakistan",
-      "title_ur": "اسرائیلی صدر ہرزوگ نے ​​نیتن یاہو کے بدعنوانی کے مقدمے کو ختم کرنے کے لیے مذاکرات میں ثالثی کی پیشکش کی ہے۔",
-      "desc_ur": "اسرائیلی صدر اسحاق ہرزوگ نے ​​استغاثہ اور وزیر اعظم بنجمن نیتن یاہو کی دفاعی ٹیم کے درمیان بات چیت میں ثالثی کی اپنی پیشکش کی تجدید کی ہے۔ اس اقدام کا مقصد نیتن یاہو کے طویل مجرمانہ مقدمے کے حوالے سے ایک قرارداد تک پہنچنا ہے، جو 2020 میں شروع ہوا تھا۔"
-    },
-    {
-      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "desc": "The Pakistani military has announced it will send troops to strengthen Saudi Arabia's defenses following attacks by Yemen's Houthi rebels",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541",
-      "time": "2026-11-29T08:20:30",
-      "country": "Pakistan",
-      "title_ur": "پاکستان حوثیوں کے حملوں کے بعد اپنے دفاع کو مضبوط بنانے کے لیے سعودی عرب میں فوج بھیجے گا۔",
-      "desc_ur": "پاکستانی فوج نے یمن کے حوثی باغیوں کے حملوں کے بعد سعودی عرب کے دفاع کو مضبوط بنانے کے لیے فوج بھیجنے کا اعلان کیا ہے۔"
-    },
-    {
-      "title": "Thousands of children infected: Why Pakistan is failing to contain measles",
-      "desc": "Pakistan is struggling to contain a resurgence of measles, with thousands of children contracting the highly contagious disease this year despite a",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/pakistan/thousands-of-children-infected-why-pakistan-is-failing-to-contain-measles/articleshow/136262640.cms",
-      "time": "2026-11-29T08:15:46",
-      "country": "Pakistan",
-      "title_ur": "ہزاروں بچے متاثر: پاکستان خسرہ پر قابو پانے میں کیوں ناکام ہو رہا ہے؟",
-      "desc_ur": "پاکستان خسرہ کے دوبارہ پیدا ہونے پر قابو پانے کے لیے جدوجہد کر رہا ہے، اس سال ہزاروں بچے انتہائی متعدی بیماری کا شکار ہوئے"
-    },
-    {
-      "title": "Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final",
-      "desc": "Follow our live build-up, team news, score, photos and text commentary stream from the final in Doha.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final",
-      "time": "2026-11-29T07:58:03",
-      "country": "Pakistan",
-      "title_ur": "پاکستان اے بمقابلہ سری لنکا اے لائیو: رائزنگ اسٹارز ایشیا کپ فائنل",
-      "desc_ur": "دوحہ میں فائنل سے ہماری لائیو بلڈ اپ، ٹیم کی خبریں، سکور، تصاویر اور ٹیکسٹ کمنٹری کے سلسلے کو فالو کریں۔"
-    },
-    {
-      "title": "Pakistan deploys troops to Saudi Arabia under Makkah defence pact",
-      "desc": "Pakistan has sent troops to Saudi Arabia under an agreed defence commitment to ensure the security and territorial integrity of the Kingdom, the Army said on Sunday.\nA send-off ceremony took place on Saturday, a day after the Makkah Defence Alliance's top dec…",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/world-news/pakistan-deploys-troops-to-saudi-arabia-under-makkah-defence-pact-126112900259_1.html",
-      "time": "2026-11-29T07:57:46",
-      "country": "Pakistan",
-      "title_ur": "مکہ مکرمہ دفاعی معاہدے کے تحت پاکستان نے سعودی عرب میں فوجی دستے تعینات کیے ہیں۔",
-      "desc_ur": "فوج نے اتوار کو کہا کہ پاکستان نے مملکت کی سلامتی اور علاقائی سالمیت کو یقینی بنانے کے لیے ایک متفقہ دفاعی عزم کے تحت فوج سعودی عرب بھیجی ہے۔\nمکہ ڈیفنس الائنس کے اعلیٰ ترین دسمبر کے ایک دن بعد ہفتہ کو رخصتی کی تقریب منعقد ہوئی…"
-    },
-    {
-      "title": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "desc": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/US/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510540",
-      "time": "2026-11-29T07:49:41",
-      "country": "Pakistan",
-      "title_ur": "پاکستان کا کہنا ہے کہ وہ حوثیوں کے حملوں کے بعد اپنے دفاع کو مضبوط بنانے کے لیے سعودی عرب میں فوج بھیجے گا۔",
-      "desc_ur": "پاکستان کا کہنا ہے کہ وہ حوثیوں کے حملوں کے بعد اپنے دفاع کو مضبوط بنانے کے لیے سعودی عرب میں فوج بھیجے گا۔"
-    },
-    {
-      "title": "After months of holding back, Pakistan to send troops to Saudi Arabia amid Houthi attacks",
-      "desc": "Pakistan has finally moved towards honouring its mutual defence commitment to Saudi Arabia, announcing the deployment of troops to the kingdom following",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/pakistan/after-months-of-inaction-pakistan-finally-moves-to-honour-saudi-defence-pact/articleshow/136262024.cms",
-      "time": "2026-11-29T07:28:48",
-      "country": "Pakistan",
-      "title_ur": "مہینوں کی روک تھام کے بعد، پاکستان حوثیوں کے حملوں کے درمیان سعودی عرب میں فوج بھیجے گا۔",
-      "desc_ur": "پاکستان نے بالآخر سعودی عرب کے ساتھ اپنے باہمی دفاعی عزم کا احترام کرتے ہوئے مملکت میں فوج کی تعیناتی کا اعلان کیا ہے۔"
+      "title_ur": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikes - Euronews.com",
+      "desc_ur": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikesEuronews.com Pakistan Sends Troops to Saudi Arabia for Defense Amid War With HouthisThe New York Times Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacksABC…"
     }
   ],
   "business": {
@@ -284,15 +184,6 @@
     "city_ur": "لاہور",
     "forecast": [
       {
-        "date": "2026-11-30",
-        "day": "پیر",
-        "high": 23,
-        "low": 11,
-        "condition": "Overcast",
-        "condition_ur": "ابر آلود",
-        "precip": 0
-      },
-      {
         "date": "2026-12-01",
         "day": "منگل",
         "high": 23,
@@ -304,8 +195,8 @@
       {
         "date": "2026-12-02",
         "day": "بدھ",
-        "high": 20,
-        "low": 11,
+        "high": 22,
+        "low": 13,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
         "precip": 0
@@ -314,7 +205,7 @@
         "date": "2026-12-03",
         "day": "جمعرات",
         "high": 21,
-        "low": 12,
+        "low": 13,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
         "precip": 0
@@ -322,35 +213,44 @@
       {
         "date": "2026-12-04",
         "day": "جمعہ",
-        "high": 20,
-        "low": 12,
-        "condition": "Drizzle",
-        "condition_ur": "بوندا باندی",
-        "precip": 10
+        "high": 21,
+        "low": 13,
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
+        "precip": 18
       },
       {
         "date": "2026-12-05",
         "day": "ہفتہ",
-        "high": 18,
+        "high": 21,
         "low": 13,
         "condition": "Light Drizzle",
         "condition_ur": "ہلکی بوندا باندی",
-        "precip": 20
+        "precip": 19
       },
       {
         "date": "2026-12-06",
         "day": "اتوار",
-        "high": 20,
+        "high": 19,
         "low": 11,
-        "condition": "Overcast",
-        "condition_ur": "ابر آلود",
-        "precip": 25
+        "condition": "Light Drizzle",
+        "condition_ur": "ہلکی بوندا باندی",
+        "precip": 15
+      },
+      {
+        "date": "2026-12-07",
+        "day": "پیر",
+        "high": 20,
+        "low": 10,
+        "condition": "Clear",
+        "condition_ur": "صاف",
+        "precip": 8
       }
     ]
   },
   "date": {
-    "gregorian": "Monday, 30 November 2026",
-    "hijri": "20 Jumādá al-ākhirah 1448",
-    "hijri_ur": "20 جُمادى الآخرة 1448"
+    "gregorian": "Tuesday, 1 December 2026",
+    "hijri": "21 Jumādá al-ākhirah 1448",
+    "hijri_ur": "21 جُمادى الآخرة 1448"
   }
 }
