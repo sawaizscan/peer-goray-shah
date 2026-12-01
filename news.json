@@ -1,183 +1,193 @@
 {
-  "generated": "2026-11-30T22:48:19Z",
+  "generated": "2026-12-01T11:25:48Z",
   "world": [
     {
-      "title": "China’s military suffers from ‘peace disease’ despite massive spending on weapons, and even training lacks the ‘smell of gunpowder,’ think tank says",
-      "desc": "China has not fought a major war since its border dispute with Vietnam nearly 50 years ago, \"and it performed relatively poorly in that conflict,\" CSIS said.",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/11/29/chinese-military-buildup-peace-disease-defense-spending-weapons-combat-experience-training/",
-      "time": "2026-11-29T22:43:32",
-      "country": "China",
-      "title_ur": "China’s military suffers from ‘peace disease’ despite massive spending on weapons, and even training lacks the ‘smell of gunpowder,’ think tank says",
-      "desc_ur": "China has not fought a major war since its border dispute with Vietnam nearly 50 years ago, \"and it performed relatively poorly in that conflict,\" CSIS said."
-    },
-    {
-      "title": "Elections in Spain: End of an era for Sanchez, People’s Party and Vox reach 185 seats and an absolute majority, with 95% of votes counted – Turnout at 78.26%",
-      "desc": "Major setback for the Spanish left: Just 10 seats for the Broad Front, while Podemos appears to be shut out of Parliament - Sweeping victory for the right in Urda one month after the deadly railway disaster: People's Party and Vox reach a combined 63.7%\nThe p…",
-      "source": "Protothema.gr",
-      "url": "https://en.protothema.gr/2026/11/30/elections-in-spain-end-of-an-era-for-sanchez-peoples-party-and-vox-reach-185-seats-and-an-absolute-majority-with-95-of-votes-counted-turnout-at-78-26/",
-      "time": "2026-11-29T22:42:39",
-      "country": "US",
-      "title_ur": "Elections in Spain: End of an era for Sanchez, People’s Party and Vox reach 185 seats and an absolute majority, with 95% of votes counted – Turnout at 78.26%",
-      "desc_ur": "Major setback for the Spanish left: Just 10 seats for the Broad Front, while Podemos appears to be shut out of Parliament - Sweeping victory for the right in Urda one month after the deadly railway disaster: People's Party and Vox reach a combined 63.7%\nThe p…"
-    },
-    {
-      "title": "Conservative And Far-right Parties Claim Victory In Spain's National Elections",
-      "desc": "Conservative and far-right parties are poised to end Pedro Sánchez’s eight-year tenure as Spain’s prime minister.",
-      "source": "HuffPost",
-      "url": "https://www.huffpost.com/entry/spain-election-far-right-victory_n_6b0ca932e4b09440882521b0",
-      "time": "2026-11-29T22:41:46",
-      "country": "International",
-      "title_ur": "Conservative And Far-right Parties Claim Victory In Spain's National Elections",
-      "desc_ur": "Conservative and far-right parties are poised to end Pedro Sánchez’s eight-year tenure as Spain’s prime minister."
-    },
-    {
-      "title": "Iran accessed Starlink to target US troops: WaPo",
-      "desc": "Iran exploited Elon Musk’s Starlink service to target US troops at the beginning of the war, The Washington Post reported, raising further questions about the satellite constellation’s use in warfare.\nSpaceX denied the report, which comes after outlets disclo…",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/eea42d31a2bbb96e",
-      "time": "2026-11-29T22:40:09",
-      "country": "Iran",
-      "title_ur": "Iran accessed Starlink to target US troops: WaPo",
-      "desc_ur": "Iran exploited Elon Musk’s Starlink service to target US troops at the beginning of the war, The Washington Post reported, raising further questions about the satellite constellation’s use in warfare.\nSpaceX denied the report, which comes after outlets disclo…"
-    },
-    {
-      "title": "Iran’s currency collapses as US sanctions, inflation bite",
-      "desc": "The Iranian rial plunged to a record low of 3 million against the dollar on Saturday as US sanctions and crippling inflation intensified the country’s economic crisis.\nFacing a US blockade, Iran announced new austerity measures including electricity rationing…",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/4fb4e253cd874fed",
-      "time": "2026-11-29T22:39:58",
-      "country": "Iran",
-      "title_ur": "Iran’s currency collapses as US sanctions, inflation bite",
-      "desc_ur": "The Iranian rial plunged to a record low of 3 million against the dollar on Saturday as US sanctions and crippling inflation intensified the country’s economic crisis.\nFacing a US blockade, Iran announced new austerity measures including electricity rationing…"
-    },
-    {
-      "title": "Under pressure from U.S., Israel approves Gaza peace force deployment",
-      "desc": "The Israeli security cabinet decided Sunday to allow an initial deployment of the International Stabilization Force (ISF) into Gaza, the Israeli prime minister's office said. \nWhy it matters: The decision came after significant pressure from the White House a…",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/0f3cd2e1ab7406c1",
-      "time": "2026-11-29T22:39:33",
-      "country": "Israel",
-      "title_ur": "Under pressure from U.S., Israel approves Gaza peace force deployment",
-      "desc_ur": "The Israeli security cabinet decided Sunday to allow an initial deployment of the International Stabilization Force (ISF) into Gaza, the Israeli prime minister's office said. \nWhy it matters: The decision came after significant pressure from the White House a…"
-    },
-    {
-      "title": "Israel welcomes Spanish right's election victory as Sánchez concedes defeat",
-      "desc": "Israel-critic Sánchez conceded defeat to the conservative Popular Party's leader. Foreign Minister Sa'ar congratulated both the PP and far-right Vox, saying that 'we can restore the Israeli-Spanish relations, so important for both countries'",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/world-news/europe/2026-11-30/ty-article/israel-welcomes-spanish-rights-election-victory-as-sanchez-concedes-defeat/000001a2-28d6-d41a-abaf-3af753d80000",
-      "time": "2026-11-29T22:39:33",
-      "country": "Israel",
-      "title_ur": "Israel welcomes Spanish right's election victory as Sánchez concedes defeat",
-      "desc_ur": "Israel-critic Sánchez conceded defeat to the conservative Popular Party's leader. Foreign Minister Sa'ar congratulated both the PP and far-right Vox, saying that 'we can restore the Israeli-Spanish relations, so important for both countries'"
-    },
-    {
-      "title": "Board of Peace warns Netanyahu it will return Gaza mandate if he doesn’t uphold commitments - The Times of Israel",
-      "desc": "Board of Peace warns Netanyahu it will return Gaza mandate if he doesn’t uphold commitmentsThe Times of Israel Israel says it will allow an initial pilot of International Stabilization Force into GazaCNBC Netanyahu convenes security cabinet to talk Gaza peace…",
-      "source": "Slashdot.org",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=186909341",
-      "time": "2026-11-29T22:32:36",
-      "country": "Israel",
-      "title_ur": "Board of Peace warns Netanyahu it will return Gaza mandate if he doesn’t uphold commitments - The Times of Israel",
-      "desc_ur": "Board of Peace warns Netanyahu it will return Gaza mandate if he doesn’t uphold commitmentsThe Times of Israel Israel says it will allow an initial pilot of International Stabilization Force into GazaCNBC Netanyahu convenes security cabinet to talk Gaza peace…"
-    },
-    {
-      "title": "New Hampshire’s Kitchen-Table Issues Carry the Weight of the World",
-      "desc": "Rising household costs, property taxes, underfunded schools, and global threats are putting pressure on New Hampshire families and demanding action from lawmakers.\nThe post New Hampshire’s Kitchen-Table Issues Carry the Weight of the World appeared first on T…",
-      "source": "The Good Men Project",
-      "url": "https://goodmenproject.com/featured-content/new-hampshires-kitchen-table-issues-carry-the-weight-of-the-world/",
-      "time": "2026-11-29T22:30:55",
-      "country": "US",
-      "title_ur": "New Hampshire’s Kitchen-Table Issues Carry the Weight of the World",
-      "desc_ur": "Rising household costs, property taxes, underfunded schools, and global threats are putting pressure on New Hampshire families and demanding action from lawmakers.\nThe post New Hampshire’s Kitchen-Table Issues Carry the Weight of the World appeared first on T…"
-    },
-    {
-      "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement - AP News",
-      "desc": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreementAP News No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks EndThe New York Times Eisenkot plays down prospect of forming unity government with NetanyahuAl Jazee…",
-      "source": "Slashdot.org",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=186909233",
-      "time": "2026-11-29T22:13:52",
-      "country": "Israel",
-      "title_ur": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement - AP News",
-      "desc_ur": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreementAP News No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks EndThe New York Times Eisenkot plays down prospect of forming unity government with NetanyahuAl Jazee…"
-    },
-    {
-      "title": "Feline lucky! Cats take part in international beauty show in Athens",
-      "desc": "The Cat Expo Greece World Cat Federation show, hosted in Athens this year, brings together cats from all over the world including as far as Thailand and the United States.",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16331319/Feline-lucky-Cats-international-beauty-Athens.html",
-      "time": "2026-11-29T22:13:00",
-      "country": "US",
-      "title_ur": "Feline lucky! Cats take part in international beauty show in Athens",
-      "desc_ur": "The Cat Expo Greece World Cat Federation show, hosted in Athens this year, brings together cats from all over the world including as far as Thailand and the United States."
-    },
-    {
-      "title": "Mladenov praises Israel's approval of Gaza force deployment: Critical and meaningful",
-      "desc": "Board of Peace envoy Nickolay Mladenov welcomes Israel's approval of the initial deployment of an international force in Gaza, calling it a critical step.",
+      "title": "Trump's message to Israel: Government first, then a strike on Iran",
+      "desc": "US President Donald Trump says Israel should not strike Iran before a stable government is formed, claims not to have given Netanyahu approval for strike.",
       "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/437416",
-      "time": "2026-11-29T22:11:14",
+      "url": "https://www.israelnationalnews.com/news/437459",
+      "time": "2026-11-30T11:24:42",
+      "country": "Iran",
+      "title_ur": "ٹرمپ کا اسرائیل کو پیغام: پہلے حکومت، پھر ایران پر حملہ",
+      "desc_ur": "امریکی صدر ڈونلڈ ٹرمپ کا کہنا ہے کہ اسرائیل کو مستحکم حکومت بننے سے پہلے ایران پر حملہ نہیں کرنا چاہیے، نیتن یاہو کو حملے کی منظوری نہ دینے کا دعویٰ۔"
+    },
+    {
+      "title": "Trade at Rest: West Coast Rail Delays Hit Holiday Replenishment",
+      "desc": "Delays on the rails at ports could affect the arrival of holiday replenishment goods, and pressure on intermodal, the movement of containers by rail, is mounting.",
+      "source": "gcaptain.com",
+      "url": "https://gcaptain.com/trade-at-rest-west-coast-rail-delays-hit-holiday-replenishment/",
+      "time": "2026-11-30T11:24:11",
+      "country": "International",
+      "title_ur": "آرام پر تجارت: ویسٹ کوسٹ ریل میں تعطیلات کی دوبارہ ادائیگی کو نقصان پہنچا",
+      "desc_ur": "بندرگاہوں پر ریلوں میں تاخیر تعطیلات کی ادائیگی کے سامان کی آمد کو متاثر کر سکتی ہے، اور ریل کے ذریعے کنٹینرز کی نقل و حرکت، انٹرموڈل پر دباؤ بڑھ رہا ہے۔"
+    },
+    {
+      "title": "Trump warns Israel not to attack Iran until it decides who will be prime minister",
+      "desc": "President Donald Trump urged Israel to hold off on military strikes against Iran until leaders form a government after inconclusive parliamentary elections.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/11/30/us-news/trump-warns-israel-not-to-attack-iran-until-it-decides-who-will-be-prime-minister/",
+      "time": "2026-11-30T11:21:43",
+      "country": "Iran",
+      "title_ur": "ٹرمپ نے اسرائیل کو خبردار کیا ہے کہ وہ ایران پر اس وقت تک حملہ نہ کرے جب تک یہ فیصلہ نہ کر لے کہ وزیراعظم کون ہوگا۔",
+      "desc_ur": "صدر ڈونلڈ ٹرمپ نے اسرائیل پر زور دیا کہ وہ ایران کے خلاف فوجی حملے اس وقت تک روکے جب تک کہ لیڈر غیر حتمی پارلیمانی انتخابات کے بعد حکومت نہیں بناتے۔"
+    },
+    {
+      "title": "Crude oil prices today: Brent above $91, WTI at $84; both set to fall 20% in November on Middle East exports",
+      "desc": "At around 10 am on Monday, Brent crude futures was trading 1.03 percent higher at to 91.78 a barrel. US WTI rose 1.18 percent to $84.04.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/markets/crude-oil-prices-today-brent-above-91-wti-at-84-both-set-to-fall-20-in-november-on-middle-east-exports-14091444.html",
+      "time": "2026-11-30T11:19:32",
+      "country": "US",
+      "title_ur": "آج خام تیل کی قیمتیں: برینٹ $91 سے اوپر، WTI $84 پر؛ دونوں نومبر میں مشرق وسطیٰ کی برآمدات میں 20 فیصد گر جائیں گے۔",
+      "desc_ur": "پیر کی صبح تقریباً 10 بجے، برینٹ کروڈ فیوچر 1.03 فیصد بڑھ کر 91.78 فی بیرل پر ٹریڈ کر رہا تھا۔ یو ایس ڈبلیو ٹی آئی 1.18 فیصد بڑھ کر 84.04 ڈالر ہو گیا۔"
+    },
+    {
+      "title": "Spanish Prime Minister Sanchez resigns as leader of the Socialist Party after election loss",
+      "desc": "Pedro Sanchez has resigned as the leader of the Socialist Party after losing the recent national election. The conservative and far-right parties have gained enough seats to form a new government. Sanchez's tenure of over eight years saw significant progressi…",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/news/international/world-news/spanish-prime-minister-sanchez-resigns-as-leader-of-the-socialist-party-after-election-loss/articleshow/136293298.cms",
+      "time": "2026-11-30T11:19:25",
+      "country": "International",
+      "title_ur": "ہسپانوی وزیر اعظم سانچیز نے انتخابات میں شکست کے بعد سوشلسٹ پارٹی کے سربراہ کے عہدے سے استعفیٰ دے دیا۔",
+      "desc_ur": "پیڈرو سانچیز نے حالیہ قومی انتخابات میں شکست کے بعد سوشلسٹ پارٹی کے سربراہ کے عہدے سے استعفیٰ دے دیا ہے۔ قدامت پسند اور انتہائی دائیں بازو کی جماعتوں نے نئی حکومت بنانے کے لیے کافی نشستیں حاصل کر لی ہیں۔ سانچیز کے آٹھ سال سے زیادہ کے دور میں اہم پیش رفت دیکھنے میں آئی…"
+    },
+    {
+      "title": "‘Borderline espionage’? Nvidia CEO and corporate counsel will be interrogated by multiple congressional committees this week",
+      "desc": "Everything you need to know before you reach the office this morning.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/11/30/borderline-espionage-nvidia-jensen-huang-tim-teter-congress-committees/",
+      "time": "2026-11-30T11:18:05",
+      "country": "International",
+      "title_ur": "'بارڈر لائن جاسوسی'؟ Nvidia کے سی ای او اور کارپوریٹ وکیل سے اس ہفتے متعدد کانگریسی کمیٹیاں پوچھ گچھ کریں گی۔",
+      "desc_ur": "ہر وہ چیز جو آپ کو آج صبح دفتر پہنچنے سے پہلے جاننے کی ضرورت ہے۔"
+    },
+    {
+      "title": "Rupee gains nearly 3% in November, logs best monthly rise since 2018",
+      "desc": "The Indian rupee experienced a significant rebound, gaining 64 paise to close at 92.35 against the US dollar. Analysts linked this recovery to foreign fund inflows and a rally in domestic equities. Investor sentiment improved ahead of the release of GDP data …",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-gains-nearly-3-in-november-logs-best-monthly-rise-since-2018/articleshow/136292769.cms",
+      "time": "2026-11-30T11:10:45",
+      "country": "India",
+      "title_ur": "نومبر میں روپے کی قدر میں تقریباً 3% اضافہ ہوا، جو 2018 کے بعد سے بہترین ماہانہ اضافہ ہے۔",
+      "desc_ur": "ہندوستانی روپے نے ایک اہم بحالی کا تجربہ کیا، امریکی ڈالر کے مقابلے میں 64 پیسے بڑھ کر 92.35 پر بند ہوا۔ تجزیہ کاروں نے اس ریکوری کو غیر ملکی فنڈز کی آمد اور ملکی ایکوئٹی میں تیزی سے جوڑا۔ جی ڈی پی کے اعداد و شمار کے اجراء سے پہلے سرمایہ کاروں کے جذبات میں بہتری آئی…"
+    },
+    {
+      "title": "Exclusive-Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+      "desc": "WASHINGTON, Nov 30 : When an Asian client reported a breach on October 29, Guy Segal realized his cybersecurity company had hit its limit.Teams at Israel-based Sygnia Consulting were already overworked after a cascade of cyber intrusions and had no bandwidth …",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/exclusive-overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-6592661",
+      "time": "2026-11-30T11:08:16",
       "country": "Israel",
-      "title_ur": "Mladenov praises Israel's approval of Gaza force deployment: Critical and meaningful",
-      "desc_ur": "Board of Peace envoy Nickolay Mladenov welcomes Israel's approval of the initial deployment of an international force in Gaza, calling it a critical step."
+      "title_ur": "خصوصی طور پر مغلوب سائبر فرمیں AI سے چلنے والے حملوں میں اضافے کے ساتھ ہیک متاثرین کو دور کر دیتی ہیں۔",
+      "desc_ur": "واشنگٹن، 30 نومبر: جب 29 اکتوبر کو ایک ایشیائی کلائنٹ نے خلاف ورزی کی اطلاع دی، گائے سیگل نے محسوس کیا کہ اس کی سائبر سیکیورٹی کمپنی اپنی حد کو چھو چکی ہے۔ اسرائیل میں قائم Sygnia Consulting کی ٹیمیں پہلے ہی سائبر مداخلت کے جھڑپ کے بعد زیادہ کام کر چکی تھیں اور ان کے پاس کوئی بینڈوتھ نہیں تھی …"
     },
     {
-      "title": "The 3 Best Non-MCU Movies From Each Original Avengers Actor, Ranked",
-      "desc": "The original six Avengers actors are all tied to the MCU forever, but they also have impressive careers outside of the superhero genre, too.",
-      "source": "Screen Rant",
-      "url": "https://screenrant.com/original-avengers-actors-best-non-mcu-movies-ranked/",
-      "time": "2026-11-29T22:10:18",
-      "country": "International",
-      "title_ur": "The 3 Best Non-MCU Movies From Each Original Avengers Actor, Ranked",
-      "desc_ur": "The original six Avengers actors are all tied to the MCU forever, but they also have impressive careers outside of the superhero genre, too."
+      "title": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
+      "desc": "The United Arab Emirates agreed to help Japan replenish depleted crude stockpiles and expand its own oil storage capacity in the country, following a similar deal between the Asian nation and Saudi Arabia.",
+      "source": "gcaptain.com",
+      "url": "https://gcaptain.com/uae-agrees-to-help-japan-replenish-its-depleted-crude-stockpiles/",
+      "time": "2026-11-30T11:07:37",
+      "country": "Saudi Arabia",
+      "title_ur": "UAE جاپان کو اپنے ختم شدہ خام ذخیرے کو بھرنے میں مدد کرنے پر راضی ہے۔",
+      "desc_ur": "ایشیائی ملک اور سعودی عرب کے درمیان اسی طرح کے معاہدے کے بعد متحدہ عرب امارات نے جاپان کو خام تیل کے ذخیرے کو بھرنے اور ملک میں تیل ذخیرہ کرنے کی اپنی صلاحیت کو بڑھانے میں مدد کرنے پر اتفاق کیا۔"
     },
     {
-      "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
-      "desc": "Flows of liquefied natural gas out of the Persian Gulf remain severely crimped, and this is hitting gas importers in Asia and Europe hard. There will, however, be no fast-acting relief for that crunch—and this will drive demand destruction and a return to coa…",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
-      "time": "2026-11-29T22:00:00",
-      "country": "Europe",
-      "title_ur": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
-      "desc_ur": "Flows of liquefied natural gas out of the Persian Gulf remain severely crimped, and this is hitting gas importers in Asia and Europe hard. There will, however, be no fast-acting relief for that crunch—and this will drive demand destruction and a return to coa…"
+      "title": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
+      "desc": "The proposal includes a complete ceasefire, ensuring that airports and ports remain open and free from blockade.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis",
+      "time": "2026-11-30T11:07:01",
+      "country": "Saudi Arabia",
+      "title_ur": "حوثیوں کا کہنا ہے کہ ’امن‘ تجویز سعودیوں کے ساتھ ثالثی کے لیے عمان کو بھیجی گئی۔",
+      "desc_ur": "اس تجویز میں مکمل جنگ بندی شامل ہے، اس بات کو یقینی بنانا کہ ہوائی اڈے اور بندرگاہیں کھلی رہیں اور ناکہ بندی سے پاک رہیں۔"
     },
     {
-      "title": "Socialist Prime Minsiter Sanchez Falls as Right-Wing Bloc Soars to Victory in Spanish Election",
-      "desc": "The Socialist government of Prime Minister Pedro Sanchez appears to be coming to a close, with initial results from Sunday's general election pointing to a victory for the right-wing bloc of the centre-right People's Party (PP) and the populist VOX party.\nThe…",
+      "title": "Trump: \"It's Possible\" Iran Used SpaceX's Starlink to Attack American Military",
+      "desc": "SpaceX denied that its satellite internet service Starlink had been used by Iranian attackers, but Trump then immediately blew that apart.",
+      "source": "Jezebel",
+      "url": "https://www.jezebel.com/starlink-spacex-used-by-iran-attack-american-military-forces-denial-trump-quote-pentagon-reports",
+      "time": "2026-11-30T11:05:13",
+      "country": "Iran",
+      "title_ur": "Trump: \"It's Possible\" Iran Used SpaceX's Starlink to Attack American Military",
+      "desc_ur": "اسپیس ایکس نے اس بات کی تردید کی کہ اس کی سیٹلائٹ انٹرنیٹ سروس سٹار لنک کو ایرانی حملہ آوروں نے استعمال کیا تھا، لیکن ٹرمپ نے فوراً ہی اسے اڑا دیا۔"
+    },
+    {
+      "title": "Trump: Israel shouldn't attack Iran before forming govt",
+      "desc": "United States President Donald Trump voiced his opinion that Israel should refrain from attacking Iran until a new government is formed.\"You have to find out who the government is before you go on a s...",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/f9437197d86d9eff",
+      "time": "2026-11-30T11:05:13",
+      "country": "Iran",
+      "title_ur": "ٹرمپ: اسرائیل حکومت بنانے سے پہلے ایران پر حملہ نہ کرے۔",
+      "desc_ur": "امریکی صدر ڈونلڈ ٹرمپ نے اپنی رائے کا اظہار کرتے ہوئے کہا کہ اسرائیل کو نئی حکومت کے قیام تک ایران پر حملہ کرنے سے گریز کرنا چاہیے، \"آپ کو یہ معلوم کرنا ہوگا کہ حکومت کون ہے؟"
+    },
+    {
+      "title": "Firms selling arms to Israel, Syria and Myanmar to be denied Welsh government support",
+      "desc": "The government's new ethics rules will ban support to firms selling arms to Israel, Myanmar and Syria.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cqkg7j0jx42wo",
+      "time": "2026-11-30T11:04:19",
+      "country": "Israel",
+      "title_ur": "اسرائیل، شام اور میانمار کو ہتھیار فروخت کرنے والی کمپنیوں کو ویلش حکومت کی حمایت سے انکار کر دیا جائے گا۔",
+      "desc_ur": "حکومت کے نئے اخلاقی قوانین اسرائیل، میانمار اور شام کو اسلحہ فروخت کرنے والی فرموں کی حمایت پر پابندی لگا دیں گے۔"
+    },
+    {
+      "title": "World Leaders Cheer Spanish Right-Wing Bloc Election Victory",
+      "desc": "Numerous international heads of state and politicians around the world extended their congratulations to the Spanish centre-right People’s Party (PP) and the anti mass-migration VOX parties over their victory in Sunday's snap elections.\nThe post World Leaders…",
       "source": "Breitbart News",
-      "url": "https://www.breitbart.com/europe/2026/11/29/socialist-sanchez-falls-as-right-wing-bloc-soars-to-victory-in-spanish-election/",
-      "time": "2026-11-29T21:54:55",
-      "country": "International",
-      "title_ur": "Socialist Prime Minsiter Sanchez Falls as Right-Wing Bloc Soars to Victory in Spanish Election",
-      "desc_ur": "The Socialist government of Prime Minister Pedro Sanchez appears to be coming to a close, with initial results from Sunday's general election pointing to a victory for the right-wing bloc of the centre-right People's Party (PP) and the populist VOX party.\nThe…"
+      "url": "https://www.breitbart.com/europe/2026/11/30/world-leaders-celebrate-spanish-right-wing-bloc-victory-in-snap-elections/",
+      "time": "2026-11-30T11:03:11",
+      "country": "US",
+      "title_ur": "عالمی رہنما ہسپانوی دائیں بازو کے بلاک کی انتخابی فتح پر خوش ہیں۔",
+      "desc_ur": "متعدد بین الاقوامی سربراہان مملکت اور دنیا بھر کے سیاست دانوں نے اتوار کے سنیپ انتخابات میں کامیابی پر ہسپانوی سینٹر رائٹ پیپلز پارٹی (PP) اور بڑے پیمانے پر ہجرت مخالف VOX پارٹیوں کو مبارکباد دی۔\nThe post عالمی رہنما…"
+    },
+    {
+      "title": "Spain’s right triumphs, cheering Trump and sending shockwaves across Europe",
+      "desc": "Hailed in the White House and by the global right, the triumph of conservative and far-right parties in Spain’s election sent shockwaves across Europe on Monday.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928",
+      "time": "2026-11-30T11:02:37",
+      "country": "US",
+      "title_ur": "اسپین کی دائیں فتح، ٹرمپ کو خوش کر رہی ہے اور پورے یورپ میں صدمے کی لہریں بھیج رہی ہے۔",
+      "desc_ur": "وائٹ ہاؤس میں اور عالمی دائیں بازو کی جانب سے اسپین کے انتخابات میں قدامت پسند اور انتہائی دائیں بازو کی جماعتوں کی فتح نے پیر کو پورے یورپ میں صدمے کی لہریں بھیج دیں۔"
     }
   ],
   "pakistan": [
     {
-      "title": "‘The big investors are afraid’: US-Iran war prompts Pakistanis to rethink Dubai property bets",
-      "desc": "The war has shaken Dubai's reputation as a safe haven for Pakistani wealth, drawing fresh interest to Karachi's rising property market. Experts tell CNA the country’s investors are increasingly reconsidering where to put new funds rather than pulling out exis…",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/big-investors-are-afraid-us-iran-war-prompts-pakistanis-rethink-dubai-property-bets-6587231",
-      "time": "2026-11-29T22:00:00",
+      "title": "Who is Akshata Honnavar? Meet the Bengaluru girl managing Punjabi singer Diljit Dosanjh’s Aura Tour 2026",
+      "desc": "Diljit Dosanjh recently introduced Akshata Honnavar, the woman managing his Aura World Tour, at his Bengaluru concert. With over a decade of experience in live entertainment, she has worked on major sporting events and international concerts. Here's a look at…",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/industry/media/who-is-akshata-honnavar-meet-the-bengaluru-girl-managing-punjabi-singer-diljit-dosanjh-s-aura-tour-2026-11796029964259.html",
+      "time": "2026-11-30T10:42:28",
       "country": "Pakistan",
-      "title_ur": "‘The big investors are afraid’: US-Iran war prompts Pakistanis to rethink Dubai property bets",
-      "desc_ur": "The war has shaken Dubai's reputation as a safe haven for Pakistani wealth, drawing fresh interest to Karachi's rising property market. Experts tell CNA the country’s investors are increasingly reconsidering where to put new funds rather than pulling out exis…"
+      "title_ur": "اکشتا ہوناور کون ہیں؟ پنجابی گلوکار دلجیت دوسانجھ کے اورا ٹور 2026 کا انتظام کرنے والی بنگلورو لڑکی سے ملو",
+      "desc_ur": "دلجیت دوسانجھ نے حال ہی میں اپنے بنگلورو کنسرٹ میں اکشتا ہوناور کو متعارف کرایا، جو اپنے اورا ورلڈ ٹور کا انتظام کر رہی ہے۔ لائیو انٹرٹینمنٹ میں ایک دہائی سے زیادہ کے تجربے کے ساتھ، اس نے کھیلوں کے بڑے ایونٹس اور بین الاقوامی کنسرٹس میں کام کیا ہے۔ یہاں پر ایک نظر ہے…"
     },
     {
-      "title": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikes - Euronews.com",
-      "desc": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikesEuronews.com Pakistan Sends Troops to Saudi Arabia for Defense Amid War With HouthisThe New York Times Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacksABC…",
-      "source": "Slashdot.org",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=186908753",
-      "time": "2026-11-29T20:52:57",
+      "title": "Which country consumes the most meat per person?",
+      "desc": "Meat consumption around the globe has surged, propelled by a growing population and increasing income levels. Tonga tops the list for meat consumption per capita, followed closely by Mongolia and Saint Vincent and the Grenadines. While China leads in total me…",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/etimes/trending/which-country-consumes-the-most-meat-per-person/articleshow/136275784.cms",
+      "time": "2026-11-30T10:41:30",
       "country": "Pakistan",
-      "title_ur": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikes - Euronews.com",
-      "desc_ur": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikesEuronews.com Pakistan Sends Troops to Saudi Arabia for Defense Amid War With HouthisThe New York Times Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacksABC…"
+      "title_ur": "کون سا ملک فی شخص سب سے زیادہ گوشت کھاتا ہے؟",
+      "desc_ur": "بڑھتی ہوئی آبادی اور بڑھتی ہوئی آمدنی کی وجہ سے دنیا بھر میں گوشت کی کھپت میں اضافہ ہوا ہے۔ فی کس گوشت کی کھپت میں ٹونگا سرفہرست ہے، اس کے بعد منگولیا اور سینٹ ونسنٹ اور گریناڈائنز ہیں۔ جبکہ چین مجموعی طور پر مجھ میں سب سے آگے ہے…"
+    },
+    {
+      "title": "Pakistan PM Shehbaz Sharif to visit Russia, hold talks with Putin - what is on agenda",
+      "desc": "Pakistan Prime Minister Shehbaz Sharif will visit Russia from November 30 to December 3 for discussions. He will meet with President Vladimir Putin to focus on trade and energy issues. The visit will include a Pakistan-Russia Business Forum to promote partner…",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-pm-shehbaz-sharif-to-visit-russia-hold-talks-with-putin-what-is-on-agenda/articleshow/136291104.cms",
+      "time": "2026-11-30T10:30:32",
+      "country": "Pakistan",
+      "title_ur": "پاکستان کے وزیر اعظم شہباز شریف کا دورہ روس، پیوٹن سے بات چیت - ایجنڈے میں کیا ہے؟",
+      "desc_ur": "پاکستان کے وزیر اعظم شہباز شریف 30 نومبر سے 3 دسمبر تک بات چیت کے لیے روس کا دورہ کریں گے۔ وہ صدر ولادیمیر پوٹن سے ملاقات کریں گے تاکہ تجارت اور توانائی کے مسائل پر توجہ مرکوز کی جا سکے۔ اس دورے میں شراکت داری کو فروغ دینے کے لیے پاکستان روس بزنس فورم شامل ہو گا۔"
     }
   ],
   "business": {
-    "quote": "Do not save what is left after spending, but spend what is left after saving.",
-    "author": "Warren Buffett",
-    "quote_ur": "خرچ کرنے کے بعد جو بچے اسے مت بچاؤ، بلکہ بچانے کے بعد جو بچے اسے خرچ کرو۔"
+    "quote": "It's not how much money you make, but how much money you keep.",
+    "author": "Robert Kiyosaki",
+    "quote_ur": "یہ نہیں کہ آپ کتنا کماتے ہیں، بلکہ یہ ہے کہ آپ کتنا رکھتے ہیں۔"
   },
   "weather": {
     "city": "Lahore",
@@ -186,7 +196,7 @@
       {
         "date": "2026-12-01",
         "day": "منگل",
-        "high": 23,
+        "high": 22,
         "low": 12,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
@@ -195,7 +205,7 @@
       {
         "date": "2026-12-02",
         "day": "بدھ",
-        "high": 22,
+        "high": 21,
         "low": 13,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
@@ -205,37 +215,37 @@
         "date": "2026-12-03",
         "day": "جمعرات",
         "high": 21,
-        "low": 13,
-        "condition": "Overcast",
-        "condition_ur": "ابر آلود",
+        "low": 12,
+        "condition": "Light Drizzle",
+        "condition_ur": "ہلکی بوندا باندی",
         "precip": 0
       },
       {
         "date": "2026-12-04",
         "day": "جمعہ",
-        "high": 21,
-        "low": 13,
-        "condition": "Overcast",
-        "condition_ur": "ابر آلود",
-        "precip": 18
+        "high": 19,
+        "low": 14,
+        "condition": "Light Drizzle",
+        "condition_ur": "ہلکی بوندا باندی",
+        "precip": 26
       },
       {
         "date": "2026-12-05",
         "day": "ہفتہ",
-        "high": 21,
+        "high": 19,
         "low": 13,
         "condition": "Light Drizzle",
         "condition_ur": "ہلکی بوندا باندی",
-        "precip": 19
+        "precip": 31
       },
       {
         "date": "2026-12-06",
         "day": "اتوار",
-        "high": 19,
+        "high": 21,
         "low": 11,
         "condition": "Light Drizzle",
         "condition_ur": "ہلکی بوندا باندی",
-        "precip": 15
+        "precip": 24
       },
       {
         "date": "2026-12-07",
@@ -244,7 +254,7 @@
         "low": 10,
         "condition": "Clear",
         "condition_ur": "صاف",
-        "precip": 8
+        "precip": 6
       }
     ]
   },
