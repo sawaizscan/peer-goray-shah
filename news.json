@@ -1,179 +1,158 @@
 {
-  "generated": "2026-12-04T16:16:59Z",
+  "generated": "2026-12-04T23:24:50Z",
   "world": [
     {
-      "title": "Israel's billionaire club expands to 41, up by eight from 2025",
-      "desc": "According to Swiss bank UBS's 2026 Billionaire Report, the number of billionaires in Israel rose from 36 to 41, and their combined wealth surged 25.3% to $135.4 billion.",
-      "source": "The Jerusalem Post",
-      "url": "https://www.jpost.com/business-and-innovation/all-news/article-917036",
-      "time": "2026-12-03T16:09:46",
-      "country": "Israel",
-      "title_ur": "اسرائیل کا ارب پتی کلب 2025 سے آٹھ بڑھ کر 41 ہو گیا۔",
-      "desc_ur": "سوئس بینک UBS کی 2026 بلینیئر رپورٹ کے مطابق اسرائیل میں ارب پتیوں کی تعداد 36 سے بڑھ کر 41 ہو گئی اور ان کی مشترکہ دولت 25.3 فیصد بڑھ کر 135.4 بلین ڈالر تک پہنچ گئی۔"
-    },
-    {
-      "title": "Nvidia Changes Its Tune on China Chip Smuggling as Jensen Huang Turns Conciliatory After Year of Denials",
-      "desc": "Jensen Huang has adopted a more conciliatory tone on alleged Nvidia chip diversion to China, acknowledging smuggling as a complex problem and announcing new compliance safeguards.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/nvidia-ceo-huang-china-chip-smuggling-hearings-1879762",
-      "time": "2026-12-03T16:09:43",
-      "country": "China",
-      "title_ur": "این ویڈیا نے چائنا چپ اسمگلنگ پر اپنی دھن تبدیل کی کیونکہ جینسن ہوانگ نے سال بھر کے انکار کے بعد صلح کر لی",
-      "desc_ur": "جینسن ہوانگ نے مبینہ طور پر Nvidia چپ کے چین کی طرف موڑ دینے پر زیادہ مفاہمت آمیز لہجہ اپنایا ہے، اسمگلنگ کو ایک پیچیدہ مسئلہ تسلیم کرتے ہوئے اور تعمیل کے نئے تحفظات کا اعلان کیا ہے۔"
-    },
-    {
-      "title": "Israel Killed Two of My Colleagues in Gaza. Where Was the Board of Peace?",
-      "desc": "As head of Doctors Without Borders in the Palestinian territories, I have witnessed the fundamental failures of an institution that cannot hold Israel accountable, cannot represent Palestinians, and cannot deliver relief to those who urgently need it",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/opinion/2026-12-03/ty-article-opinion/.premium/israel-killed-two-of-my-colleagues-in-gaza-where-was-the-board-of-peace/000001a2-3854-d4e3-a3a6-fb7fabe20000",
-      "time": "2026-12-03T16:09:07",
-      "country": "Israel",
-      "title_ur": "اسرائیل نے غزہ میں میرے دو ساتھیوں کو قتل کر دیا۔ کہاں تھا امن بورڈ؟",
-      "desc_ur": "فلسطینی علاقوں میں ڈاکٹرز ودآؤٹ بارڈرز کے سربراہ کی حیثیت سے، میں نے ایک ایسے ادارے کی بنیادی ناکامیوں کا مشاہدہ کیا ہے جو اسرائیل کو جوابدہ نہیں ٹھہرا سکتا، فلسطینیوں کی نمائندگی نہیں کر سکتا، اور ان لوگوں کو ریلیف نہیں پہنچا سکتا جنہیں اس کی فوری ضرورت ہے۔"
-    },
-    {
-      "title": "Israel Adesanya reacts to last-second opponent switch for UFC Saudi Arabia",
-      "desc": "Israel Adesanya unbothered by new UFC Saudi Arabia matchup",
-      "source": "MMA Fighting",
-      "url": "https://www.mmafighting.com/ufc/524378/israel-adesanya-reacts-to-last-second-opponent-switch-for-ufc-saudi-arabia",
-      "time": "2026-12-03T16:08:59",
-      "country": "Israel",
-      "title_ur": "اسرائیل ایڈیسانیا نے UFC سعودی عرب کے لیے آخری دوسرے مخالف سوئچ پر ردعمل ظاہر کیا۔",
-      "desc_ur": "اسرائیل ایڈیسانیا نئے UFC سعودی عرب میچ اپ سے بے پرواہ ہے۔"
-    },
-    {
-      "title": "Deloitte Top 200: Channel Infrastructure’s James Miller named Chairperson of the Year",
-      "desc": "Channel delivered 93 million litres of diesel storage in just nine weeks.",
-      "source": "New Zealand Herald",
-      "url": "https://www.nzherald.co.nz/business/business-reports/dynamic-business/deloitte-top-200-channel-infrastructures-james-miller-named-chairperson-of-the-year/premium/UYEWQWE64NG6VIWA4OQR3QEY4I/",
-      "time": "2026-12-03T16:03:00",
-      "country": "US",
-      "title_ur": "ڈیلوئٹ ٹاپ 200: چینل انفراسٹرکچر کے جیمز ملر کو چیئرپرسن آف دی ایئر نامزد کیا گیا۔",
-      "desc_ur": "چینل نے صرف نو ہفتوں میں 93 ملین لیٹر ڈیزل اسٹوریج فراہم کیا۔"
-    },
-    {
-      "title": "Deloitte Top 200: Scales Corp crowned Company of the Year",
-      "desc": "Scales edges Skellerup and Channel Infrastructure for Company of the Year title.",
-      "source": "New Zealand Herald",
-      "url": "https://www.nzherald.co.nz/business/business-reports/dynamic-business/deloitte-top-200-scales-corp-crowned-company-of-the-year/premium/PZZYMGWM25FXNKQFKT6IF76LZA/",
-      "time": "2026-12-03T16:02:00",
+      "title": "Organizers of Toronto event tied to federally listed terrorist group slam shutdown, voice support for Hamas",
+      "desc": "Organizers of a Toronto conference police shut down this week for its connection to Masar Badil — a recently designated terrorist entity in Canada — say they see it as their \"duty to uplift\" Palestinian resistance including militant groups Hamas and Palestini…",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/toronto/toronto-conference-shutdown-terrorism-9.7447107",
+      "time": "2026-12-03T23:18:32",
       "country": "International",
-      "title_ur": "Deloitte Top 200: Scales Corp کو سال کی بہترین کمپنی کا تاج پہنایا گیا۔",
-      "desc_ur": "کمپنی آف دی ایئر ٹائٹل کے لیے سکیلز ایجز سکیلرپ اور چینل انفراسٹرکچر۔"
+      "title_ur": "ٹورنٹو ایونٹ کے منتظمین وفاقی طور پر فہرست میں شامل دہشت گرد گروپ سے منسلک ہیں، حماس کے لیے آواز کی حمایت",
+      "desc_ur": "ٹورنٹو کانفرنس پولیس کے منتظمین نے اس ہفتے مسار بادل سے اس کے تعلق کی وجہ سے بند کر دیا – کینیڈا میں حال ہی میں نامزد دہشت گرد ادارہ – کا کہنا ہے کہ وہ اسے فلسطینی مزاحمت کو بلند کرنا اپنا فرض سمجھتے ہیں جن میں عسکریت پسند گروپ حماس اور فلسطینی…"
     },
     {
-      "title": "Vance Speech at Christian University Draws Mixed Reactions From Conservatives",
-      "desc": "\"Apparently, he’s running as a Bernie Sanders/James Talarico/Elizabeth Warren Democrat who just doesn’t like abortion or immigration.\"\nThe post Vance Speech at Christian University Draws Mixed Reactions From Conservatives first appeared on Le·gal In·sur·rec·t…",
-      "source": "Legalinsurrection.com",
-      "url": "https://legalinsurrection.com/2026/12/j-d-vance-speech-at-christian-university-draws-mixed-reactions-from-conservatives/",
-      "time": "2026-12-03T16:00:56",
-      "country": "US",
-      "title_ur": "کرسچن یونیورسٹی میں وینس کی تقریر نے قدامت پسندوں سے ملے جلے ردعمل کا اظہار کیا۔",
-      "desc_ur": "\"بظاہر، وہ برنی سینڈرز / جیمز ٹالاریکو / الزبتھ وارن ڈیموکریٹ کے طور پر چل رہا ہے جو صرف اسقاط حمل یا امیگریشن کو پسند نہیں کرتا ہے۔\"\nThe post کرسچن یونیورسٹی میں وینس کی تقریر نے قدامت پسندوں کی جانب سے ملے جلے رد عمل کا اظہار کیا appeared first on Le·gal Insur·rec·t…"
-    },
-    {
-      "title": "Twenty years of BDS: the challenge of turning solidarity into political action",
-      "desc": "The BDS Movement's European Regional Conference mobilized hundreds of activists at a crucial moment in the struggle for Palestinian liberation.",
-      "source": "Mondoweiss",
-      "url": "https://mondoweiss.net/2026/12/twenty-years-of-bds-the-challenge-of-turning-solidarity-into-political-action/",
-      "time": "2026-12-03T16:00:39",
-      "country": "Europe",
-      "title_ur": "بی ڈی ایس کے بیس سال: یکجہتی کو سیاسی عمل میں بدلنے کا چیلنج",
-      "desc_ur": "بی ڈی ایس موومنٹ کی یورپی علاقائی کانفرنس نے فلسطین کی آزادی کی جدوجہد کے ایک اہم لمحے میں سینکڑوں کارکنوں کو متحرک کیا۔"
-    },
-    {
-      "title": "European Component Distribution Up 30.2% in 2026 as Q3 Sets a Record",
-      "desc": "DMASS Europe reports the European electronic component distribution market at €15.0 billion for the first nine months of 2026, up 30.2% year on year, with a record third quarter of €5.4 billion.\nThe post European Component Distribution Up 30.2% in 2026 as Q3 …",
-      "source": "Open-electronics.org",
-      "url": "https://www.open-electronics.org/european-component-distribution-up-30-2-in-2026-as-q3-sets-a-record/",
-      "time": "2026-12-03T16:00:00",
-      "country": "Europe",
-      "title_ur": "یورپی اجزاء کی تقسیم 2026 میں 30.2 فیصد بڑھ گئی کیونکہ Q3 نے ایک ریکارڈ قائم کیا",
-      "desc_ur": "DMASS یورپ نے 2026 کے پہلے نو مہینوں کے لیے یورپی الیکٹرانک اجزاء کی تقسیم کی مارکیٹ €15.0 بلین کی رپورٹ کی ہے، جو کہ سالانہ 30.2% زیادہ ہے، جو کہ €5.4 بلین کی تیسری سہ ماہی میں ریکارڈ ہے۔\n2026 میں Q3 کے طور پر یورپی اجزاء کی تقسیم میں 30.2 فیصد اضافہ…"
-    },
-    {
-      "title": "Bennett’s demands backfire in Israel, leaving Netanyahu’s future in doubt",
-      "desc": "Netanyahu may be running out of political lifelines, but Israeli opposition still faces hurdles.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt",
-      "time": "2026-12-03T15:53:12",
-      "country": "Israel",
-      "title_ur": "بینیٹ کے مطالبات نے اسرائیل میں الٹا فائر کیا، نیتن یاہو کے مستقبل کو شک میں ڈال دیا۔",
-      "desc_ur": "نیتن یاہو سیاسی لائف لائنز سے باہر نکل رہے ہیں، لیکن اسرائیلی اپوزیشن کو اب بھی رکاوٹوں کا سامنا ہے۔"
-    },
-    {
-      "title": "Trump Pounces On Nobel Committee Changes As Proof He Was Snubbed: 'This Is The Reason'",
-      "desc": "The head of the Nobel Peace Prize committee was effectively ousted this week, which President Donald Trump used as an opportunity to reiterate his gripes.",
-      "source": "HuffPost",
-      "url": "https://www.huffpost.com/entry/trump-pounces-nobel-peace-prize-snub-committee-head-ouster-this-is-the-reason_n_6b1178abe4b06d3107a3ac97",
-      "time": "2026-12-03T15:51:56",
-      "country": "US",
-      "title_ur": "ٹرمپ نے ثبوت کے طور پر نوبل کمیٹی کی تبدیلیوں پر حملہ کیا: 'یہ ہے وجہ'",
-      "desc_ur": "نوبل امن انعام کمیٹی کے سربراہ کو اس ہفتے مؤثر طریقے سے معزول کر دیا گیا، جسے صدر ڈونلڈ ٹرمپ نے اپنی گرفت کو دہرانے کے لیے ایک موقع کے طور پر استعمال کیا۔"
-    },
-    {
-      "title": "Report: Nvidia Chips Used to Train Chinese Satellite Sold to Iran and Used to Attack American Bases",
-      "desc": "Nvidia chips were used to train AI on a Chinese-built satellite that was later sold to Iran's Revolutionary Guard, according to documents reviewed by CNBC. The Iranian military then reportedly used the satellite to assist its attacks on American bases.\nThe po…",
-      "source": "Breitbart News",
-      "url": "https://www.breitbart.com/tech/2026/12/03/report-nvidia-chips-used-to-train-chinese-satellite-sold-to-iran-and-used-to-attack-american-bases/",
-      "time": "2026-12-03T15:50:21",
+      "title": "We Must Stop Funding Trump’s War in Iran",
+      "desc": "Senator Tammy Duckworth calls to end funding for \"the president’s unjustified, unconstitutional, counterproductive, and deeply unpopular conflict.\"",
+      "source": "Time",
+      "url": "https://time.com/article/2026/12/03/we-must-stop-funding-trump-s-war-in-iran/",
+      "time": "2026-12-03T23:16:05",
       "country": "Iran",
-      "title_ur": "رپورٹ: Nvidia چپس ایران کو فروخت کیے جانے والے چینی سیٹلائٹ کو تربیت دینے اور امریکی اڈوں پر حملہ کرنے کے لیے استعمال کیے گئے",
-      "desc_ur": "Nvidia چپس کا استعمال چینی ساختہ سیٹلائٹ پر AI کو تربیت دینے کے لیے کیا گیا تھا جسے بعد میں ایران کے پاسداران انقلاب کو فروخت کر دیا گیا، CNBC کی طرف سے جائزہ لینے والی دستاویزات کے مطابق۔ ایرانی فوج نے مبینہ طور پر اس سیٹلائٹ کو امریکی اڈوں پر حملوں میں مدد کے لیے استعمال کیا۔\nپو…"
+      "title_ur": "ہمیں ایران میں ٹرمپ کی جنگ کی فنڈنگ ​​بند کرنی چاہیے۔",
+      "desc_ur": "سینیٹر ٹمی ڈک ورتھ نے \"صدر کے غیر منصفانہ، غیر آئینی، غیر پیداواری، اور گہرے غیر مقبول تنازع\" کے لیے فنڈنگ ​​ختم کرنے کا مطالبہ کیا۔"
     },
     {
-      "title": "Politics Polls on X: \"New figures released by the Department for Health show the number of abortions in England and Wales hit a record high at 291,440 in 2024. Should it be legal or illegal to have an abortion in the UK?  #Poll\" / X",
-      "desc": "Politics Polls on X: \"New figures released by the Department for Health show the number of abortions in England and Wales hit a record high at 291,440 in 2024. Should it be legal or illegal to have an abortion in the UK?  #Poll\" / Xx.com",
-      "source": "X.com",
-      "url": "https://x.com/PoliticsPollss/status/2128452958186512697",
-      "time": "2026-12-03T15:45:55",
-      "country": "UK",
-      "title_ur": "پولیٹکس پولس آن ایکس: \"محکمہ برائے صحت کے جاری کردہ نئے اعداد و شمار بتاتے ہیں کہ انگلینڈ اور ویلز میں اسقاط حمل کی تعداد 2024 میں 291,440 ریکارڈ کی گئی ہے۔ کیا برطانیہ میں اسقاط حمل کرانا قانونی ہے یا غیر قانونی؟ #پول\" / X",
-      "desc_ur": "پولیٹکس پولز آن ایکس: \"محکمہ برائے صحت کے جاری کردہ نئے اعداد و شمار بتاتے ہیں کہ انگلینڈ اور ویلز میں اسقاط حمل کی تعداد 2024 میں 291,440 ریکارڈ کی گئی ہے۔ کیا برطانیہ میں اسقاط حمل کرانا قانونی ہے یا غیر قانونی؟ #پول\" / Xx.com"
-    },
-    {
-      "title": "Oxygen production halts at central ambulance station due to fuel shortage, Gaza Health Ministry says",
-      "desc": "Ministry warns power cuts could also disable refrigerators used to store sensitive medicines, serums and vaccines",
-      "source": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/middle-east/oxygen-production-halts-at-central-ambulance-station-due-to-fuel-shortage-gaza-health-ministry-says/4146953",
-      "time": "2026-12-03T15:45:33",
+      "title": "Israeli bid to oust Netanyahu pushes past last-minute hurdles - NBC News",
+      "desc": "Israeli bid to oust Netanyahu pushes past last-minute hurdlesNBC News Eisenkot Overcomes Political Snag in Israel in Effort to Oust NetanyahuThe New York Times Yashar says party chiefs agreed on next steps to form new gov't 'ASAP,' after B'Yachad MKs split fr…",
+      "source": "Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186954859",
+      "time": "2026-12-03T23:13:18",
       "country": "Israel",
-      "title_ur": "غزہ کی وزارت صحت کا کہنا ہے کہ ایندھن کی قلت کی وجہ سے مرکزی ایمبولینس اسٹیشن پر آکسیجن کی پیداوار رک گئی ہے۔",
-      "desc_ur": "وزارت نے خبردار کیا ہے کہ بجلی کی کٹوتی حساس ادویات، سیرم اور ویکسین کو ذخیرہ کرنے کے لیے استعمال ہونے والے ریفریجریٹرز کو بھی غیر فعال کر سکتی ہے"
+      "title_ur": "نیتن یاہو کو ہٹانے کی اسرائیلی کوشش نے آخری لمحات کی رکاوٹوں کو آگے بڑھایا - NBC News",
+      "desc_ur": "نیتن یاہو کو بے دخل کرنے کی اسرائیلی کوشش نے آخری لمحات کی رکاوٹوں کو آگے بڑھایا این بی سی نیوز آئزن کوٹ نے نیتن یاہو کو بے دخل کرنے کی کوشش میں اسرائیل میں سیاسی رکاوٹ پر قابو پالیا نیویارک ٹائمز یاشار کا کہنا ہے کہ پارٹی کے سربراہوں نے B'Yachad MKs کی تقسیم کے بعد نئی حکومت 'ASAP' بنانے کے اگلے اقدامات پر اتفاق کیا ہے…"
     },
     {
-      "title": "Trump Flips Out Over Report He Wants to Replace Pete Hegseth",
-      "desc": "President Trump is vehemently denying reports that he has inquired about replacements for Secretary of Defense Pete Hegseth. On Wednesday, The Washington Post reported that Trump has asked his inner circle and allies about who could take over for the secretar…",
-      "source": "The New Republic",
-      "url": "https://newrepublic.com/post/218564/trump-reaction-report-replace-pete-hegseth",
-      "time": "2026-12-03T15:43:01",
+      "title": "Inside Yashar's faction meeting: Divisions over minority government and draft framework",
+      "desc": "With three days remaining before Eisenkot's mandate expires, quotes published by Channel 12 News reveal divisions within his faction over a unity or minority government.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/437822",
+      "time": "2026-12-03T23:13:13",
+      "country": "International",
+      "title_ur": "یاشار کے دھڑے کی میٹنگ کے اندر: اقلیتی حکومت اور ڈرافٹ فریم ورک پر تقسیم",
+      "desc_ur": "آئزن کوٹ کے مینڈیٹ کی میعاد ختم ہونے میں تین دن باقی رہ گئے ہیں، چینل 12 نیوز کی طرف سے شائع ہونے والے اقتباسات سے پتہ چلتا ہے کہ ان کے دھڑے میں اتحاد یا اقلیتی حکومت پر اختلافات ہیں۔"
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "desc": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possib…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "time": "2026-12-03T23:12:10",
       "country": "US",
-      "title_ur": "ٹرمپ اس رپورٹ پر پلٹ گئے کہ وہ پیٹ ہیگستھ کی جگہ لینا چاہتے ہیں۔",
-      "desc_ur": "صدر ٹرمپ ان خبروں کی سختی سے تردید کر رہے ہیں کہ انہوں نے سیکرٹری دفاع پیٹ ہیگستھ کی تبدیلی کے بارے میں دریافت کیا ہے۔ بدھ کے روز، واشنگٹن پوسٹ نے رپورٹ کیا کہ ٹرمپ نے اپنے اندرونی حلقے اور اتحادیوں سے پوچھا ہے کہ سیکرٹری کا عہدہ کون سنبھال سکتا ہے…"
-    }
-  ],
-  "pakistan": [
-    {
-      "title": "Nuclear-Armed Pakistan to Send Troops to Saudi Arabia as Houthi Missiles Kill Dozens of Yemeni Soldiers on Saudi Soil",
-      "desc": "Pakistan’s military announced on Nov.\nThe post Nuclear-Armed Pakistan to Send Troops to Saudi Arabia as Houthi Missiles Kill Dozens of Yemeni Soldiers on Saudi Soil appeared first on The Gateway Pundit.",
-      "source": "Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/12/nuclear-armed-pakistan-send-troops-saudi-arabia-as/",
-      "time": "2026-12-03T16:15:40",
-      "country": "Pakistan",
-      "title_ur": "ایٹمی ہتھیاروں سے لیس پاکستان سعودی عرب میں فوج بھیجے گا کیونکہ حوثی میزائلوں نے سعودی سرزمین پر درجنوں یمنی فوجیوں کو ہلاک کر دیا",
-      "desc_ur": "پاکستانی فوج نے نومبر کو اعلان کیا۔\nThe post جوہری ہتھیاروں سے لیس پاکستان سعودی عرب میں فوج بھیجے گا کیونکہ حوثی میزائلوں سے سعودی سرزمین پر درجنوں یمنی فوجی ہلاک appeared first on The Gateway Pundit."
+      "title_ur": "سلیکن ویلی، کیا یہ تمہارا بادشاہ ہے؟",
+      "desc_ur": "آپ جانتے ہیں، مجھے بہت سے AI-بوسٹروں نے بتایا تھا کہ Jensen Huang ایک ناگزیر ذہین تھا، کہ Nvidia - نہیں، پوری AI انڈسٹری - اس کے بغیر ممکن نہیں ہے، کہ وہ زبردست طور پر قابل تھا اور اس نے سپلائی چین کے سودوں پر گفت و شنید کی تھی جس کا کوئی اور امکان نہیں تھا۔"
     },
     {
-      "title": "Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
-      "desc": "US curbs UAE branches of Pakistan's UBL, alleging facilitation of $775m in transactions linked to Iran’s shadow banking.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting",
-      "time": "2026-12-03T16:14:19",
-      "country": "Pakistan",
-      "title_ur": "پاکستان سے یو اے ای: ایران کا 'شیڈو بینکنگ' نیٹ ورک امریکہ کس کو نشانہ بنا رہا ہے؟",
-      "desc_ur": "امریکہ نے ایران کی شیڈو بینکنگ سے منسلک لین دین میں 775 ملین ڈالر کی سہولت فراہم کرنے کا الزام لگاتے ہوئے پاکستان کی UBL کی UAE شاخوں پر پابندی لگا دی۔"
+      "title": "Mamdani hires $40K ‘artist in residence’ who called Gaza worse than Auschwitz",
+      "desc": "Mayor Zohran Mamdani hired a pal of his and his wife’s as a $40,000 “artist in residence” – and she’s an anti-Israel cartoonist who once called Gaza worse than Auschwitz. Hizzoner called Mona Chalabi the first-ever NYC Public Artist-in-Residence, who will use…",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/03/us-news/mamdani-hires-40k-artist-in-residence-who-called-gaza-worse-than-auschwitz/",
+      "time": "2026-12-03T23:12:07",
+      "country": "Israel",
+      "title_ur": "مامدانی نے 40 ہزار ڈالر میں 'رہائش میں آرٹسٹ' کی خدمات حاصل کیں جس نے غزہ کو آشوٹز سے بدتر کہا",
+      "desc_ur": "میئر ظہران مامدانی نے اپنے اور اپنی اہلیہ کے ایک دوست کو $40,000 \"رہائش میں آرٹسٹ\" کے طور پر رکھا – اور وہ ایک اسرائیل مخالف کارٹونسٹ ہیں جنہوں نے کبھی غزہ کو آشوٹز سے بھی بدتر کہا تھا۔ Hizzoner نے مونا چالبی کو پہلی بار NYC پبلک آرٹسٹ ان ریزیڈنس کہا، جو استعمال کرے گی…"
+    },
+    {
+      "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
+      "desc": "Google LLC today launched Pillowfort, an experimental browser-based canvas from its Google Labs division for building 2D and 3D games with help from artificial intelligence. Pillowfort is aimed at game makers who want AI to take on the grunt work of developme…",
+      "source": "SiliconANGLE News",
+      "url": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/",
+      "time": "2026-12-03T23:08:39",
+      "country": "International",
+      "title_ur": "گوگل نے 2D اور 3D گیمز بنانے کے لیے Pillowfort، براؤزر پر مبنی AI کینوس لانچ کیا۔",
+      "desc_ur": "Google LLC نے آج Pillowfort لانچ کیا، ایک تجرباتی براؤزر پر مبنی کینوس جو اس کے Google Labs ڈویژن سے مصنوعی ذہانت کی مدد سے 2D اور 3D گیمز بنانے کے لیے ہے۔ Pillowfort کا مقصد گیم بنانے والوں کے لیے ہے جو چاہتے ہیں کہ AI ترقی کے کام کو آگے بڑھائے۔"
+    },
+    {
+      "title": "Sen. Rick Scott On Putin: “The Best Day Will Be The Day He Dies And He Stops All This.”",
+      "desc": "Full Interview: Full Transcript: Guy Benson: Let’s bring in our first guest, U.S. Senator Rick Scott of Florida. Senator, welcome back. Sen. Rick Scott: Well, it’s great to be with you. I think that’s a great bill. I think it’s going to help make us more ener…",
+      "source": "Fox News",
+      "url": "https://radio.foxnews.com/2026/12/03/sen-rick-scott-on-putin-the-best-day-will-be-the-day-he-dies-and-he-stops-all-this/",
+      "time": "2026-12-03T23:00:28",
+      "country": "Russia",
+      "title_ur": "سینیٹر ریک سکاٹ آن پوٹن: \"بہترین دن وہ ہوگا جس دن وہ مرے گا اور وہ یہ سب روک دے گا۔\"",
+      "desc_ur": "مکمل انٹرویو: مکمل ٹرانسکرپٹ: گائے بینسن: آئیے اپنے پہلے مہمان، فلوریڈا کے امریکی سینیٹر ریک اسکاٹ کو لاتے ہیں۔ سینیٹر، واپسی پر خوش آمدید۔ سین. رک سکاٹ: ٹھیک ہے، آپ کے ساتھ رہنا بہت اچھا ہے۔ مجھے لگتا ہے کہ یہ ایک بہت اچھا بل ہے۔ مجھے لگتا ہے کہ اس سے ہمیں مزید توانا بنانے میں مدد ملے گی…"
+    },
+    {
+      "title": "Corporations cashing in on Trump admin's 'pay-to-play' gambit with 'impunity': report",
+      "desc": "With Democrats preparing to investigate President Donald Trump’s self-enrichment after taking control of Congress in January, a new report argues that the “pay-to-play” environment created by the White House is inextricably linked to the affordability crisis …",
+      "source": "Raw Story",
+      "url": "https://www.rawstory.com/trump-economy-2678613631/",
+      "time": "2026-12-03T23:00:25",
+      "country": "US",
+      "title_ur": "کارپوریشنز ٹرمپ ایڈمن کے 'پے ٹو پلے' گیمبٹ کو 'استثنیٰ' کے ساتھ کیش کر رہی ہیں: رپورٹ",
+      "desc_ur": "جنوری میں کانگریس کا کنٹرول سنبھالنے کے بعد ڈیموکریٹس صدر ڈونلڈ ٹرمپ کی خود ساختہ افزودگی کی چھان بین کرنے کی تیاری کر رہے ہیں، ایک نئی رپورٹ میں دلیل دی گئی ہے کہ وائٹ ہاؤس کی طرف سے پیدا کردہ \"پے ٹو پلے\" ماحول قابل برداشت بحران سے جڑا ہوا ہے…"
+    },
+    {
+      "title": "The Internet Is Still Seemingly Broken. What Is Really Going On?",
+      "desc": "The ominous warnings are getting louder. What are you actually supposed to do?",
+      "source": "Slate Magazine",
+      "url": "https://slate.com/news-and-politics/2026/12/internet-breaking-passwords-nsa-ai-crypto.html",
+      "time": "2026-12-03T22:45:42",
+      "country": "US",
+      "title_ur": "انٹرنیٹ اب بھی بظاہر ٹوٹا ہوا ہے۔ واقعی کیا ہو رہا ہے؟",
+      "desc_ur": "مکروہ انتباہات بلند ہوتے جا رہے ہیں۔ آپ کو اصل میں کیا کرنا ہے؟"
+    },
+    {
+      "title": "Citi sees ExxonMobil's growth spurt fading after 2030",
+      "desc": "If you own an S&P 500 index fund, you probably own a slice of ExxonMobil.\nAnd if you’ve filled up a tank this year, you’ve felt the reason its stock has run. Oil prices jumped on the U.S.-Iran war, and XOM has climbed more than 43% in 2026, Stocktwits reporte…",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/2b680cf01adb9086",
+      "time": "2026-12-03T22:45:36",
+      "country": "Iran",
+      "title_ur": "Citi نے 2030 کے بعد ExxonMobil کی ترقی میں تیزی کو کم ہوتے دیکھا",
+      "desc_ur": "اگر آپ S&P 500 انڈیکس فنڈ کے مالک ہیں، تو شاید آپ ExxonMobil کے ایک ٹکڑے کے مالک ہیں۔\nاور اگر آپ نے اس سال ایک ٹینک بھرا ہے، تو آپ نے محسوس کیا ہے کہ اس کا اسٹاک چل گیا ہے۔ امریکہ-ایران جنگ پر تیل کی قیمتوں میں چھلانگ لگ گئی، اور XOM 2026 میں 43 فیصد سے زیادہ بڑھ گیا ہے، Stocktwits کی رپورٹ…"
+    },
+    {
+      "title": "Bitcoin Quantum Computing Defense Gets a January Deadline From 9 Developers",
+      "desc": "Nine developers set an end-of-January 2027 target to draft Bitcoin quantum computing defenses: hash-based signatures, Script support and a new output type.",
+      "source": "Dcforecasts.com",
+      "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-quantum-computing-defense-january-deadline/",
+      "time": "2026-12-03T22:44:48",
+      "country": "Russia",
+      "title_ur": "بٹ کوائن کوانٹم کمپیوٹنگ ڈیفنس کو 9 ڈویلپرز سے جنوری کی آخری تاریخ ملتی ہے۔",
+      "desc_ur": "نو ڈویلپرز نے جنوری 2027 کے آخر میں بٹ کوائن کوانٹم کمپیوٹنگ ڈیفنس کا مسودہ تیار کرنے کا ہدف مقرر کیا: ہیش پر مبنی دستخط، اسکرپٹ سپورٹ اور ایک نئی آؤٹ پٹ قسم۔"
+    },
+    {
+      "title": "Half of Young People Now Consider Israel an Enemy of the United States",
+      "desc": "Overall, 58 percent of Americans across all age brackets consider Israel an American ally.",
+      "source": "National Review",
+      "url": "https://www.nationalreview.com/corner/half-of-young-people-now-consider-israel-an-enemy-of-the-united-states",
+      "time": "2026-12-03T22:37:19",
+      "country": "Israel",
+      "title_ur": "نصف نوجوان اب اسرائیل کو امریکہ کا دشمن سمجھتے ہیں۔",
+      "desc_ur": "مجموعی طور پر، تمام عمر کے خطوط پر 58 فیصد امریکی اسرائیل کو امریکی اتحادی سمجھتے ہیں۔"
+    },
+    {
+      "title": "America’s youngest incoming Congressman vows to defend life",
+      "desc": "26-year-old Michael Alfonso says he will fight against the incoming Democratic Party majority’s abortion agenda.",
+      "source": "Ewtnnews.com",
+      "url": "https://www.ewtnnews.com/world/us/youngest-incoming-congressman-catholic-michael-alfonso-vows-to-defend-life",
+      "time": "2026-12-03T22:33:19",
+      "country": "US",
+      "title_ur": "امریکہ کے سب سے کم عمر رکن کانگریس نے زندگی کا دفاع کرنے کا عہد کیا۔",
+      "desc_ur": "26 سالہ مائیکل الفانسو کا کہنا ہے کہ وہ آنے والی ڈیموکریٹک پارٹی کی اکثریت کے اسقاط حمل کے ایجنڈے کے خلاف لڑیں گے۔"
+    },
+    {
+      "title": "'Anyone but Bibi' was never just about Netanyahu. Bennett's rebels proved it",
+      "desc": "The decision by six lawmakers from the Together party to break ranks with its leader, Naftali Bennett, and prevent the disintegration of the change bloc revives",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/opinion/2026-12-04/ty-article-opinion/.premium/anyone-but-bibi-was-never-just-about-netanyahu-bennetts-rebels-proved-it/000001a2-3da4-d919-afbb-fdaf650a0000",
+      "time": "2026-12-03T22:32:26",
+      "country": "Israel",
+      "title_ur": "'بی بی کے علاوہ کوئی بھی' کبھی بھی نیتن یاہو کے بارے میں نہیں تھا۔ بینیٹ کے باغیوں نے یہ ثابت کر دیا۔",
+      "desc_ur": "ٹوگیدر پارٹی کے چھ قانون سازوں کی طرف سے اپنے رہنما نفتالی بینیٹ سے صفوں کو توڑنے اور تبدیلی کے بلاک کو ٹوٹنے سے روکنے کے فیصلے نے دوبارہ زندہ کیا"
     }
   ],
+  "pakistan": [],
   "business": {
     "quote": "The way to get started is to quit talking and begin doing.",
     "author": "Walt Disney",
@@ -184,21 +163,12 @@
     "city_ur": "لاہور",
     "forecast": [
       {
-        "date": "2026-12-04",
-        "day": "جمعہ",
-        "high": 18,
-        "low": 12,
-        "condition": "Drizzle",
-        "condition_ur": "بوندا باندی",
-        "precip": 31
-      },
-      {
         "date": "2026-12-05",
         "day": "ہفتہ",
-        "high": 19,
+        "high": 20,
         "low": 13,
-        "condition": "Light Showers",
-        "condition_ur": "ہلکی بارش",
+        "condition": "Drizzle",
+        "condition_ur": "بوندا باندی",
         "precip": 45
       },
       {
@@ -208,7 +178,7 @@
         "low": 12,
         "condition": "Light Drizzle",
         "condition_ur": "ہلکی بوندا باندی",
-        "precip": 12
+        "precip": 6
       },
       {
         "date": "2026-12-07",
@@ -217,16 +187,16 @@
         "low": 10,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
-        "precip": 12
+        "precip": 10
       },
       {
         "date": "2026-12-08",
         "day": "منگل",
         "high": 20,
-        "low": 12,
+        "low": 13,
         "condition": "Light Drizzle",
         "condition_ur": "ہلکی بوندا باندی",
-        "precip": 20
+        "precip": 22
       },
       {
         "date": "2026-12-09",
@@ -240,17 +210,26 @@
       {
         "date": "2026-12-10",
         "day": "جمعرات",
-        "high": 18,
+        "high": 19,
         "low": 13,
         "condition": "Heavy Drizzle",
         "condition_ur": "تیز بوندا باندی",
-        "precip": 53
+        "precip": 50
+      },
+      {
+        "date": "2026-12-11",
+        "day": "جمعہ",
+        "high": 21,
+        "low": 13,
+        "condition": "Light Drizzle",
+        "condition_ur": "ہلکی بوندا باندی",
+        "precip": 55
       }
     ]
   },
   "date": {
-    "gregorian": "Friday, 4 December 2026",
-    "hijri": "24 Jumādá al-ākhirah 1448",
-    "hijri_ur": "24 جُمادى الآخرة 1448"
+    "gregorian": "Saturday, 5 December 2026",
+    "hijri": "25 Jumādá al-ākhirah 1448",
+    "hijri_ur": "25 جُمادى الآخرة 1448"
   }
 }
