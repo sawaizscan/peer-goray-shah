@@ -1,187 +1,237 @@
 {
-  "generated": "2026-12-05T04:35:18Z",
+  "generated": "2026-12-05T13:57:51Z",
   "world": [
     {
-      "title": "UFC Fight Night 295 official weigh-in results from Saudi Arabia",
-      "desc": "All 28 fighters scheduled to compete at UFC Saudi Arabia will step on the scale at Friday's official weigh-ins.",
-      "source": "USA Today",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/03/ufc-fight-night-295-saudi-arabia-official-weigh-in-results-adesanya-vs-kopylov/93065663007/",
-      "time": "2026-12-04T04:30:16",
-      "country": "Saudi Arabia",
-      "title_ur": "سعودی عرب سے UFC فائٹ نائٹ 295 کے سرکاری وزن کے نتائج",
-      "desc_ur": "UFC سعودی عرب میں مقابلہ کرنے والے تمام 28 جنگجو جمعہ کے سرکاری وزن میں پیمانے پر قدم رکھیں گے۔"
-    },
-    {
-      "title": "Can Victoria just abandon Treaty? Here's what legal experts say",
-      "desc": "Legal experts say Premier Jess Wilson's proposal to repeal a modern treaty is unusual and unprecedented, while the state's Aboriginal leaders argue the agreement will hold even if the government scraps the laws that underpin it.",
-      "source": "ABC News (AU)",
-      "url": "https://www.abc.net.au/news/2026-12-04/jess-wilson-victoria-treaty-repeal-plan-legal-experts/107460952",
-      "time": "2026-12-04T04:26:33",
+      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "desc": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "time": "2026-12-04T13:57:27",
       "country": "US",
-      "title_ur": "کیا وکٹوریہ صرف معاہدہ ترک کر سکتی ہے؟ یہاں قانونی ماہرین کیا کہتے ہیں۔",
-      "desc_ur": "قانونی ماہرین کا کہنا ہے کہ وزیر اعظم جیس ولسن کی جانب سے جدید معاہدے کو منسوخ کرنے کی تجویز غیر معمولی اور بے مثال ہے، جب کہ ریاست کے ایبوریجنل رہنماؤں کا کہنا ہے کہ یہ معاہدہ برقرار رہے گا چاہے حکومت ان قوانین کو ختم کر دے جو اس کے تحت ہیں۔"
+      "title_ur": "عالمی معیشت کے 'پتلے پہنے ہوئے بفرز' جیسا کہ OECD نے خبردار کیا ہے کہ AI کی فروخت عالمی ترقی کو روک سکتی ہے",
+      "desc_ur": "OECD نے جمعہ کو اپنی عالمی نمو کی پیشن گوئی میں اضافہ کیا، لیکن خبردار کیا کہ افراط زر، بلند قرض اور مالیاتی مارکیٹ کے خطرات تیزی سے پتلی معاشی کشن کا امتحان لے سکتے ہیں۔"
     },
     {
-      "title": "Jeffries demands immediate end to Iran war",
-      "desc": "House Democratic Leader Hakeem Jeffries demands an immediate end to the war with Iran and calls for Secretary of War Pete Hegseth to leave office.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/flashes/699390",
-      "time": "2026-12-04T04:25:14",
+      "title": "U.S. Hiring Stalled Last Month As Employers Unexpectedly Cut 6,000 Jobs",
+      "desc": "Economists had expected a solid 90,000 new jobs in November.",
+      "source": "HuffPost",
+      "url": "https://www.huffpost.com/entry/economy-jobs-report-unexpected_n_6b12c3c5e4b0a71739b04710",
+      "time": "2026-12-04T13:50:05",
+      "country": "International",
+      "title_ur": "امریکی ملازمتیں پچھلے مہینے رک گئیں کیونکہ آجروں نے غیر متوقع طور پر 6,000 ملازمتوں میں کٹوتی کی",
+      "desc_ur": "ماہرین اقتصادیات نے نومبر میں 90,000 نئی ملازمتوں کی توقع ظاہر کی تھی۔"
+    },
+    {
+      "title": "How to save on your energy bill in Sweden as prices soar",
+      "desc": "Energy prices in southern Sweden are soaring. How can you protect yourself from the worst sort of surprise when your December bill comes?",
+      "source": "The Local Sweden",
+      "url": "https://www.thelocal.se/20261204/how-to-save-on-your-energy-bill-in-sweden-as-prices-soar",
+      "time": "2026-12-04T13:47:00",
+      "country": "International",
+      "title_ur": "قیمتوں میں اضافے کے ساتھ ہی سویڈن میں اپنے توانائی کے بل کو کیسے بچایا جائے۔",
+      "desc_ur": "جنوبی سویڈن میں توانائی کی قیمتیں بڑھ رہی ہیں۔ جب آپ کا دسمبر کا بل آتا ہے تو آپ اپنے آپ کو بدترین حیرت سے کیسے بچا سکتے ہیں؟"
+    },
+    {
+      "title": "Republicans Ramp Up Resistance to Trump",
+      "desc": "“Republican lawmakers are reevaluating their relationship with President Trump after a ‘disastrous’ midterm election and are more forcefully resisting him on multiple fronts, including his handling of the Nvidia scandal, the war with Iran and his more controv…",
+      "source": "Politicalwire.com",
+      "url": "https://politicalwire.com/2026/12/04/republicans-ramp-up-resistance-to-trump/",
+      "time": "2026-12-04T13:42:00",
       "country": "Iran",
-      "title_ur": "جیفریز نے ایران سے جنگ کے فوری خاتمے کا مطالبہ کیا۔",
-      "desc_ur": "ہاؤس ڈیموکریٹک لیڈر حکیم جیفریز نے ایران کے ساتھ جنگ ​​کو فوری طور پر ختم کرنے کا مطالبہ کیا ہے اور سیکرٹری جنگ پیٹ ہیگستھ سے دفتر چھوڑنے کا مطالبہ کیا ہے۔"
+      "title_ur": "ریپبلکنز نے ٹرمپ کے خلاف مزاحمت کو بڑھاوا دیا۔",
+      "desc_ur": "\"ریپبلکن قانون ساز ایک 'تباہ کن' وسط مدتی انتخابات کے بعد صدر ٹرمپ کے ساتھ اپنے تعلقات کا از سر نو جائزہ لے رہے ہیں اور متعدد محاذوں پر ان کی زیادہ طاقت کے ساتھ مزاحمت کر رہے ہیں، بشمول ان کے نیوڈیا اسکینڈل سے نمٹنے، ایران کے ساتھ جنگ ​​اور اس کے مزید تنازعات..."
     },
     {
-      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
-      "desc": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably, th…",
-      "source": "Science Daily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
-      "time": "2026-12-04T04:21:49",
+      "title": "\"It Is State Terrorism\": Palestinian Reverend Munther Isaac on Settler Attacks on West Bank Churches",
+      "desc": "Israeli settlers on Tuesday attacked Christian holy sites across the occupied West Bank. In the village of Aboud, settlers sprayed graffiti on the walls of a Catholic church and set cars on fire. In the Christian village of Taybeh, settlers set a church ablaz…",
+      "source": "Democracy Now!",
+      "url": "https://www.democracynow.org/2026/12/4/west_bank_churches",
+      "time": "2026-12-04T13:41:36",
+      "country": "Israel",
+      "title_ur": "\"یہ ریاستی دہشت گردی ہے\": مغربی کنارے کے گرجا گھروں پر آباد کاروں کے حملوں پر فلسطینی ریورنڈ منتھر اسحاق",
+      "desc_ur": "اسرائیلی آباد کاروں نے منگل کو مقبوضہ مغربی کنارے میں عیسائیوں کے مقدس مقامات پر حملہ کیا۔ عبود گاؤں میں آباد کاروں نے کیتھولک چرچ کی دیواروں پر گرافٹی چھڑک کر گاڑیوں کو آگ لگا دی۔ مسیحی گاؤں طیبہ میں آباد کاروں نے ایک چرچ کو آگ لگا دی…"
+    },
+    {
+      "title": "US unexpectedly lost jobs in November, report shows",
+      "desc": "The jobs report provided a key gauge of the economy, just days before the Federal Reserve will decide on a possible interest rate hike.",
+      "source": "Abcnews.com",
+      "url": "https://abcnews.com/Business/jobs-report-provide-snapshot-hiring-fed-weighs-interest/story?id=138596982",
+      "time": "2026-12-04T13:40:27",
       "country": "US",
-      "title_ur": "دو گوریلے بجلی کی باڑ کو آگے بڑھانے کے لیے ایک ذہین \"زندہ سیڑھی\" بناتے ہیں۔",
-      "desc_ur": "دو مادہ گوریلوں نے خوراک تک پہنچنے کے لیے بار بار ایک \"زندہ سیڑھی\" بنا کر محققین کو حیران کر دیا ہے جس تک رسائی اکیلے نہیں ہو سکتی۔ ایک اپنی مرضی سے اپنے آپ کو ایک پلیٹ فارم کے طور پر کھڑا کرتا ہے جبکہ دوسرا اس کی پیٹھ پر چڑھ کر اوپر کی شاخوں تک پہنچ جاتا ہے۔ قابل ذکر بات یہ ہے کہ…"
+      "title_ur": "رپورٹ سے پتہ چلتا ہے کہ نومبر میں امریکہ نے غیر متوقع طور پر ملازمتیں کھو دیں۔",
+      "desc_ur": "فیڈرل ریزرو کی جانب سے ممکنہ شرح سود میں اضافے کے بارے میں فیصلہ کرنے سے چند دن قبل ملازمتوں کی رپورٹ نے معیشت کا ایک اہم اندازہ فراہم کیا۔"
     },
     {
-      "title": "India bonds slip as market braces for pivotal RBI verdict",
-      "desc": "Indian government bonds dropped in anticipation of the Reserve Bank of India's upcoming interest rate decision, with investors split on whether an increase will be 25 or 50 basis points. The revelation that retail inflation has exceeded the RBI's acceptable l…",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms",
-      "time": "2026-12-04T04:19:17",
-      "country": "India",
-      "title_ur": "RBI کے اہم فیصلے کے لیے مارکیٹ کے منحنی خطوط وحدانی کے طور پر ہندوستانی بانڈز پھسل گئے۔",
-      "desc_ur": "ریزرو بینک آف انڈیا کے آئندہ شرح سود کے فیصلے کی توقع میں ہندوستانی حکومت کے بانڈز گر گئے، سرمایہ کار اس بات پر تقسیم ہو گئے کہ آیا اضافہ 25 یا 50 بیسس پوائنٹس ہوگا۔ یہ انکشاف کہ خوردہ مہنگائی آر بی آئی کے قابل قبول حد سے تجاوز کر گئی ہے۔"
+      "title": "Dying for Dollars: The Rise of Proxy Warfare",
+      "desc": "As a concerned geopolitical observer, I’ve been tracking the slow evolution of the political management of its multiple wars by US administrations over the past 60 years. I had good reason to begin the tracking in 1970, when my draft board summoned me back fr…",
+      "source": "Fair Observer",
+      "url": "https://www.fairobserver.com/geopolitical-philosophy/dying-for-dollars-the-rise-of-proxy-warfare/",
+      "time": "2026-12-04T13:39:06",
+      "country": "US",
+      "title_ur": "ڈالرز کے لیے مرنا: پراکسی وارفیئر کا عروج",
+      "desc_ur": "ایک متعلقہ جیو پولیٹیکل مبصر کے طور پر، میں گزشتہ 60 سالوں میں امریکی انتظامیہ کے ذریعے اس کی متعدد جنگوں کے سیاسی انتظام کے سست ارتقاء کا سراغ لگا رہا ہوں۔ میرے پاس 1970 میں ٹریکنگ شروع کرنے کی اچھی وجہ تھی، جب میرے ڈرافٹ بورڈ نے مجھے واپس بلایا…"
     },
     {
-      "title": "Trump's 'Ironclad' Blockade Has Cost Iran Over $33 Billion, U.S. Says. Washington Believes Tehran Is 'Running Out Of Time.' - Yahoo",
-      "desc": "Trump's 'Ironclad' Blockade Has Cost Iran Over $33 Billion, U.S. Says. Washington Believes Tehran Is 'Running Out Of Time.'Yahoo Iranian Oil Is Trickling Through the U.S. Blockade of HormuzWSJ Iran Is Beating the U.S. Blockade With Trucks, LPG and Ship SwapsC…",
+      "title": "‘Ready to freeze judicial overhaul’: Netanyahu offers October 7 probe with agreed judge in Israel's unity govt bid",
+      "desc": "Israeli Prime Minister Benjamin Netanyahu, on Friday, renewed his call for a unity government, offering a series of concessions, according to The Times of",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/ready-to-freeze-judicial-overhaul-netanyahu-offers-october-7-probe-with-agreed-judge-in-israels-unity-govt-bid/articleshow/136455177.cms",
+      "time": "2026-12-04T13:38:54",
+      "country": "Israel",
+      "title_ur": "'جوڈیشل اوور ہال کو منجمد کرنے کے لیے تیار': نیتن یاہو نے 7 اکتوبر کو اسرائیل کی اتحاد حکومت کی بولی میں متفقہ جج کے ساتھ تحقیقات کی پیشکش کی",
+      "desc_ur": "ٹائمز آف کے مطابق، اسرائیلی وزیر اعظم بنجمن نیتن یاہو نے جمعے کے روز متحدہ حکومت کے لیے اپنے مطالبے کی تجدید کی، اور کئی مراعات کی پیشکش کی۔"
+    },
+    {
+      "title": "OECD hikes global growth outlook despite energy shock",
+      "desc": "OECD raises global growth forecast despite energy shock, citing AI investment and government support amid downside risks. Read more at straitstimes.com.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/business/economy/oecd-hikes-global-growth-outlook-despite-energy-shock",
+      "time": "2026-12-04T13:37:57",
+      "country": "International",
+      "title_ur": "او ای سی ڈی نے توانائی کے جھٹکے کے باوجود عالمی نمو کے نقطہ نظر میں اضافہ کیا۔",
+      "desc_ur": "OECD نے توانائی کے جھٹکے کے باوجود عالمی نمو کی پیشن گوئی میں اضافہ کیا، منفی خطرات کے درمیان AI سرمایہ کاری اور حکومتی تعاون کا حوالہ دیا۔ straitstimes.com پر مزید پڑھیں۔"
+    },
+    {
+      "title": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
+      "desc": "How an Omani smugglers' cove became front line in Iran's war on shippingReuters Inside Iran’s front line in the battle for the Strait of HormuzCNN Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz OpenWSJ Growing Ship Traffic Signals Acceptance of Ir…",
       "source": "Slashdot.org",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=186956629",
-      "time": "2026-12-04T04:13:02",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186960875",
+      "time": "2026-12-04T13:33:04",
       "country": "Iran",
-      "title_ur": "امریکہ کا کہنا ہے کہ ٹرمپ کی 'آہنی پوش' ناکہ بندی سے ایران کو 33 بلین ڈالر سے زیادہ کا نقصان ہوا ہے۔ واشنگٹن کا خیال ہے کہ تہران 'وقت ختم ہو رہا ہے۔' - یاہو",
-      "desc_ur": "امریکہ کا کہنا ہے کہ ٹرمپ کی 'آہنی پوش' ناکہ بندی سے ایران کو 33 بلین ڈالر سے زیادہ کا نقصان ہوا ہے۔ واشنگٹن کا خیال ہے کہ تہران کا 'وقت ختم ہو رہا ہے۔' یاہو ایرانی تیل ہرمز ڈبلیو ایس جے کی امریکی ناکہ بندی سے گزر رہا ہے ایران امریکی ناکہ بندی کو ٹرکوں، ایل پی جی اور جہازوں کی تبدیلی سے شکست دے رہا ہے…"
+      "title_ur": "ایران کی جہاز رانی کی جنگ میں عمانی سمگلروں کا کوہ فرنٹ لائن کیسے بن گیا – رائٹرز",
+      "desc_ur": "ایران کی جہاز رانی کی جنگ میں عمانی اسمگلروں کا کوہ کیسے فرنٹ لائن بن گیاReuters آبنائے ہرمز کی جنگ میں ایران کی فرنٹ لائن کے اندر سی این این ایران اب ہرمز اوپن ڈبلیو ایس جے کو برقرار رکھتے ہوئے ٹگ بوٹس کے بیڑے پر حملہ کر رہا ہے"
     },
     {
-      "title": "UFC Saudi Arabia best betting props, parlays and picks",
-      "desc": "Check out our comprehensive UFC Saudi Arabia: “Adesanya vs Magomedov” betting guide right here.",
-      "source": "MMA Mania",
-      "url": "https://www.mmamania.com/ufc-odds/488261/ufc-saudi-arabia-best-betting-props-parlays-and-picks-adesanya-vs-magomedov",
-      "time": "2026-12-04T04:11:00",
-      "country": "Saudi Arabia",
-      "title_ur": "UFC سعودی عرب بہترین بیٹنگ پروپس، پارلے اور پکس",
-      "desc_ur": "ہمارا جامع UFC سعودی عرب دیکھیں: \"Adesanya vs Magomedov\" بیٹنگ گائیڈ یہاں۔"
+      "title": "Iran challenges Trump over Hormuz, refuses to back down on seven demands",
+      "desc": "Iran's Mohsen Rezaei accuses Trump of refusing to admit defeat, insisting the Strait of Hormuz will remain closed until Tehran's demands are met.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/437867",
+      "time": "2026-12-04T13:30:35",
+      "country": "Iran",
+      "title_ur": "ایران کا ہرمز پر ٹرمپ کو چیلنج، سات مطالبات پر پیچھے ہٹنے سے انکار",
+      "desc_ur": "ایران کے محسن رضائی نے ٹرمپ پر شکست تسلیم کرنے سے انکار کا الزام عائد کرتے ہوئے کہا کہ جب تک تہران کے مطالبات پورے نہیں ہوتے آبنائے ہرمز بند رہے گا۔"
     },
     {
-      "title": "The Inability to Confront Reality Means Nuclear War",
-      "desc": "Alexander Dugin is an important Russian thinker.  Unlike so many Russian intellectuals, Dugin is not delusional.  He confronts reality instead of taking refuge in comfortable false narratives, such as a New Yalta by which the Russians mean a mutual security p…",
-      "source": "Lewrockwell.com",
-      "url": "https://www.lewrockwell.com/2026/12/paul-craig-roberts/the-inability-to-confront-reality-means-nuclear-war/",
-      "time": "2026-12-04T04:01:00",
-      "country": "Russia",
-      "title_ur": "حقیقت کا مقابلہ کرنے میں ناکامی کا مطلب ہے جوہری جنگ",
-      "desc_ur": "الیگزینڈر ڈوگین ایک اہم روسی مفکر ہے۔  بہت سارے روسی دانشوروں کے برعکس، ڈوگین فریب میں مبتلا نہیں ہے۔  وہ آرام دہ اور پرسکون جھوٹی داستانوں میں پناہ لینے کے بجائے حقیقت کا سامنا کرتا ہے، جیسے کہ نیو یالٹا جس کے ذریعے روسیوں کا مطلب ہے باہمی سلامتی p…"
+      "title": "UFC Saudi Arabia weigh-in results: Roman Kopylov makes weight for last-minute fight with Israel Adesanya",
+      "desc": "Roman Kopylov took the fight on 3 days’ notice",
+      "source": "MMA Fighting",
+      "url": "https://www.mmafighting.com/ufc/524467/ufc-saudi-arabia-weigh-in-results-roman-kopylov-makes-weight-for-last-minute-fight-with-israel-adesanya",
+      "time": "2026-12-04T13:30:00",
+      "country": "Israel",
+      "title_ur": "یو ایف سی سعودی عرب کے وزن میں نتائج: رومن کوپیلوف نے اسرائیل کے ساتھ آخری لمحے کی لڑائی کے لیے وزن بڑھایا",
+      "desc_ur": "رومن کوپیلوف نے 3 دن کے نوٹس پر لڑائی کی۔"
     },
     {
-      "title": "Bennett acted like a political conman, and his own lawmakers saw it first",
-      "desc": "Bennett's 'covenant of those who serve' didn't survive his own zigzags. Behind the turmoil lurk a flawed Haredi draft deal, racism toward Arab parties and the threat of political violence",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-04/ty-article/.premium/bennett-acted-like-a-political-conman-and-his-own-lawmakers-saw-it-first/000001a2-3d94-dd1f-a9a3-bdb71d8a0000",
-      "time": "2026-12-04T04:00:13",
+      "title": "Venrock Partners: UnitedHealth hits an all-time high, and 9 more healthcare predictions for 2027",
+      "desc": "Last year we got 7.5 out of 10 right.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/04/healthcare-predictions-2027-venrock-kocher-roberts-nolan-mangini/",
+      "time": "2026-12-04T13:30:00",
       "country": "International",
-      "title_ur": "بینیٹ نے ایک سیاسی آدمی کی طرح کام کیا، اور اس کے اپنے قانون سازوں نے اسے پہلے دیکھا",
-      "desc_ur": "بینیٹ کا 'خدمت کرنے والوں کا عہد' اس کی اپنی زگ زیگ سے بچ نہیں سکا۔ ہنگامہ آرائی کے پیچھے ایک ناقص ہریدی ڈرافٹ ڈیل، عرب پارٹیوں کے لیے نسل پرستی اور سیاسی تشدد کا خطرہ چھپا ہوا ہے۔"
+      "title_ur": "وینروک پارٹنرز: یونائیٹڈ ہیلتھ نے 2027 میں صحت کی دیکھ بھال کی 9 مزید پیش گوئیاں کیں",
+      "desc_ur": "پچھلے سال ہمیں 10 میں سے 7.5 صحیح ملے۔"
     },
     {
-      "title": "IT gains fail to offset Bank losses as markets await RBI rate decision",
-      "desc": "The BSE Sensex opened at 83,683.07 against its previous close of 83,367.37, but slipped to 83,335.22 at 9.18 am, down 32.15 points, or 0.04%",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/markets/it-gains-fail-to-offset-bank-losses-as-markets-await-rbi-rate-decision/article71775772.ece",
-      "time": "2026-12-04T04:00:06",
+      "title": "How a Calgary AI company is helping major projects through Canada’s permit backlog",
+      "desc": "Josh Malate on building AI that experts trust, measuring its return beyond cost savings and why some boards want leaders who've built software.\nThe post How a Calgary AI company is helping major projects through Canada’s permit backlog appeared first on Digit…",
+      "source": "Digital Journal",
+      "url": "https://www.digitaljournal.com/article/how-a-calgary-ai-company-is-helping-major-projects-through-canadas-permit-backlog/",
+      "time": "2026-12-04T13:29:06",
       "country": "US",
-      "title_ur": "IT کے فوائد بینک کے نقصانات کو پورا کرنے میں ناکام رہتے ہیں کیونکہ مارکیٹیں RBI کی شرح کے فیصلے کا انتظار کر رہی ہیں۔",
-      "desc_ur": "بی ایس ای سینسیکس اپنے پچھلے بند 83,367.37 کے مقابلے میں 83,683.07 پر کھلا، لیکن صبح 9.18 بجے 32.15 پوائنٹس یا 0.04 فیصد کی کمی کے ساتھ 83,335.22 پر آ گیا۔"
+      "title_ur": "کیلگری AI کمپنی کس طرح کینیڈا کے پرمٹ بیک لاگ کے ذریعے بڑے منصوبوں کی مدد کر رہی ہے۔",
+      "desc_ur": "جوش مالٹے AI کی تعمیر پر جس پر ماہرین اعتماد کرتے ہیں، لاگت کی بچت سے زیادہ اس کی واپسی کی پیمائش کرتے ہیں اور کیوں کچھ بورڈ ایسے لیڈر چاہتے ہیں جنہوں نے سافٹ ویئر بنایا ہو۔\nThe post کس طرح کیلگری AI کمپنی کینیڈا کے پرمٹ بیک لاگ کے ذریعے بڑے پروجیکٹس کی مدد کر رہی ہے appeared first on Digit…"
     },
     {
-      "title": "The light of Israel",
-      "desc": "The role of the People of Israel is to shine a great light upon the world. The question is: What is light?",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/437835",
-      "time": "2026-12-04T04:00:00",
-      "country": "Israel",
-      "title_ur": "اسرائیل کی روشنی",
-      "desc_ur": "بنی اسرائیل کا کردار دنیا پر ایک عظیم روشنی ڈالنا ہے۔ سوال یہ ہے کہ روشنی کیا ہے؟"
-    },
-    {
-      "title": "Ro Khanna Calls for Howard Lutnick to Be Impeached",
-      "desc": "On Thursday’s edition of MS NOW’s “The Briefing,” Rep. Ro Khanna (D-CA) said Commerce Secretary Howard Lutnick should be impeached. Host Peter Alexander asked, “Why should Lutnick be impeached?” Khanna said, “Jensen Huang is making foreign policy for the Unit…",
-      "source": "Breitbart News",
-      "url": "https://www.breitbart.com/clips/2026/12/03/ro-khanna-calls-for-howard-lutnick-to-be-impeached/",
-      "time": "2026-12-04T03:37:53",
-      "country": "International",
-      "title_ur": "رو کھنہ نے ہاورڈ لٹنک کو مواخذہ کرنے کا مطالبہ کیا۔",
-      "desc_ur": "MS NOW کی \"The Briefing\" کے جمعرات کے ایڈیشن میں، نمائندہ Ro کھنہ (D-CA) نے کہا کہ کامرس سکریٹری ہاورڈ Lutnick کا مواخذہ کیا جانا چاہیے۔ میزبان پیٹر الیگزینڈر نے پوچھا، \"لوٹنک کا مواخذہ کیوں کیا جائے؟\" کھنہ نے کہا، \"جینسن ہوانگ یونٹ کے لیے خارجہ پالیسی بنا رہے ہیں..."
-    },
-    {
-      "title": "Ratlam woman dies 3 years after taking LIC's Rs 50,000 Jeevan Sathi policy, insurer claims she hid illnesses when policy was revived; consumer commission finds no medical evidence, orders Rs 81,950 payout with interest, Rs 5,000 compensation",
-      "desc": "Rajmal claimed benefits from a life insurance policy after his wife's death, but LIC rejected the claim. LIC alleged that Nirmala concealed certain medical conditions when the policy was revived. The Ratlam District Consumer Commission ordered LIC to pay Rajm…",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bhopal/ratlam-woman-dies-3-years-after-taking-lics-rs-50000-jeevan-sathi-policy-insurer-claims-she-hid-illnesses-when-policy-was-revived-consumer-commission-finds-no-medical-evidence-orders-rs-81950-payout-with-interest-rs-5000-compensation/articleshow/136438950.cms",
-      "time": "2026-12-04T03:32:13",
-      "country": "International",
-      "title_ur": "ایل آئی سی کی 50,000 روپے کی جیون ساتھی پالیسی لینے کے 3 سال بعد رتلام کی خاتون کی موت ہوگئی، بیمہ کنندہ کا دعویٰ ہے کہ اس نے بیماری چھپا رکھی تھی جب پالیسی کو بحال کیا گیا تھا۔ کنزیومر کمیشن کو کوئی طبی ثبوت نہیں ملا، 81,950 روپے سود کے ساتھ ادا کرنے اور 5,000 روپے معاوضے کا حکم",
-      "desc_ur": "راجمل نے اپنی بیوی کی موت کے بعد لائف انشورنس پالیسی سے فوائد کا دعویٰ کیا، لیکن LIC نے دعویٰ مسترد کردیا۔ ایل آئی سی نے الزام لگایا کہ نرملا نے بعض طبی حالات کو چھپایا جب پالیسی کو بحال کیا گیا۔ رتلام ضلع کنزیومر کمیشن نے ایل آئی سی کو راجم…"
-    },
-    {
-      "title": "Eight Palestine Action activists convicted over raid on UK defense firm",
-      "desc": "Eight members of the banned Palestine Action group are convicted over a raid on a British defense company linked to Israel's Elbit Systems.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/437828",
-      "time": "2026-12-04T03:29:11",
-      "country": "Israel",
-      "title_ur": "فلسطین ایکشن کے آٹھ کارکنوں کو برطانیہ کی دفاعی فرم پر چھاپے کے الزام میں سزا سنائی گئی۔",
-      "desc_ur": "ممنوعہ فلسطین ایکشن گروپ کے آٹھ ارکان کو اسرائیل کے ایلبٹ سسٹم سے منسلک ایک برطانوی دفاعی کمپنی پر چھاپے کے الزام میں سزا سنائی گئی ہے۔"
-    },
-    {
-      "title": "'I don't want to continue relationship': Bengaluru college student, 19, stabbed to death by boyfriend",
-      "desc": "A 19-year-old college student named Rithu was stabbed to death by her boyfriend Rakesh in Bengaluru. The couple had been in a two-year relationship which recently faced issues due to Rithu's brother's concerns. On Thursday, an argument broke out when Rithu ex…",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/bengaluru/i-dont-want-to-continue-relationship-bengaluru-college-student-19-stabbed-to-death-by-boyfriend/articleshow/136438794.cms",
-      "time": "2026-12-04T03:25:37",
-      "country": "International",
-      "title_ur": "'میں رشتہ جاری نہیں رکھنا چاہتا': بنگلورو کالج کے 19 سالہ طالب علم کو بوائے فرینڈ نے چاقو مار کر قتل کر دیا",
-      "desc_ur": "بنگلورو میں ریتھو نامی ایک 19 سالہ کالج کی طالبہ کو اس کے بوائے فرینڈ راکیش نے چاقو کے وار کر کے قتل کر دیا۔ یہ جوڑا دو سال سے تعلقات میں تھا جسے حال ہی میں ریتھو کے بھائی کی تشویش کی وجہ سے مسائل کا سامنا کرنا پڑا۔ جمعرات کو اس وقت جھگڑا ہوا جب ریتھو سابق…"
+      "title": "Sweden’s Kristersson opens door to euro debate as minority coalition gets to work",
+      "desc": "The center-right government will target growth as the prime minister seeks cooperation across political divides.",
+      "source": "POLITICO.eu",
+      "url": "https://www.politico.eu/article/ulf-kristersson-sweden-prime-minister-euro-debate-minority-coalition/",
+      "time": "2026-12-04T13:25:01",
+      "country": "Europe",
+      "title_ur": "سویڈن کے کرسٹرسن نے یورو بحث کا دروازہ کھول دیا کیونکہ اقلیتی اتحاد کام کر رہا ہے",
+      "desc_ur": "مرکزی دائیں حکومت ترقی کو ہدف بنائے گی کیونکہ وزیراعظم سیاسی تقسیم میں تعاون چاہتے ہیں۔"
     }
   ],
   "pakistan": [
     {
-      "title": "Pakistan app offers women, transgender community safer rides",
-      "desc": "A new ride-hailing app called SheDrives connects women drivers with women passengers in Lahore and Islamabad. This initiative aims to ensure safety and security for women and transgender individuals while traveling. Drivers report feeling financial independen…",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/news/international/world-news/pakistan-app-offers-women-transgender-community-safer-rides/articleshow/136438333.cms",
-      "time": "2026-12-04T02:50:43",
+      "title": "Pakistan envoy lauds Nepal-Pakistan relations",
+      "desc": "Kathmandu, December 4: Mohammad Aamir Khan, Ambassador of Pakistan, delivered a lecture on “Pakistan’s Foreign Policy and Pakistan-Nepal Relations” on December 2026 at the Army Command and Staff College, Shivapuri, Kathmandu. The Ambassador shared Pakistan’s …",
+      "source": "Peoplesreview.com.np",
+      "url": "https://peoplesreview.com.np/2026/12/04/pakistan-envoy-lauds-nepal-pakistan-relations/",
+      "time": "2026-12-04T13:50:42",
       "country": "Pakistan",
-      "title_ur": "پاکستان ایپ خواتین، ٹرانس جینڈر کمیونٹی کو محفوظ سواریوں کی پیشکش کرتی ہے۔",
-      "desc_ur": "SheDrives نامی ایک نئی رائیڈ ہیلنگ ایپ خواتین ڈرائیوروں کو لاہور اور اسلام آباد میں خواتین مسافروں سے جوڑتی ہے۔ اس اقدام کا مقصد سفر کے دوران خواتین اور ٹرانس جینڈر افراد کی حفاظت اور حفاظت کو یقینی بنانا ہے۔ ڈرائیور مالی خود مختاری محسوس کر رہے ہیں…"
+      "title_ur": "پاکستانی سفیر نے نیپال پاکستان تعلقات کو سراہا۔",
+      "desc_ur": "کھٹمنڈو، 4 دسمبر: پاکستان کے سفیر محمد عامر خان نے دسمبر 2026 کو آرمی کمانڈ اینڈ اسٹاف کالج، شیواپوری، کھٹمنڈو میں \"پاکستان کی خارجہ پالیسی اور پاکستان نیپال تعلقات\" پر ایک لیکچر دیا۔ سفیر نے پاکستان کے…"
     },
     {
-      "title": "Oil prices ease marginally as US supplies offer relief, but Middle East tensions keep markets nervous",
-      "desc": "Oil prices remain stable as an influx of US crude eases market pressures. Despite worries about potential disruptions in Middle Eastern shipments, US stockpiles have surged. The US-Israeli tensions involving Iran further complicate global oil logistics. Inter…",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-ease-marginally-as-us-supplies-offer-relief-but-middle-east-tensions-keep-markets-nervous/articleshow/136437630.cms",
-      "time": "2026-12-04T02:05:55",
+      "title": "Falklands dispute is not only a test of Argentinean and British resolve – it is a barometer of Anglo-American relations, too",
+      "desc": "The importance of the UK-Argentina disputes has varied according to US perceptions of the usefulness, reliability and reciprocity of the UK as an ally.",
+      "source": "The Conversation Africa",
+      "url": "https://theconversation.com/falklands-dispute-is-not-only-a-test-of-argentinean-and-british-resolve-it-is-a-barometer-of-anglo-american-relations-too-293180",
+      "time": "2026-12-04T13:36:07",
       "country": "Pakistan",
-      "title_ur": "تیل کی قیمتیں معمولی طور پر کم ہوئیں کیونکہ امریکی سپلائی ریلیف فراہم کرتی ہے، لیکن مشرق وسطیٰ کے تناؤ نے مارکیٹوں کو بے چین رکھا ہے",
-      "desc_ur": "تیل کی قیمتیں مستحکم رہیں کیونکہ امریکی خام تیل کی آمد مارکیٹ کے دباؤ کو کم کرتی ہے۔ مشرق وسطیٰ کی ترسیل میں ممکنہ رکاوٹوں کے بارے میں خدشات کے باوجود، امریکی ذخیرے میں اضافہ ہوا ہے۔ امریکہ اسرائیل کشیدگی جس میں ایران شامل ہے تیل کی عالمی رسد کو مزید پیچیدہ بنا رہا ہے۔ انٹر…"
+      "title_ur": "فاک لینڈ کا تنازعہ نہ صرف ارجنٹائن اور برطانوی عزم کا امتحان ہے بلکہ یہ اینگلو امریکن تعلقات کا بھی ایک بیرومیٹر ہے۔",
+      "desc_ur": "UK-ارجنٹینا تنازعات کی اہمیت ایک اتحادی کے طور پر برطانیہ کی افادیت، وشوسنییتا اور باہمی تعاون کے بارے میں امریکی تصورات کے مطابق مختلف ہے۔"
     },
     {
-      "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
-      "desc": "On Friday, oil prices exhibited minimal shifts as growing US crude and fuel stockpiles helped calm the market. The US Energy Information Administration indicated a rise in crude inventories and refinery output, impacting oil dynamics. Brent crude futures obse…",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/markets/commodities/news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/articleshow/136437692.cms",
-      "time": "2026-12-04T02:03:02",
+      "title": "Muslim states seek UN rights council meet on Rohingya genocide",
+      "desc": "The request, submitted by Pakistan on Thursday on behalf of the 57-member Organisation of Islamic Cooperation (OIC) and backed by the European Union, follows last month’s ruling on Myanmar by the International Court of Justice (ICJ).",
+      "source": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/04/muslim-states-seek-un-rights-council-meet-on-rohingya-genocide",
+      "time": "2026-12-04T13:24:57",
       "country": "Pakistan",
-      "title_ur": "2 فیصد سے زیادہ کمی کے بعد تیل کا انچ بڑھ گیا، سرمایہ کاروں کی نظریں مشرق وسطیٰ کی رکاوٹوں پر ہیں۔",
-      "desc_ur": "جمعہ کے روز، تیل کی قیمتوں میں کم سے کم تبدیلی کی نمائش ہوئی کیونکہ بڑھتے ہوئے امریکی خام اور ایندھن کے ذخیرے نے مارکیٹ کو پرسکون کرنے میں مدد کی۔ یو ایس انرجی انفارمیشن ایڈمنسٹریشن نے خام انوینٹریوں اور ریفائنری کی پیداوار میں اضافے کا اشارہ دیا جس سے تیل کی حرکیات متاثر ہو رہی ہیں۔ برینٹ کروڈ فیوچر اوبس…"
+      "title_ur": "مسلم ریاستیں روہنگیا نسل کشی پر اقوام متحدہ کی حقوق کونسل کا اجلاس طلب کر رہی ہیں۔",
+      "desc_ur": "پاکستان کی جانب سے جمعرات کو 57 رکنی اسلامی تعاون تنظیم (او آئی سی) کی جانب سے جمع کرائی گئی اور یورپی یونین کی حمایت یافتہ یہ درخواست بین الاقوامی عدالت انصاف (آئی سی جے) کے میانمار کے بارے میں گزشتہ ماہ کے فیصلے کے بعد کی گئی ہے۔"
+    },
+    {
+      "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+      "desc": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+      "time": "2026-12-04T13:20:35",
+      "country": "Pakistan",
+      "title_ur": "ایران جنگ کے خاتمے، آبنائے ہرمز کو دوبارہ کھولنے کے مطالبات پر دوگنا ہو گیا۔",
+      "desc_ur": "ایران کا کہنا ہے کہ وہ آبنائے ہرمز کو دوبارہ کھولنے کے لیے اپنی شرائط پر \"کوئی رعایت نہیں\" اور \"کوئی رعایت\" نہیں دے گا کیونکہ ٹرمپ کا کہنا ہے کہ اسرائیل کے نئے حملے \"معقول ہوں گے۔\""
+    },
+    {
+      "title": "Huge crowd answers cleric Sadr’s call to pray for reform in Baghdad",
+      "desc": "Influential scholar offers support to PM al-Zaidi as his anticorruption push sows tension.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad",
+      "time": "2026-12-04T13:05:17",
+      "country": "Pakistan",
+      "title_ur": "بغداد میں اصلاح کے لیے دعا کرنے کے لیے عالم صدر کی پکار کا ایک بڑا ہجوم جواب دیتا ہے۔",
+      "desc_ur": "بااثر اسکالر نے وزیر اعظم الزیدی کو حمایت کی پیشکش کی ہے کیونکہ ان کی بدعنوانی کے خلاف دباؤ تناؤ کو جنم دیتا ہے۔"
+    },
+    {
+      "title": "Looking at Afghanistan's failed 'Bonn Agreement' 25 years later",
+      "desc": "In 2001, an agreement envisioning a post-Taliban political order in Afghanistan led to optimism for the future. Twenty-five years later, DW looks at what went wrong. On December 5, 2001, nine days of negotiations mediated by the United Nations at the Petersbe…",
+      "source": "DW (English)",
+      "url": "https://www.dw.com/en/looking-at-afghanistans-failed-bonn-agreement-25-years-later/a-80141222",
+      "time": "2026-12-04T13:01:00",
+      "country": "Pakistan",
+      "title_ur": "25 سال بعد افغانستان کے ناکام 'بون معاہدے' کو دیکھ رہے ہیں۔",
+      "desc_ur": "2001 میں، افغانستان میں طالبان کے بعد کے سیاسی نظام کا تصور کرنے والے ایک معاہدے نے مستقبل کے لیے امید پیدا کی۔ پچیس سال بعد، ڈی ڈبلیو دیکھ رہا ہے کہ کیا غلط ہوا۔ 5 دسمبر 2001 کو پیٹرزبی میں اقوام متحدہ کی ثالثی میں نو دن کے مذاکرات…"
+    },
+    {
+      "title": "Hackers Hit the NSA, FIFA, and 1Password, and the NSA Says to Ditch Your Encryption Immediately",
+      "desc": "Your 1Password vault is safe, but plenty else wasn't this week, from FIFA's servers to a system the CIA relies on.\nIt’s been quite a week in security. While many of us were looking for great deals over Black Friday and Cyber Monday, hackers were busy looking …",
+      "source": "PCMag.com",
+      "url": "https://uk.pcmag.com/security/168882/hackers-hit-the-nsa-fifa-and-1password-and-the-nsa-says-to-ditch-your-encryption",
+      "time": "2026-12-04T13:00:00",
+      "country": "Pakistan",
+      "title_ur": "ہیکرز نے NSA، FIFA، اور 1 پاس ورڈ کو مارا، اور NSA کا کہنا ہے کہ آپ کی انکرپشن کو فوری طور پر ختم کر دیں۔",
+      "desc_ur": "آپ کا 1 پاس ورڈ والٹ محفوظ ہے، لیکن فیفا کے سرورز سے لے کر سی آئی اے کے نظام تک اس ہفتے بہت کچھ نہیں تھا۔\nسیکورٹی میں کافی ہفتہ گزرا ہے۔ جب کہ ہم میں سے بہت سے لوگ بلیک فرائیڈے اور سائبر منڈے پر زبردست سودے تلاش کر رہے تھے، ہیکرز تلاش میں مصروف تھے…"
+    },
+    {
+      "title": "Hackers Hit the NSA, FIFA, and 1Password, and the NSA Says to Ditch Your Encryption 'Immediately'",
+      "desc": "Your 1Password vault is safe, but plenty else wasn't this week, from FIFA's servers to a system the CIA relies on.\nIt’s been quite a week in security. While many of us were looking for great deals over Black Friday and Cyber Monday, hackers were busy looking …",
+      "source": "PCMag.com",
+      "url": "https://uk.pcmag.com/security/168882/hackers-hit-the-nsa-fifa-and-1password-and-the-nsa-says-to-ditch-your-encryption-immediately",
+      "time": "2026-12-04T13:00:00",
+      "country": "Pakistan",
+      "title_ur": "ہیکرز نے NSA، FIFA، اور 1 پاس ورڈ کو مارا، اور NSA کا کہنا ہے کہ آپ کی خفیہ کاری کو 'فوری طور پر' ختم کر دو۔",
+      "desc_ur": "آپ کا 1 پاس ورڈ والٹ محفوظ ہے، لیکن فیفا کے سرورز سے لے کر سی آئی اے کے نظام تک اس ہفتے بہت کچھ نہیں تھا۔\nسیکورٹی میں کافی ہفتہ گزرا ہے۔ جب کہ ہم میں سے بہت سے لوگ بلیک فرائیڈے اور سائبر منڈے پر زبردست سودے تلاش کر رہے تھے، ہیکرز تلاش میں مصروف تھے…"
     }
   ],
   "business": {
@@ -196,65 +246,65 @@
       {
         "date": "2026-12-05",
         "day": "ہفتہ",
-        "high": 19,
+        "high": 18,
         "low": 14,
-        "condition": "Light Showers",
-        "condition_ur": "ہلکی بارش",
-        "precip": 51
+        "condition": "Heavy Drizzle",
+        "condition_ur": "تیز بوندا باندی",
+        "precip": 62
       },
       {
         "date": "2026-12-06",
         "day": "اتوار",
         "high": 20,
-        "low": 12,
-        "condition": "Light Drizzle",
-        "condition_ur": "ہلکی بوندا باندی",
-        "precip": 29
+        "low": 13,
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
+        "precip": 17
       },
       {
         "date": "2026-12-07",
         "day": "پیر",
         "high": 20,
-        "low": 10,
+        "low": 11,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
-        "precip": 6
+        "precip": 8
       },
       {
         "date": "2026-12-08",
         "day": "منگل",
         "high": 20,
         "low": 12,
-        "condition": "Light Showers",
-        "condition_ur": "ہلکی بارش",
-        "precip": 13
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
+        "precip": 14
       },
       {
         "date": "2026-12-09",
         "day": "بدھ",
         "high": 21,
         "low": 11,
-        "condition": "Light Drizzle",
-        "condition_ur": "ہلکی بوندا باندی",
-        "precip": 10
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
+        "precip": 6
       },
       {
         "date": "2026-12-10",
         "day": "جمعرات",
-        "high": 19,
+        "high": 18,
         "low": 14,
         "condition": "Light Drizzle",
         "condition_ur": "ہلکی بوندا باندی",
-        "precip": 39
+        "precip": 59
       },
       {
         "date": "2026-12-11",
         "day": "جمعہ",
         "high": 21,
-        "low": 13,
+        "low": 12,
         "condition": "Light Drizzle",
         "condition_ur": "ہلکی بوندا باندی",
-        "precip": 55
+        "precip": 54
       }
     ]
   },
