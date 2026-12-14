@@ -1,242 +1,253 @@
 {
-  "generated": "2026-12-13T16:22:02Z",
+  "generated": "2026-12-14T06:36:47Z",
   "world": [
     {
-      "title": "Congress averts government shutdown after leadership in both chambers clashed",
-      "desc": "Stopgap bill extends funding at its current levels through March 19",
-      "source": "Wnd.com",
-      "url": "https://www.wnd.com/2026/12/congress-averts-government-shutdown-after-leadership-both-chambers/",
-      "time": "2026-12-12T16:19:59",
-      "country": "International",
-      "title_ur": "دونوں ایوانوں میں قیادت کے تصادم کے بعد کانگریس نے حکومتی شٹ ڈاؤن کو ٹال دیا۔",
-      "desc_ur": "Stopgap بل 19 مارچ تک اپنی موجودہ سطحوں پر فنڈنگ ​​میں توسیع کرتا ہے۔"
-    },
-    {
-      "title": "Deputy Foreign Minister's Persian interview sparks stir on Iranian social media",
-      "desc": "Deborah Sharifian Bechar, born in Tehran and smuggled into Israel as a child in a covert Mossad operation, gives interview to Iranian media, sparking a wave of social media reactions.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/flashes/700145",
-      "time": "2026-12-12T16:16:33",
+      "title": "Sen Duckworth (D-IL) takes stand against Iran war by walking up Capitol steps [Hero]",
+      "desc": "Sen Duckworth (D-IL) takes stand against Iran war by walking up Capitol steps",
+      "source": "Fark.com",
+      "url": "https://www.fark.com/comments/14291040/Sen-Duckworth-D-IL-takes-stand-against-Iran-war-by-walking-up-Capitol-steps",
+      "time": "2026-12-13T06:31:20",
       "country": "Iran",
-      "title_ur": "نائب وزیر خارجہ کے فارسی انٹرویو نے ایرانی سوشل میڈیا پر ہلچل مچا دی ہے۔",
-      "desc_ur": "ڈیبورا شریفیان بیچار، تہران میں پیدا ہوئی اور موساد کے ایک خفیہ آپریشن میں بچپن میں اسرائیل میں سمگل ہوئی، ایرانی میڈیا کو انٹرویو دیتے ہوئے، سوشل میڈیا پر ردعمل کی لہر دوڑ گئی۔"
+      "title_ur": "سین ڈک ورتھ (D-IL) نے کیپیٹل قدموں پر چل کر ایران جنگ کے خلاف موقف اختیار کیا [ہیرو]",
+      "desc_ur": "سین ڈک ورتھ (D-IL) کیپٹل قدموں پر چلتے ہوئے ایران جنگ کے خلاف موقف اختیار کرتا ہے۔"
     },
     {
-      "title": "Serbia factory blast: What we know about the disaster and its implications",
-      "desc": "At least 11 people have been killed and more than 1,700 injured in explosions at a state-owned Serbian defence facility.",
+      "title": "What the Houthis really want",
+      "desc": "The ideology of the group reveals its endgame in the Yemen war.",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications",
-      "time": "2026-12-12T16:09:54",
-      "country": "International",
-      "title_ur": "سربیا فیکٹری دھماکہ: ہم تباہی اور اس کے مضمرات کے بارے میں کیا جانتے ہیں۔",
-      "desc_ur": "سربیا کے سرکاری دفاعی مرکز میں ہونے والے دھماکوں میں کم از کم 11 افراد ہلاک اور 1700 سے زائد زخمی ہو گئے ہیں۔"
+      "url": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want",
+      "time": "2026-12-13T06:28:21",
+      "country": "Yemen",
+      "title_ur": "حوثی واقعی کیا چاہتے ہیں۔",
+      "desc_ur": "گروپ کا نظریہ یمن جنگ میں اس کے انجام کو ظاہر کرتا ہے۔"
     },
     {
-      "title": "His family says it witnessed his execution. The IDF called it 'neutralizing a terrorist'",
-      "desc": "Israeli troops raided a Palestinian home when a soldier's rifle accidentally discharged, wounding an officer and the homeowner, Hikmat Qot. Minutes later, relatives say, soldiers shot Qot dead at point-blank range in front of his family",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/twilight-zone/2026-12-12/ty-article-magazine/.highlight/his-family-witnessed-his-execution-the-idf-called-it-neutralizing-a-terrorist/000001a2-6aca-d54c-aff7-efdae15b0000",
-      "time": "2026-12-12T16:03:37",
+      "title": "Israel’s new government seals the exclusion of Palestinian citizens",
+      "desc": "It is now clear that whatever concessions Palestinians make they will not be allowed access to power in Israel.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens",
+      "time": "2026-12-13T06:24:40",
       "country": "Israel",
-      "title_ur": "اس کے خاندان کا کہنا ہے کہ اس نے اس کی پھانسی کی گواہی دی ہے۔ آئی ڈی ایف نے اسے 'دہشت گرد کو بے اثر کرنا' قرار دیا۔",
-      "desc_ur": "اسرائیلی فوجیوں نے ایک فلسطینی کے گھر پر دھاوا بولا جب ایک فوجی کی رائفل غلطی سے چلی گئی، جس سے ایک افسر اور مکان کا مالک حکمت قوت زخمی ہو گیا۔ چند منٹ بعد، رشتہ داروں کا کہنا ہے کہ، فوجیوں نے کوٹ کو اس کے خاندان کے سامنے خالی جگہ پر گولی مار کر ہلاک کر دیا۔"
+      "title_ur": "اسرائیل کی نئی حکومت نے فلسطینی شہریوں کے اخراج پر مہر لگا دی ہے۔",
+      "desc_ur": "اب یہ واضح ہو گیا ہے کہ فلسطینی جتنی بھی رعایتیں دیں انہیں اسرائیل میں اقتدار تک رسائی کی اجازت نہیں دی جائے گی۔"
     },
     {
-      "title": "A year on from Bondi terror, hate creeps closer to home – Editorial",
-      "desc": "OPINION: Anti-Semitic motivated crimes have risen by 900% since 2022.",
-      "source": "New Zealand Herald",
-      "url": "https://www.nzherald.co.nz/nz/a-year-on-from-bondi-terror-hate-creeps-closer-to-home-editorial/premium/CUSUF2GWKRHBBDWBDMUIQVBDYU/",
-      "time": "2026-12-12T16:00:00",
-      "country": "International",
-      "title_ur": "بوندی دہشت گردی کے ایک سال بعد، نفرت گھر کے قریب پہنچ گئی – اداریہ",
-      "desc_ur": "رائے: 2022 کے بعد سے یہود مخالف محرک جرائم میں 900 فیصد اضافہ ہوا ہے۔"
-    },
-    {
-      "title": "Spain’s Shift to the Right Could Transform Its Energy Future",
-      "desc": "Spain is the latest European country to swing to the right, as the conservative People’s Party (PP) claimed victory in parliamentary elections on 29th November and could form a coalition with the far-right Vox party. This came as voters ousted one of the cont…",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Energy-General/Spains-Shift-to-the-Right-Could-Transform-Its-Energy-Future.html",
-      "time": "2026-12-12T16:00:00",
+      "title": "Too few applying for £350 heating subsidy, says MP",
+      "desc": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o",
+      "time": "2026-12-13T06:17:47",
       "country": "US",
-      "title_ur": "اسپین کی دائیں طرف تبدیلی اس کے توانائی کے مستقبل کو بدل سکتی ہے۔",
-      "desc_ur": "اسپین دائیں طرف جھولنے والا تازہ ترین یورپی ملک ہے، کیونکہ قدامت پسند پیپلز پارٹی (PP) نے 29 نومبر کو ہونے والے پارلیمانی انتخابات میں کامیابی کا دعویٰ کیا تھا اور وہ انتہائی دائیں بازو کی ووکس پارٹی کے ساتھ اتحاد بنا سکتی ہے۔ یہ اس وقت سامنے آیا جب ووٹرز نے کسی ایک کو بے دخل کر دیا…"
+      "title_ur": "ایم پی کا کہنا ہے کہ £350 ہیٹنگ سبسڈی کے لیے درخواست دینے والے بہت کم ہیں۔",
+      "desc_ur": "Steffan Aquarone کا کہنا ہے کہ Norfolk County Council کو مزید گھرانوں کو فنڈز ملنے کو یقینی بنانے کی ضرورت ہے۔"
     },
     {
-      "title": "Trump Threatens to Stall Saudi Nuclear Deal Over Israel Ties",
-      "desc": "A massive nuclear energy deal with Saudi Arabia is suddenly on ice, and Israel is the reason. The Wall Street Journal reports that President Trump is insisting that Riyadh formally recognize Israel under the Abraham Accords before the US will finalize a 30-ye…",
-      "source": "Newser",
-      "url": "https://www.newser.com/story/401549/trump-threatens-to-stall-saudi-nuclear-deal-over-israel-ties.html",
-      "time": "2026-12-12T16:00:00",
+      "title": "Proteste violente la Tel Aviv, sâmbătă-noapte. Susținătorii lui Benjamin Netanyahu, proaspăt eliminat de la guvernare, au blocat cea mai importantă autostradă, au atacat mașinile care păreau avea șoferi arabi și s-au bătut cu poliția, într-un miting rasist, despre care fostul prim-ministru spune că “este abia începutul”. Cinci polițiști au fost răniți.",
+      "desc": "Zeci de mii de israelieni au participat la două manifestații concomitente, la Tel Aviv, unul pro-schimbare și împotriva urii rasiale, celălalt, anti-arab, al extremiștilor pro-Netanyahu. După ce fostul prim-ministru și-a îndemnat susținătorii “să iasă în stra…",
+      "source": "Biziday.ro",
+      "url": "https://www.biziday.ro/378949-2/",
+      "time": "2026-12-13T06:13:06",
       "country": "Israel",
-      "title_ur": "ٹرمپ نے اسرائیل سے تعلقات پر سعودی جوہری معاہدے کو روکنے کی دھمکی دے دی۔",
-      "desc_ur": "سعودی عرب کے ساتھ جوہری توانائی کے بڑے معاہدے پر اچانک برف پڑ گئی ہے اور اس کی وجہ اسرائیل ہے۔ وال سٹریٹ جرنل نے رپورٹ کیا ہے کہ صدر ٹرمپ اس بات پر اصرار کر رہے ہیں کہ ریاض ابراہم معاہدے کے تحت اسرائیل کو باضابطہ طور پر تسلیم کر لے اس سے پہلے کہ امریکہ 30 سالہ معاہدے کو حتمی شکل دے گا۔"
+      "title_ur": "احتجاج پرتشدد لا تل ابیب، sâmbătă-noapte. Susținătorii lui Benjamin Netanyahu, proaspăt eliminat de la guvernare, au blocat cea mai importantă autostradă, au atacat mașinile care păreau avea șoferi arabi și s-au bătut cu polintrasîdes, carețiaista. fostul prim-ministru spune că “este abia începutul”۔ Cinci polițiști au fost răniți.",
+      "desc_ur": "Zeci de mii de israelieni au participat la două manifestații concomitente, la Tel Aviv, unul pro-schimbare și împotriva urii rasiale, celălalt, anti-Arab, al extremiștilor pro-Netanyahu. După ce fostul prim-ministru și-a îndemnat susținătorii “să iasă în stra…"
     },
     {
-      "title": "A 66-Million-Year-Old Skull Fell Into a Scientist's Hand. It Turned Out to Be a New Species of Turtle.",
-      "desc": "There's an old saying: what happens on islands stays on islands.  Earth's beings are at the mercy of our restless planet's shifting surface, and evolution follows, birthing unique evolutionary lineages native to isolated places – like the bleeding 'dragon tre…",
-      "source": "ScienceAlert",
-      "url": "https://www.sciencealert.com/a-66-million-year-old-skull-fell-into-a-scientists-hand-it-turned-out-to-be-a-new-species-of-turtle",
-      "time": "2026-12-12T16:00:00",
+      "title": "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu",
+      "desc": "Despite a game host in Robert De Niro, this week’s “Saturday Night Live” was a pretty brutal affair, from its uninspired cold open sending up the White House Christmas party and opening monologue-turned-digital short riffing on “Taxi Driver” to, in one of the…",
+      "source": "Variety",
+      "url": "https://variety.com/2026/tv/news/snl-weekend-update-benjamin-netanyahu-mockery-1236973317/",
+      "time": "2026-12-13T06:07:13",
+      "country": "Israel",
+      "title_ur": "'SNL' ویک اینڈ اپڈیٹ نے اسرائیل کے سابق وزیر اعظم بنجمن نیتن یاہو کو چیر دیا۔",
+      "desc_ur": "رابرٹ ڈی نیرو میں ایک گیم کے میزبان ہونے کے باوجود، اس ہفتے کا \"سیٹرڈے نائٹ لائیو\" ایک بہت ہی سفاکانہ معاملہ تھا، جس میں وہائٹ ​​ہاؤس کی کرسمس پارٹی کو بھیجنے اور \"ٹیکسی ڈرائیور\" پر یک زبانی سے ڈیجیٹل شارٹ رائفنگ شروع کرنے سے، اس میں سے ایک میں…"
+    },
+    {
+      "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
+      "desc": "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie",
+      "time": "2026-12-13T06:06:10",
+      "country": "Israel",
+      "title_ur": "ہکابی: مغربی کنارے میں اسرائیلیوں کے مقابلے فلسطینی زیادہ تشدد کرتے ہیں۔",
+      "desc_ur": "اسرائیل میں امریکی سفیر مائیک ہکابی نے دعویٰ کیا ہے کہ مقبوضہ مغربی کنارے میں فلسطینی اسرائیلیوں سے زیادہ تشدد کرتے ہیں۔"
+    },
+    {
+      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+      "desc": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+      "time": "2026-12-13T06:00:01",
+      "country": "Iran",
+      "title_ur": "بی پی ویدرڈ ٹیک اوور ٹاک۔ اب سرمایہ کار یہ جاننا چاہتے ہیں کہ یہ ایران کی جنگ کے ساتھ کیا کرے گا۔",
+      "desc_ur": "سرمایہ کار یہ دیکھ رہے ہیں کہ کس طرح BP اپنی ایران جنگی ونڈ فال کو تعینات کرتا ہے، قرضوں میں مزید کٹوتیوں، نمو میں سرمایہ کاری اور حصص کی واپسی کے ممکنہ دوبارہ آغاز کا وزن۔"
+    },
+    {
+      "title": "Taoiseach blames US and Israel for end of Unifil peacekeeping mission",
+      "desc": "Micheál Martin tells The Rest Is Politics podcast that Israel ‘doesn’t want eyes and ears of the world’ in south Lebanon",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/politics/2026/12/13/taoiseach-blames-us-and-israel-for-end-of-unifil-peacekeeping-mission/",
+      "time": "2026-12-13T06:00:01",
+      "country": "Israel",
+      "title_ur": "Taoiseach نے یونیفل امن مشن کے خاتمے کا الزام امریکہ اور اسرائیل کو ٹھہرایا",
+      "desc_ur": "مائیکل مارٹن نے The Rest Is Politics پوڈ کاسٹ کو بتایا کہ اسرائیل جنوبی لبنان میں 'دنیا کی آنکھیں اور کان نہیں چاہتا'"
+    },
+    {
+      "title": "US, Israel, Argentina Were Only UN Member States to Vote Against Resolution Protecting Aid Workers",
+      "desc": "The U.S., Israel, and Argentina were the only three countries to vote against a United Nations General Assembly resolution calling for the protection of humanitarian workers and UN personnel on Dec. 9, 2026, according to the UN’s own press coverage and multip…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-13-us-israel-argentina-vote-against-protecting-workers.html",
+      "time": "2026-12-13T06:00:00",
+      "country": "Israel",
+      "title_ur": "امریکہ، اسرائیل، ارجنٹائن صرف اقوام متحدہ کے رکن ممالک تھے جنہوں نے امدادی کارکنوں کے تحفظ کی قرارداد کے خلاف ووٹ دیا",
+      "desc_ur": "اقوام متحدہ کی اپنی پریس کوریج اور کثیر تعداد میں…"
+    },
+    {
+      "title": "Theatre veteran Joe Dowling: ‘I had officially declared I was retiring ... and here I am again’",
+      "desc": "Back in Dublin to direct Erica Murray’s play The Magnificent, the director sees a clear need for change in arts funding",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/life-style/people/2026/12/13/theatre-veteran-joe-dowling-i-had-officially-declared-i-was-retiring-and-here-i-am-again/",
+      "time": "2026-12-13T06:00:00",
       "country": "International",
-      "title_ur": "سائنسدان کے ہاتھ میں 66 ملین سال پرانی کھوپڑی گر گئی۔ یہ کچھوے کی ایک نئی نسل نکلا۔",
-      "desc_ur": "ایک پرانی کہاوت ہے: جو کچھ جزائر پر ہوتا ہے وہ جزیروں پر ہی رہتا ہے۔  زمین کی مخلوقات ہمارے بے چین سیارے کی بدلتی ہوئی سطح کے رحم و کرم پر ہیں، اور ارتقاء اس کے بعد، الگ تھلگ جگہوں پر رہنے والے منفرد ارتقائی نسبوں کو جنم دیتے ہیں - جیسے خون بہنے والے 'ڈریگن ٹری..."
+      "title_ur": "تھیٹر کے تجربہ کار جو ڈاؤلنگ: 'میں نے باضابطہ طور پر اعلان کیا تھا کہ میں ریٹائر ہو رہا ہوں ... اور میں دوبارہ حاضر ہوں'",
+      "desc_ur": "ایریکا مرے کے ڈرامے دی میگنیفیسنٹ کی ہدایت کاری کے لیے ڈبلن واپس، ڈائریکٹر آرٹس فنڈنگ ​​میں تبدیلی کی واضح ضرورت دیکھ رہے ہیں۔"
     },
     {
-      "title": "Esquire UK - January/February 2027",
-      "desc": "Esquire is a funny, informative, connected magazine that covers the interests of American men—all the interests of the American man: Politics, style, advice, women, health, eating and drinking, the most interesting people of our time. All that and it’s the mo…",
-      "source": "Rlsbb.cc",
-      "url": "https://post.rlsbb.cc/esquire-uk-january-february-2027/",
-      "time": "2026-12-12T15:56:02",
-      "country": "UK",
-      "title_ur": "Esquire UK - جنوری/فروری 2027",
-      "desc_ur": "Esquire ایک مضحکہ خیز، معلوماتی، منسلک میگزین ہے جو امریکی مردوں کے مفادات کا احاطہ کرتا ہے—امریکی آدمی کے تمام مفادات: سیاست، انداز، مشورہ، خواتین، صحت، کھانے پینے، ہمارے وقت کے سب سے دلچسپ لوگ۔ یہ سب کچھ اور یہ ہے…"
+      "title": "Pentagon Inspector General Reports $46.6 Billion Cost of Iran Conflict Amid Budget Standoff",
+      "desc": "The Department of War‘s Inspector General (IG) reported Wednesday, Dec. 9, that U.S. military operations under Operation Epic Fury — the official designation for the U.S.-Israeli war against Iran — had cost approximately $46.6 billion as of Sept. 30, accordin…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-13-pentagon-inspector-general-reports-cost-iran-conflict.html",
+      "time": "2026-12-13T06:00:00",
+      "country": "Iran",
+      "title_ur": "پینٹاگون کے انسپکٹر جنرل نے بجٹ تعطل کے درمیان ایران کے تنازعے پر 46.6 بلین ڈالر کی لاگت کی اطلاع دی",
+      "desc_ur": "ڈپارٹمنٹ آف وار کے انسپکٹر جنرل (IG) نے بدھ، 9 دسمبر کو اطلاع دی کہ آپریشن ایپک فیوری کے تحت امریکی فوجی آپریشنز - جو کہ ایران کے خلاف امریکی-اسرائیل جنگ کے لیے سرکاری عہدہ ہے - پر 30 ستمبر تک تقریباً 46.6 بلین ڈالر لاگت آئی، اس کے مطابق…"
     },
     {
-      "title": "Expedite urban development projects in Telangana: Revanth",
-      "desc": "Telangana CM A Revanth Reddy urges faster municipal development in CURE areas, expediting Uppal flyover, Musi Sarovar, LRS review and lake restoration.",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/expedite-urban-development-projects-in-telangana-revanth/articleshow/136684516.cms",
-      "time": "2026-12-12T15:55:08",
+      "title": "New Congress Faces Pressure to Address Nuclear Disarmament Agenda",
+      "desc": "The newly convened Congress is expected to take up nuclear disarmament legislation, an issue that advocates say has been largely absent from Capitol Hill’s agenda for decades. According to an op-ed published by Ivana Nikolic Hughes, president of the Nuclear A…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-13-new-congress-faces-pressure-address-nuclear-disarmament.html",
+      "time": "2026-12-13T06:00:00",
+      "country": "International",
+      "title_ur": "نئی کانگریس کو جوہری تخفیف اسلحہ کے ایجنڈے سے نمٹنے کے لیے دباؤ کا سامنا ہے۔",
+      "desc_ur": "نئی بلائی جانے والی کانگریس سے جوہری تخفیف اسلحہ سے متعلق قانون سازی کی توقع ہے، ایک ایسا مسئلہ جس کے وکلاء کا کہنا ہے کہ کئی دہائیوں سے کیپٹل ہل کے ایجنڈے سے بڑی حد تک غائب ہے۔ نیوکلیئر اے کے صدر ایوانا نکولک ہیوز کے ذریعہ شائع کردہ ایک آپٹ ایڈ کے مطابق…"
+    },
+    {
+      "title": "LGBTQ refugees: ‘I want to go to a place where I can be myself’",
+      "desc": "A woman from Co Down has helped to establish a group providing support for gay and trans people in Malaysia",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/life-style/people/2026/12/13/lgbtq-refugees-i-want-to-go-to-a-place-where-i-can-be-myself/",
+      "time": "2026-12-13T06:00:00",
+      "country": "International",
+      "title_ur": "LGBTQ پناہ گزین: 'میں ایسی جگہ جانا چاہتا ہوں جہاں میں خود رہ سکوں'",
+      "desc_ur": "کو ڈاؤن سے تعلق رکھنے والی ایک خاتون نے ملائیشیا میں ہم جنس پرستوں اور ٹرانس لوگوں کو مدد فراہم کرنے والے ایک گروپ کے قیام میں مدد کی ہے۔"
+    },
+    {
+      "title": "No yahoos, rats or handbagging − but where is arse covering in Dáil list of banned terms?",
+      "desc": "Language used in debates on the HSE crisis has prompted dismay, but some words not explicitly deemed unparliamentary in the Dáil rule book are just as surprising as expressions that are",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/politics/2026/12/13/no-yahoos-rats-or-handbagging-but-where-is-arse-covering-in-dail-list-of-banned-terms/",
+      "time": "2026-12-13T06:00:00",
       "country": "US",
-      "title_ur": "تلنگانہ میں شہری ترقی کے منصوبوں کو تیز کریں: ریونت",
-      "desc_ur": "تلنگانہ کے سی ایم اے ریونت ریڈی نے کیور علاقوں میں تیز رفتار میونسپل ترقی، اپل فلائی اوور، موسی سروور، ایل آر ایس کا جائزہ لینے اور جھیل کی بحالی پر زور دیا۔"
-    },
-    {
-      "title": "Trump's ultimatum to Saudi Arabia: Normalization or nuclear cooperation",
-      "desc": "US President Donald Trump conditions implementation of civilian nuclear agreement with Saudi Arabia on its joining Abraham Accords, normalizing relations with Israel.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/438442",
-      "time": "2026-12-12T15:48:04",
-      "country": "Israel",
-      "title_ur": "ٹرمپ کا سعودی عرب کو الٹی میٹم: معمول پر لانا یا جوہری تعاون",
-      "desc_ur": "امریکی صدر ڈونلڈ ٹرمپ نے اسرائیل کے ساتھ تعلقات کو معمول پر لاتے ہوئے ابراہم معاہدے میں شامل ہونے پر سعودی عرب کے ساتھ سویلین جوہری معاہدے پر عمل درآمد کی شرط رکھی ہے۔"
-    },
-    {
-      "title": "Serbia in shock: Around 1,600 wounded in powerful explosions",
-      "desc": "Eleven killed, around 1,600 injured in a series of explosions at an explosives factory near Belgrade; authorities investigating possible sabotage.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/438440",
-      "time": "2026-12-12T15:43:22",
-      "country": "International",
-      "title_ur": "سربیا صدمے میں: زور دار دھماکوں میں 1600 کے قریب زخمی",
-      "desc_ur": "بلغراد کے قریب دھماکہ خیز مواد کی فیکٹری میں سلسلہ وار دھماکوں میں گیارہ افراد ہلاک، 1600 کے قریب زخمی؛ حکام ممکنہ تخریب کاری کی تحقیقات کر رہے ہیں۔"
-    },
-    {
-      "title": "Netanyahu: 'We will return to power; it won't take long'",
-      "desc": "Netanyahu reveals the messages he conveyed during a security briefing, criticizes the coalition's makeup and makes clear that he intends to lead a campaign to return to power.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/438439",
-      "time": "2026-12-12T15:40:19",
-      "country": "Israel",
-      "title_ur": "نیتن یاہو: 'ہم اقتدار میں واپس آئیں گے۔ زیادہ دیر نہیں لگے گی'",
-      "desc_ur": "نیتن یاہو نے ان پیغامات کو ظاہر کیا جو انہوں نے سیکیورٹی بریفنگ کے دوران دیے تھے، اتحاد کے میک اپ پر تنقید کی اور واضح کیا کہ وہ اقتدار میں واپسی کے لیے مہم کی قیادت کرنے کا ارادہ رکھتے ہیں۔"
-    },
-    {
-      "title": "Saudi crown prince to skip G20 summit over Houthi attacks – media",
-      "desc": "Crown Prince Mohammed bin Salman has reportedly canceled his G20 trip to Miami as Houthi attacks on the Kingdom of Saudi Arabia escalate Read Full Article at RT.com",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/news/650066-saudi-crown-prince-to-skip/",
-      "time": "2026-12-12T15:32:12",
-      "country": "Saudi Arabia",
-      "title_ur": "سعودی ولی عہد حوثیوں کے حملوں پر جی 20 سربراہی اجلاس میں شرکت نہیں کریں گے – میڈیا",
-      "desc_ur": "ولی عہد شہزادہ محمد بن سلمان نے مبینہ طور پر میامی کا اپنا G20 دورہ منسوخ کر دیا ہے کیونکہ سعودی عرب پر حوثیوں کے حملوں میں اضافہ ہوا ہے RT.com پر مکمل مضمون پڑھیں"
-    },
-    {
-      "title": "Gadi Eisenkot is Israel's first prime minister with Moroccan roots. So why is his name Ashkenazi?",
-      "desc": "Both of Eisenkot's parents were born in Morocco, and his surname has deep roots in North African Jewry – so what happened from there to the family's arrival in Israel?",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-12/ty-article/.premium/on-idfs-1st-moroccan-chiefs-ashkenazi-name/0000017f-e3a6-d75c-a7ff-ffaf914e0000",
-      "time": "2026-12-12T15:29:00",
-      "country": "Israel",
-      "title_ur": "Gadi Eisenkot مراکش کی جڑوں کے ساتھ اسرائیل کے پہلے وزیر اعظم ہیں۔ تو اس کا نام اشکنازی کیوں ہے؟",
-      "desc_ur": "آئزن کوٹ کے والدین دونوں مراکش میں پیدا ہوئے تھے، اور اس کی کنیت شمالی افریقی یہودیوں میں گہری جڑیں رکھتی ہے – تو وہاں سے اس خاندان کے اسرائیل پہنچنے تک کیا ہوا؟"
+      "title_ur": "کوئی یاہو، چوہے یا ہینڈ بیگنگ نہیں - لیکن ممنوعہ اصطلاحات کی Dáil فہرست میں گدھے کا احاطہ کہاں ہے؟",
+      "desc_ur": "ایچ ایس ای کے بحران پر بحث میں استعمال ہونے والی زبان نے مایوسی کو جنم دیا ہے، لیکن کچھ الفاظ جو واضح طور پر غیر پارلیمانی نہیں سمجھے گئے ہیں، اتنے ہی حیران کن ہیں جتنے کہ اظہار خیال۔"
     }
   ],
   "pakistan": [
     {
-      "title": "Blasts and gunfire as BSF foils major infiltration bid at J&K border - The Times of India",
-      "desc": "<ol><li>Blasts and gunfire as BSF foils major infiltration bid at J&K border  The Times of India\r\n</li><li>BSF troops foil major infiltration attempt in Samba's Gaghwal sector amid gunfire, blasts  Telegraph India\r\n</li><li>Infiltration Bid Foiled On Pakistan…",
-      "source": "Google News",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbU1HTW54M19KUDJEcUFWOGRYeG9vWHNBNkZSUmFXV0ViOUpXNVlXb0dwbnZUNDMwOVU4Q2ZjZ1lIVV9RQ0Z1MVJUX1JDMWZnRzg2LVAwQUFkQ1UxT3NDUTZfWTAyVi01TXprSW1XWFF6LXR6cVJ2WWV0YUg3T2RmelphMm9DTmVQN0lNY3RyMklGajRJTWoyaExBQ0IxOEYteXpXMi1ZanJVc2U3UW9sY00yNmwyNjh5R0R6UVlURXhCMUliZ3U0NzRnTjdxSl9D?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC82J6ujEP70rIHyjyYnvzi6Upjbbs-p9Um_aphtqbKZGea04cMApNgbaWiC6JQQsDv4EVN85wrhELxcEipuUkgZZMHOd4x",
-      "time": "2026-12-12T16:13:00",
-      "country": "Pakistan",
-      "title_ur": "بی ایس ایف نے جموں و کشمیر کی سرحد پر دراندازی کی بڑی کوشش کو ناکام بناتے ہوئے دھماکے اور فائرنگ",
-      "desc_ur": "<ol><li>بی ایس ایف نے جموں و کشمیر کی سرحد پر دراندازی کی بڑی کوشش کو ناکام بناتے ہوئے دھماکے اور گولی باری کی ٹائمز آف انڈیا\r\n</li><li>بی ایس ایف کے دستوں نے گولی باری اور دھماکوں کے درمیان سامبا کے گگھوال سیکٹر میں دراندازی کی بڑی کوشش کو ناکام بنا دیا  ٹیلیگراف انڈیا\r\n</li><li>پاکستان میں دراندازی کی کوشش ناکام…"
-    },
-    {
-      "title": "Firing, blast reported after BSF foils infiltration bid along Pak border in Samba - India Today",
-      "desc": "<ol><li>Firing, blast reported after BSF foils infiltration bid along Pak border in Samba  India Today\r\n</li><li>Infiltration Bid Foiled On Pakistan Border In J&K's Samba. Then An Explosion Is Heard  NDTV\r\n</li><li>BSF troops foil major infiltration attempt i…",
-      "source": "Google News",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR1h6V1hUY0lzci15aU81WjY2TWFzaWQ5ZkM4dDR0RzlNMWxQWklsWlMycFlGNkp3OFkxZ0ZQX1NJT2JxbFI3Y0VrY2dkU1J5YkRPT1hJa3BPdTl2ZDlyaUN3c3pRRGpreURrQi1XdUJFNHBKQk1JVFpGNlJPNFJ4Z3Axa1pkanByT2JPUG1rVTJabUJHbkFXNVJXOHBUSWt1bGFBeEkwZ2RoclBUSjhCQ3ZndHltOVBCS29JQjJ0VE1KRXRyWGNTZHBkQ3V1SnJJeVRDak1IQURHVkNDQVFIRlVn?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC8643h6Wfm2uiGAlmbVhL1BdCpBdv1s-vVHy2z1K71m2IdncBa6OM6FuzG14o4Pi0fAx71nc0dMjirQ9rgupGWiU-rd8Ft",
-      "time": "2026-12-12T16:00:28",
-      "country": "Pakistan",
-      "title_ur": "سامبا میں پاک سرحد پر بی ایس ایف نے دراندازی کی کوشش کو ناکام بنانے کے بعد فائرنگ اور دھماکے کی اطلاع – انڈیا ٹوڈے",
-      "desc_ur": "<ol><li>بی ایس ایف نے سامبا میں پاک سرحد کے ساتھ دراندازی کی کوشش کو ناکام بنانے کے بعد فائرنگ، دھماکے کی اطلاع دی انڈیا ٹوڈے\r\n</li><li>جموں و کشمیر کے سانبہ میں پاکستانی سرحد پر دراندازی کی کوشش ناکام بنا دی گئی۔ پھر این ڈی ٹی وی کی آواز سنی گئی۔\r\n</li><li>بی ایس ایف کے دستوں نے دراندازی کی بڑی کوشش کو ناکام بنا دیا i…"
-    },
-    {
-      "title": "Lone wolf of China: Why Xi faces a dilemma ahead of 2027 reshuffle",
-      "desc": "As Xi prepares to seek a term in 2027, a reshuffle could reveal how he weighs loyalty against renewal. Five members may be older than the retirement threshold, creating openings for younger officials. Yet his 2025 anti-corruption campaign punished nearly one …",
+      "title": "A Pakistani man spent nearly 22 months in US immigration detention and was denied bond on the grounds that he might flee; a federal judge found the evidence insufficient and ordered his release within 24 hours",
+      "desc": "After more than 18 months in immigration custody, Pakistani national Ali Saqib won a federal court order requiring his supervised release within 24 hours. The court found officials had not clearly and convincingly shown he would evade proceedings, despite an …",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/world/china/lone-wolf-of-china-why-xi-faces-a-dilemma-ahead-of-2027-reshuffle/articleshow/136683997.cms",
-      "time": "2026-12-12T15:24:45",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-pakistani-man-spent-nearly-22-months-in-us-immigration-detention-and-was-denied-bond-on-the-grounds-that-he-might-flee-a-federal-judge-found-the-evidence-insufficient-and-ordered-his-release-within-24-hours/articleshow/136676608.cms",
+      "time": "2026-12-13T06:27:26",
       "country": "Pakistan",
-      "title_ur": "چین کا تنہا بھیڑیا: الیون کو 2027 کی تبدیلی سے قبل مخمصے کا سامنا کیوں ہے",
-      "desc_ur": "جیسا کہ ژی 2027 میں ایک میعاد حاصل کرنے کی تیاری کر رہا ہے، ایک ردوبدل یہ ظاہر کر سکتا ہے کہ وہ تجدید کے خلاف وفاداری کو کس طرح وزن رکھتے ہیں۔ پانچ ممبران کی عمر ریٹائرمنٹ کی حد سے زیادہ ہو سکتی ہے، جس سے کم عمر اہلکاروں کے لیے مواقع پیدا ہوتے ہیں۔ اس کے باوجود اس کی 2025 کی انسداد بدعنوانی مہم نے تقریباً ایک کو سزا دی…"
+      "title_ur": "ایک پاکستانی شخص نے تقریباً 22 ماہ امریکی امیگریشن حراست میں گزارے اور اسے اس بنیاد پر ضمانت دینے سے انکار کر دیا گیا کہ وہ بھاگ سکتا ہے۔ ایک وفاقی جج نے شواہد کو ناکافی پایا اور 24 گھنٹے کے اندر ان کی رہائی کا حکم دیا۔",
+      "desc_ur": "18 ماہ سے زائد امیگریشن حراست میں رہنے کے بعد، پاکستانی شہری علی ثاقب نے وفاقی عدالت کا ایک حکم نامہ جیت لیا جس میں 24 گھنٹوں کے اندر ان کی نگرانی میں رہائی کا مطالبہ کیا گیا تھا۔ عدالت نے پایا کہ حکام نے واضح طور پر اور یقین سے نہیں دکھایا تھا کہ وہ کارروائی سے بچیں گے، باوجود اس کے کہ…"
     },
     {
-      "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan - Reuters",
-      "desc": "<ol><li>Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan  Reuters\r\n</li><li>Bitter blowback: On Pakistan and the Balochistan terror attack  The Hindu\r\n</li><li>Deadly attack on Reko Diq copper-gold project dashes Pakist…",
+      "title": "Mitchell Marsh retires from IPL to play PSL - Cricinfo",
+      "desc": "<ol><li>Mitchell Marsh retires from IPL to play PSL  Cricinfo\r\n</li><li>Mitchell Marsh to skip IPL 2027  Cricbuzz\r\n</li><li>Marsh confirms IPL retirement to take up Pakistan T20 deal  cricket.com.au\r\n</li><li>Should late IPL withdrawals be punished? Ashwin de…",
       "source": "Google News",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMizwFBVV95cUxPVURuNjkzZkZ1RGpnZHZuMm5ZMnM2WTFWSU5QanB5RTIyMEljWE9fVFRSanJwQWFTaVZXY0VQd1JKdXE2Rzg4eEZCM0dJdmluOGFlZGllU2s3YzBYLWNRSE55bE44bjFwRGdnQXp3REJPVk9rdTlvdnZVdE1TUHZmR3lNbmZyMU1SdDdNVzBMZzI2SWlLckZRR3RBMmIxOTlva2NlMkxuRGkzSlFmNjBZQnFUa0pYdXNKdWtNNjF2bGxvT3FhWTFpNXRpVHVrWjQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDNFRZdNZ3uMpgaNysox-cZomBAQV1mgrt0EdFa_rtoRRCiNQng4-qj3g97n2xenkpw6f5TAcqmJvlOQonfn-GiDQut_P9v",
-      "time": "2026-12-12T15:22:56",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjdZWHF2LVF6MTNwRHR5ci05Uy1HbzJra2VtVHBFdlFFMGxNbTh5ZDRwUUtUTE14aE90RjlyTVB0VVFHb3hScGtNQm5wcFN6ajYzd0FhUENsVlIwZmtVSmZiaTdwSUZVYXN0dnM0ZXE3a19ZeDRWSnY1M0hVdzZfNjNSaWg0T1FYSFRtT3VLQ3hXMHA2TGc4NGxoTGRtczJnRTlKNVR2emJxQdIBuwFBVV95cUxOSnpENzhCMnFLaC1wNzhXZmRDenRFZkt6Y1FYcXNwRzZzdkRMMXBLMlFuYTJLZ3Nzd0E2SzF1TEpfa1RIX0hRSnhIWThUVk10Ulk4ekhXOHVsTHVqYzZxZlBtSGpmOVRVZW8yUWZWYVp2Z0hkNGV6ODMzUmxJWVpWX0JMMUJjN1R6SVBlTWtLN29LTVN2bVRXUjlXMmVJZ0hwbGs5bVIwNXZ0TmJqZVRlYkhXOWVnZnNpN28w?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jA2puISeYzfr6nKhYsOrsVLO3cX0Ge-YwKHeAwqnJM1xJP3uQd9mRdT2xZF7sYYKmsi0q_eDwAKx_WtSdGaclbHwttDbM5O",
+      "time": "2026-12-13T06:11:04",
       "country": "Pakistan",
-      "title_ur": "سیکیورٹی خدشات، پھر یرغمال بنانا: پاکستان میں کان کنی کی دولت کا بیرک کا خواب ٹوٹ گیا – رائٹرز",
-      "desc_ur": "<ol>\r\n</li><li>تلخ دھچکا: پاکستان اور بلوچستان دہشت گردانہ حملے پر ہندو\r\n</li><li>ریکوڈک کاپر گولڈ پراجیکٹ پر جان لیوا حملے نے پاکستان کو تباہ کر دیا…"
+      "title_ur": "مچل مارش پی ایس ایل کھیلنے کے لیے آئی پی ایل سے ریٹائر - کرک انفو",
+      "desc_ur": "<ol><li> مچل مارش PSL کھیلنے کے لیے IPL سے ریٹائر ہو گئے Cricinfo\r\n</li><li>مچل مارش IPL 2027 کو چھوڑیں گے Cricbuzz\r\n</li><li>مارش نے آئی پی ایل سے ریٹائرمنٹ کی توثیق کر دی پاکستان ٹی ٹوئنٹی کا معاہدہ کرنے کے لیے.cricket.com.au\r\n</li><li>کیا دیر سے آئی پی ایل واپس لینے پر سزا ملنی چاہیے؟ اشون ڈی…"
     },
     {
-      "title": "Trump Bets Blockade Will Make Iran Buckle But Allies Skeptical - Bloomberg",
-      "desc": "Trump Bets Blockade Will Make Iran Buckle But Allies Skeptical  Bloomberg",
+      "title": "Cross-border tunnel detected along International Border amid intensified search operation in J&K's Samba - The Hindu",
+      "desc": "<ol><li>Cross-border tunnel detected along International Border amid intensified search operation in J&K's Samba  The Hindu\r\n</li><li>Infiltration Bid Foiled On Pakistan Border In J&K's Samba. Then An Explosion Is Heard  NDTV\r\n</li><li>Major Anti-Infiltration…",
       "source": "Google News",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiswFBVV95cUxPNWd1ZHQ0MXRXWUhhM1owM2R5ZC1MY2NpbXRHRVcwd1ZKQ3U3TGMxcDlEeHNfeENGY0xPaUtQSEpWRXg5azNCajdWVXJqNDF3X0lPSHI3aVFqMW9tUlRIbnpTV3EwOXd6OF8zUjY5ZndzYmxrdEV2ZzM1bXVpU2tybTZYNUZNYW5kLWlUTjZyR1NLZ2dYSUlpYlZocnJOcTZMcVcwTHhHY1JrejBCdmMydWMzQQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jALmU-lRYxvhJoZjxhv8J1DlR7UAtmgp5J5CjiIkIt5M3QVaVKiMi7WbxJcL_oqjpZnz-ScIFq1PNqX1QO6U2YM2gBIAeuA",
-      "time": "2026-12-12T15:20:36",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRzI2aVd5M3VKeDEzdWlxVk1Sc1g1RjRjOW5MaG9GTk5SUVZyZklyaEVXblBMenBzWHBYRmhtcU1lM0RxNFI2NjV0REhOb1RObS11WURad1FYbWZPNXBVM2pRMkhnMVc5aUVaeEx3U3NaQ3lLRGNhT0hwNUU5U25YM2lhNUZvY25YcldZYlpyMTZLUFhxME5EbmdFVTNGajJmY0Y3X2g4QXJEQ1Mxd3RDZGxIbDgyYXpQRVlKZXZZd2JrQ2s2QkJfa3prWFZKV1FINzRvYWRsTGNERS11Q24tMGwwQk1nc2xJeTRlOW5rNGVnYnfSAfoBQVVfeXFMUGEtdUJaU0ZCM21QbzNrcTQ2SDc1NXJha1cxektGYnhzLXZfX0hXVjZWQkRuSTFfTXVoOUI1emdGc2lpMzNhdG1SUEFBdUhHN296NmVkQlBLc0ZlQUY2NzZNU1huQ2xCX01Fa0ZNZVBNZUtHX2E5YVgtdWtCd2hVYVJ3eUI1V2tqRFFqdnlkOXRGaU9WNHZzVVNKbDlSUF8zSTRGbC1EZHV0TXVOQ1IydHRpN1dOTlJmRDJMb08tOTc3eVpOb0NmVmM1TnFYZ0Z2aFZhcVU2NE5mbGpraUVPN0FZRUF2UUhrZjlxYzk2Z1dISk16NVFFRklFZw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBq2z",
+      "time": "2026-12-13T05:50:55",
       "country": "Pakistan",
-      "title_ur": "ٹرمپ نے شرط لگا دی کہ ناکہ بندی ایران کو کمزور کر دے گی لیکن اتحادیوں کو شکی بنا دے گا - بلومبرگ",
-      "desc_ur": "ٹرمپ نے شرط لگا دی کہ ناکہ بندی ایران کو کمزور کر دے گی لیکن اتحادیوں کو شکی بلومبرگ"
+      "title_ur": "جموں و کشمیر کے سامبا میں تیز تلاشی مہم کے درمیان بین الاقوامی سرحد کے ساتھ سرحد پار سرنگ کا پتہ چلا – دی ہندو",
+      "desc_ur": "<ol><li>جموں و کشمیر کے سامبا میں تیز سرچ آپریشن کے درمیان بین الاقوامی سرحد کے ساتھ سرحد پار سرنگ کا پتہ چلا ہے دی ہندو\r\n</li><li>جموں و کشمیر کے سانبہ میں پاکستانی سرحد پر دراندازی کی کوشش ناکام بنا دی گئی۔ پھر این ڈی ٹی وی کی آواز سنی گئی۔\r\n</li><li>اہم انسداد دراندازی…"
     },
     {
-      "title": "Oil Prices Plunge To Lowest Since August As Netanyahu Ouster And House Iran War Vote Drain Risk Premium",
-      "desc": "Oil prices fell about 6% to their lowest level since August as political developments involving Israel, Iran and the United States reduced fears of prolonged Middle East supply disruptions.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/oil-prices-fall-middle-east-tensions-ease-1880369",
-      "time": "2026-12-12T15:05:23",
+      "title": "Mitchell Marsh retires from IPL; confirms taking up PSL opportunity - Cricbuzz",
+      "desc": "<ol><li>Mitchell Marsh retires from IPL; confirms taking up PSL opportunity  Cricbuzz\r\n</li><li>Mitchell Marsh quits IPL after 10 years, opts for Pakistan Super League to spend time with family  Telegraph India\r\n</li><li>LSG's star batter Mitchell Marsh pulls…",
+      "source": "Google News",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXNFM3V5MGJnN0xmQWZiMmpUV2g4ekRTN096ZVRXVHBSazM5S050bFE3OFJ2LXJpUmxBa0xnWWdKeUpkbDFMU3F0cml0OFQyUGpwU3ZxUHJwWnRKYWp3dVdlU0oyWGdCcjVLc083bWdNTEJPOUpZdGVVNEZaaVZCUEJ0QnR3aHIxMEZVbzlHdXZydkxPeG9BUE5rQTFYZVNUV3ZHZmlrX0gzYWtrM3pPTTBVNjFwZ3pGclZ3WlZhdlI?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDwpvqSfjTEYfuF_F38B0Ivm8DZRwk_999SRirNAu7Z5SFFmJGUAn9Obu6xUbSj8FB3pBpNhK6GVZgxc_E2W8ze8LuOEbsW",
+      "time": "2026-12-13T05:33:17",
       "country": "Pakistan",
-      "title_ur": "تیل کی قیمتیں اگست کے بعد سے کم ترین سطح پر آگئیں کیونکہ نیتن یاہو کی برطرفی اور ایران وار ووٹ ڈرین رسک پریمیم",
-      "desc_ur": "تیل کی قیمتیں اگست کے بعد اپنی کم ترین سطح پر تقریباً 6 فیصد گر گئی ہیں کیونکہ اسرائیل، ایران اور امریکہ کی سیاسی پیش رفت نے مشرق وسطیٰ کی طویل سپلائی میں رکاوٹ کے خدشات کو کم کر دیا ہے۔"
+      "title_ur": "مچل مارش کا آئی پی ایل سے ریٹائرمنٹ؛ PSL کا موقع لینے کی تصدیق کرتا ہے - Cricbuzz",
+      "desc_ur": "<ol><li>مچل مارش نے آئی پی ایل سے ریٹائرمنٹ لے لی۔ PSL کا موقع لینے کی تصدیق کرتا ہے Cricbuzz\r\n</li><li>مچل مارش نے 10 سال بعد آئی پی ایل چھوڑ دیا، فیملی کے ساتھ وقت گزارنے کے لیے پاکستان سپر لیگ کا انتخاب کیا  ٹیلیگراف انڈیا\r\n</li><li>ایل ایس جی کے اسٹار بلے باز مچل مارش نے کھینچ لیا…"
+    },
+    {
+      "title": "Kusal Mendis rejects 3.5 crores in IPL to choose 50 crores in Pakistan Super League (PSL)",
+      "desc": "Sri Lankan wicketkeeper-batsman Kusal Mendis has decided to opt for a three-year agreement valued at nearly 50 million Sri Lankan Rupees, instead of entering the 2027 Indian Premier League (IPL) player mini-auction at a base price of around 3.6 million Sri La…",
+      "source": "Gossiplankanews.com",
+      "url": "https://english.gossiplankanews.com/2026/12/kusal-mendis-rejects-35-crores-in-ipl.html",
+      "time": "2026-12-13T05:30:26",
+      "country": "Pakistan",
+      "title_ur": "کوسل مینڈس نے پاکستان سپر لیگ (پی ایس ایل) میں 50 کروڑ کا انتخاب کرنے کے لیے آئی پی ایل میں 3.5 کروڑ مسترد کر دیے",
+      "desc_ur": "سری لنکا کے وکٹ کیپر بلے باز کوسل مینڈس نے 2027 کے انڈین پریمیئر لیگ (آئی پی ایل) کے کھلاڑیوں کی منی نیلامی میں داخل ہونے کے بجائے تقریباً 50 ملین سری لنکن روپے کے تین سالہ معاہدے کا انتخاب کرنے کا فیصلہ کیا ہے جس کی بنیادی قیمت تقریباً 3.6 ملین سری لنکا ہے۔"
+    },
+    {
+      "title": "Asia's policy rate decisions, G20 in Miami, Sara Duterte's verdict",
+      "desc": "Welcome to Your Week in Asia.\nThis week will see monetary policy decisions by at least five central banks -- Indonesia, Japan, Pakistan, the Philippines and Taiwan -- following the U.S. Federal Reserve's rate hike and signals that it would further increase ra…",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/654625ea3d3e0e1e",
+      "time": "2026-12-13T05:29:03",
+      "country": "Pakistan",
+      "title_ur": "ایشیا کی پالیسی ریٹ کے فیصلے، میامی میں G20، سارہ ڈوٹرٹے کا فیصلہ",
+      "desc_ur": "ایشیا میں آپ کے ہفتہ میں خوش آمدید۔\nاس ہفتے امریکی فیڈرل ریزرو کی شرح میں اضافے کے بعد کم از کم پانچ مرکزی بینکوں -- انڈونیشیا، جاپان، پاکستان، فلپائن اور تائیوان -- کی طرف سے مانیٹری پالیسی کے فیصلے دیکھنے کو ملیں گے اور یہ اشارہ دے گا کہ یہ شرح میں مزید اضافہ کرے گا۔"
+    },
+    {
+      "title": "India stands united, resolute in fight against terrorism: President Murmu on 2001 Parliament attack anniversary",
+      "desc": "President Droupadi Murmu paid tribute to those killed defending Parliament during the 2001 terrorist attack. She marked the attack’s 25th anniversary on Sunday and remembered their courage and devotion to duty. The attack was carried out by Pakistan-based Las…",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/news/india/india-stands-united-resolute-in-fight-against-terrorism-president-murmu-on-2001-parliament-attack-anniversary/articleshow/136694515.cms",
+      "time": "2026-12-13T05:19:16",
+      "country": "Pakistan",
+      "title_ur": "ہندوستان دہشت گردی کے خلاف جنگ میں متحد اور پرعزم ہے: صدر مرمو 2001 پارلیمنٹ حملے کی برسی پر",
+      "desc_ur": "صدر دروپدی مرمو نے 2001 کے دہشت گردانہ حملے کے دوران پارلیمنٹ کا دفاع کرنے والے ہلاک ہونے والوں کو خراج عقیدت پیش کیا۔ انہوں نے اتوار کو حملے کی 25ویں برسی منائی اور ان کی ہمت اور فرض کے تئیں لگن کو یاد کیا۔ یہ حملہ پاکستان میں مقیم لاس…"
+    },
+    {
+      "title": "Sri Lankan President Dissanayake to be chief guest at 78th Republic Day celebrations: Report",
+      "desc": "NEW DELHI: Sri Lankan President Anura Kumara Dissanayake will be the chief guest at India's 78th Republic Day celebrations on January 26, news agency PTI",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/india/sri-lankan-president-dissanayake-to-be-chief-guest-at-78th-republic-day-celebrations-report/articleshow/136694357.cms",
+      "time": "2026-12-13T05:11:14",
+      "country": "Pakistan",
+      "title_ur": "سری لنکا کے صدر ڈسانائیکے 78ویں یوم جمہوریہ کی تقریبات میں مہمان خصوصی ہوں گے: رپورٹ",
+      "desc_ur": "نئی دہلی: سری لنکا کے صدر انورا کمارا ڈسانائیکے 26 جنوری کو ہندوستان کے 78ویں یوم جمہوریہ کی تقریبات میں مہمان خصوصی ہوں گے۔"
     }
   ],
   "business": {
-    "quote": "Risk comes from not knowing what you're doing.",
-    "author": "Warren Buffett",
-    "quote_ur": "خطرہ اس بات سے آتا ہے کہ آپ نہیں جانتے کہ آپ کیا کر رہے ہیں۔"
+    "quote": "Don't put all your eggs in one basket.",
+    "author": "Miguel de Cervantes",
+    "quote_ur": "تمام انڈے ایک ٹوکری میں مت رکھو۔"
   },
   "weather": {
     "city": "Lahore",
     "city_ur": "لاہور",
     "forecast": [
       {
-        "date": "2026-12-13",
-        "day": "اتوار",
-        "high": 18,
-        "low": 9,
-        "condition": "Clear",
-        "condition_ur": "صاف",
-        "precip": 0
-      },
-      {
         "date": "2026-12-14",
         "day": "پیر",
         "high": 18,
-        "low": 8,
+        "low": 9,
         "condition": "Clear",
         "condition_ur": "صاف",
         "precip": 0
@@ -245,16 +256,16 @@
         "date": "2026-12-15",
         "day": "منگل",
         "high": 18,
-        "low": 7,
-        "condition": "Clear",
-        "condition_ur": "صاف",
+        "low": 8,
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
         "precip": 0
       },
       {
         "date": "2026-12-16",
         "day": "بدھ",
-        "high": 17,
-        "low": 8,
+        "high": 18,
+        "low": 9,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
         "precip": 2
@@ -262,10 +273,10 @@
       {
         "date": "2026-12-17",
         "day": "جمعرات",
-        "high": 17,
+        "high": 18,
         "low": 7,
-        "condition": "Partly Cloudy",
-        "condition_ur": "جزوی ابر آلود",
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
         "precip": 0
       },
       {
@@ -281,16 +292,25 @@
         "date": "2026-12-19",
         "day": "ہفتہ",
         "high": 19,
-        "low": 9,
+        "low": 10,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
-        "precip": 4
+        "precip": 0
+      },
+      {
+        "date": "2026-12-20",
+        "day": "اتوار",
+        "high": 18,
+        "low": 9,
+        "condition": "Partly Cloudy",
+        "condition_ur": "جزوی ابر آلود",
+        "precip": 6
       }
     ]
   },
   "date": {
-    "gregorian": "Sunday, 13 December 2026",
-    "hijri": "4 Rajab 1448",
-    "hijri_ur": "4 رَجَب 1448"
+    "gregorian": "Monday, 14 December 2026",
+    "hijri": "5 Rajab 1448",
+    "hijri_ur": "5 رَجَب 1448"
   }
 }
