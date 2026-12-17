@@ -1,203 +1,183 @@
 {
-  "generated": "2026-12-16T20:07:18Z",
+  "generated": "2026-12-17T01:29:49Z",
   "world": [
     {
-      "title": "Hollywood recognition: Controversial anti-IDF documentary shortlisted for Oscar",
-      "desc": "The anti-Israel documentary 'NAZA' advances in the 2027 Oscars race despite an IDF rebuttal of its allegations of deliberately harming Gaza civilians.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/flashes/700526",
-      "time": "2026-12-15T20:06:22",
-      "country": "Israel",
-      "title_ur": "ہالی ووڈ کی پہچان: متنازعہ اینٹی آئی ڈی ایف دستاویزی فلم آسکر کے لیے شارٹ لسٹ",
-      "desc_ur": "اسرائیل مخالف دستاویزی فلم 'NAZA' غزہ کے شہریوں کو جان بوجھ کر نقصان پہنچانے کے الزامات کی IDF کی تردید کے باوجود 2027 کی آسکر ریس میں آگے بڑھ رہی ہے۔"
+      "title": "Trump Renews Pickaxe Mountain Strike Threat — Says Iran Wants a Deal but ‘I Don’t Believe They Mean It’",
+      "desc": "President Donald Trump on Tuesday renewed his threat to strike Iran’s heavily fortified Pickaxe Mountain nuclear complex, revealing that the United States is closely monitoring the facility while questioning whether to pursue an agreement with Tehran despite …",
+      "source": "Breitbart News",
+      "url": "https://www.breitbart.com/politics/2026/12/15/trump-renews-pickaxe-mountain-strike-threat-iran-wants-deal/",
+      "time": "2026-12-16T01:29:04",
+      "country": "Iran",
+      "title_ur": "ٹرمپ نے پکیکس ماؤنٹین اسٹرائیک کی دھمکی کی تجدید کی - کہتے ہیں کہ ایران ایک معاہدہ چاہتا ہے لیکن 'مجھے یقین نہیں ہے کہ ان کا مطلب ہے'",
+      "desc_ur": "صدر ڈونلڈ ٹرمپ نے منگل کے روز ایران کے بھاری قلعے والے پکیکس ماؤنٹین جوہری کمپلیکس پر حملہ کرنے کی اپنی دھمکی کی تجدید کرتے ہوئے انکشاف کیا ہے کہ امریکہ اس تنصیب کی قریب سے نگرانی کر رہا ہے اور یہ سوال اٹھا رہا ہے کہ آیا تہران کے ساتھ معاہدے پر عمل کرنے کے باوجود…"
     },
     {
-      "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
-      "desc": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20",
-      "time": "2026-12-15T20:04:26",
+      "title": "House House Pulled Untitled Goose Game From Xbox and Donated Its Revenue for the BDS Boycott",
+      "desc": "Jake Strasser confirmed the removal to The Verge after TrueAchievements spotted the missing storefront listing, following similar Microsoft Gaming exits by Celeste and TowerFall.",
+      "source": "Lockergnome.com",
+      "url": "https://lockergnome.com/house-house-pulls-untitled-goose-game-from-xbox-store/",
+      "time": "2026-12-16T01:23:30",
+      "country": "US",
+      "title_ur": "ہاؤس ہاؤس نے Xbox سے بلا عنوان گوز گیم کھینچی اور BDS بائیکاٹ کے لیے اپنی آمدنی عطیہ کی",
+      "desc_ur": "جیک سٹراسر نے دی ورج کو ہٹانے کی تصدیق کی جب TrueAchievements نے سٹور فرنٹ کی گمشدہ فہرست کو دیکھا، اسی طرح کے مائیکروسافٹ گیمنگ سے Celeste اور TowerFall سے باہر نکلنے کے بعد۔"
+    },
+    {
+      "title": "'Dead creature': Ex-GOP strategist warns Trump quickly becoming a 'zombie' president",
+      "desc": "Former Republican operative Rick Wilson offered a blunt assessment of President Donald Trump's standing and health as world leaders gathered for the G20 summit this week.Wilson, a co-founder of the anti-Trump group The Lincoln Project, described Trump's curre…",
+      "source": "Raw Story",
+      "url": "https://www.rawstory.com/donald-trump-health-2678743950/",
+      "time": "2026-12-16T01:20:31",
+      "country": "US",
+      "title_ur": "'مردہ مخلوق': سابق جی او پی اسٹریٹجسٹ نے ٹرمپ کو تیزی سے 'زومبی' صدر بننے سے خبردار کیا",
+      "desc_ur": "سابق ریپبلکن آپریٹو رک ولسن نے صدر ڈونلڈ ٹرمپ کے موقف اور صحت کے بارے میں دو ٹوک اندازے کی پیشکش کی جب عالمی رہنما اس ہفتے جی 20 سربراہی اجلاس کے لیے جمع ہوئے۔ ولسن، ٹرمپ مخالف گروپ دی لنکن پروجیکٹ کے شریک بانی، نے ٹرمپ کے علاج کی وضاحت کی۔"
+    },
+    {
+      "title": "China's Energy Singularity sustained plasma at 10 million degrees Celsius for 11,339 seconds",
+      "desc": "An image shows a Starlink Mini inside an Iranian military vehicle, raising questions about how Iran got access to it.",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/legitimate-spoils-around-7-000-starlink-terminals-were-secretly-sent-to-help-iranian-protesters-only-for-irans-military-to-end-up-with-the-hardware",
+      "time": "2026-12-16T01:20:00",
+      "country": "Iran",
+      "title_ur": "چین کی انرجی سنگولریٹی نے پلازما کو 10 ملین ڈگری سیلسیس پر 11,339 سیکنڈ تک برقرار رکھا",
+      "desc_ur": "ایک تصویر میں ایک ایرانی فوجی گاڑی کے اندر ایک سٹار لنک منی دکھائی دیتی ہے، جس سے یہ سوال پیدا ہوتا ہے کہ ایران کو اس تک رسائی کیسے ملی۔"
+    },
+    {
+      "title": "Eisenkot convenes first Security Cabinet meeting since taking office",
+      "desc": "Prime Minister Gadi Eisenkot convenes the Security Cabinet for a two-hour discussion on four security fronts ahead of his upcoming meeting with President Trump.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/438761",
+      "time": "2026-12-16T01:11:12",
+      "country": "US",
+      "title_ur": "آئزن کوٹ نے عہدہ سنبھالنے کے بعد پہلی سیکورٹی کابینہ کی میٹنگ بلائی",
+      "desc_ur": "وزیر اعظم گیڈی آئزن کوٹ نے صدر ٹرمپ کے ساتھ اپنی آنے والی ملاقات سے قبل چار سیکورٹی محاذوں پر دو گھنٹے کی بحث کے لیے سیکورٹی کابینہ بلائی۔"
+    },
+    {
+      "title": "Bankers who rode Asia data centre boom brace for sharp slowdown",
+      "desc": "Banks expect slower loan growth in 2027, fewer data centre deals, and tougher lending terms. Read more at straitstimes.com.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/business/bankers-who-rode-asia-data-centre-boom-brace-for-sharp-slowdown",
+      "time": "2026-12-16T01:09:08",
+      "country": "International",
+      "title_ur": "ایشیا ڈیٹا سینٹر بوم پر سوار بینکرز تیزی سے سست روی کا شکار ہیں۔",
+      "desc_ur": "بینکوں کو 2027 میں قرض کی رفتار میں کمی، ڈیٹا سینٹر کے کم سودے، اور قرض دینے کی سخت شرائط کی توقع ہے۔ straitstimes.com پر مزید پڑھیں۔"
+    },
+    {
+      "title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war - The Guardian",
+      "desc": "<ol><li>Ukraine war briefing: Zelenskyy says he would step down if it would help end the war  The Guardian\r\n</li><li>EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war  Reuters\r\n</li><li>G20 summit: Trump says Zelenskyy should r…",
+      "source": "Google News",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjhnRFVfS0txUXhtdVBJeWMtaUVlX29jeWpFLVFZQjg2NndQSmk2RlB4cW4xMEJ3ejlyTFFjeEpnMXdxLVFDUGxINXdOb1BEenpCeWRGdlprWnZHU0NTb0hGbHI4Y2wyZjd4Y0FsdmpWY08yLVRZdE9MalVnelpFR0E4SWJhWlliMFRtNE9KTUJha1FqQkdSX2ZZY0xfTWZWT2tGSzdQMHhnYm4yaHk4T3J3?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9wdECtiyaqASbPRodGLHrqBOsPXoNoltOpsCmHb62J6ABwp7Lh5Tm3sc2aAGSNLaFc-Zf6442SsQ1MmPcrGetb22SJCg-Vs",
+      "time": "2026-12-16T01:02:00",
       "country": "Russia",
-      "title_ur": "پوتن اندر، زیلنسکی باہر: کیا روس کی تنہائی G20 میں ختم ہو رہی ہے؟",
-      "desc_ur": "پوتن کا جی 20 خطاب مسلسل یورپی مخالفت کے باوجود ماسکو کے ساتھ واشنگٹن کی تجدید مصروفیت کو اجاگر کرتا ہے۔"
+      "title_ur": "یوکرین جنگ کی بریفنگ: زیلنسکی کا کہنا ہے کہ اگر اس سے جنگ کے خاتمے میں مدد ملے گی تو وہ استعفیٰ دے دیں گے – دی گارڈین",
+      "desc_ur": "<ol><li>یوکرین جنگ کی بریفنگ: زیلنسکی کا کہنا ہے کہ اگر اس سے جنگ کو ختم کرنے میں مدد ملے گی تو وہ عہدہ چھوڑ دیں گے۔ گارڈین\r\n</li><li>خصوصی: زیلنسکی کا کہنا ہے کہ اگر روس جنگ ختم کرتا ہے تو وہ استعفیٰ دینے کے لیے تیار ہوں گے روئٹرز\r\n</li><li>G20 سربراہی اجلاس: ٹرمپ کا کہنا ہے کہ زیلنسکی کو چاہیے کہ…"
     },
     {
-      "title": "Colombia Breaks Diplomatic Ties with Communist-Ruled Cuba and Nicaragua",
-      "desc": "President Abelardo de la Espriella on Monday announced that Colombia will break diplomatic ties with the communist regimes in Cuba and Nicaragua.\nThe post Colombia Breaks Diplomatic Ties with Communist-Ruled Cuba and Nicaragua appeared first on Breitbart.",
-      "source": "Breitbart News",
-      "url": "https://www.breitbart.com/latin-america/2026/12/15/colombia-breaks-diplomatic-ties-with-communist-ruled-cuba-and-nicaragua/",
-      "time": "2026-12-15T20:02:07",
-      "country": "International",
-      "title_ur": "کولمبیا نے کمیونسٹ حکومت والے کیوبا اور نکاراگوا کے ساتھ سفارتی تعلقات توڑ لیے",
-      "desc_ur": "صدر ابیلارڈو ڈی لا ایسپریلا نے پیر کو اعلان کیا کہ کولمبیا کیوبا اور نکاراگوا میں کمیونسٹ حکومتوں کے ساتھ سفارتی تعلقات توڑ دے گا۔\nThe post کولمبیا نے کمیونسٹ حکومت والے کیوبا اور نکاراگوا سے سفارتی تعلقات توڑ دیے appeared first on Breitbart."
-    },
-    {
-      "title": "Yair Lapid can't sell a 'normal' Israel without changing its Palestinian policy",
-      "desc": "The new foreign minister should heed the lesson of South Africa's 1974 bid for conciliation: A friendly face can buy Israel some time, but the clock is ticking",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-15/ty-article/.highlight/can-yair-lapids-promise-of-a-normal-israel-buy-him-more-than-time/000001a2-7ae1-d2a0-a7f3-7be5b9300000",
-      "time": "2026-12-15T20:01:01",
-      "country": "Israel",
-      "title_ur": "Yair Lapid اپنی فلسطینی پالیسی کو تبدیل کیے بغیر 'عام' اسرائیل کو فروخت نہیں کر سکتا",
-      "desc_ur": "نئے وزیر خارجہ کو جنوبی افریقہ کی 1974 کی مفاہمت کی بولی کے سبق پر دھیان دینا چاہئے: ایک دوستانہ چہرہ اسرائیل کو کچھ وقت خرید سکتا ہے، لیکن گھڑی ٹک ٹک کر رہی ہے۔"
-    },
-    {
-      "title": "Qatar Appears to Restart Nearly All Operable LNG Output Units",
-      "desc": "Qatar appears to have now restarted operations at nearly all of the undamaged production units at its liquefied natural gas export facility, according to a Bloomberg analysis of satellite data.",
-      "source": "Rigzone",
-      "url": "https://www.rigzone.com/news/wire/qatar_appears_to_restart_nearly_all_operable_lng_output_units-15-dec-2026-185318-article/",
-      "time": "2026-12-15T20:00:00",
-      "country": "International",
-      "title_ur": "ایسا لگتا ہے کہ قطر تقریباً تمام فعال LNG آؤٹ پٹ یونٹس کو دوبارہ شروع کر رہا ہے۔",
-      "desc_ur": "بلومبرگ کے سیٹلائٹ ڈیٹا کے تجزیے کے مطابق، ایسا لگتا ہے کہ قطر نے اب اپنی مائع قدرتی گیس کی برآمدی سہولت پر تقریباً تمام غیر نقصان شدہ پیداواری یونٹوں پر دوبارہ کام شروع کر دیا ہے۔"
-    },
-    {
-      "title": "Inside Saudi Arabia’s Plan to Make the Strait of Hormuz Obsolete",
-      "desc": "Work on finalising the landmark energy and infrastructure cooperation memoranda of understanding (MoUs) signed on 11 October by Saudi Arabia with Qatar, Kuwait and Egypt has dramatically accelerated following the recent spate of attacks by the Iran-backed Hou…",
+      "title": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
+      "desc": "South Korea has emerged as one of the most striking examples of how the surge in LNG prices following the outbreak of the US-Iran war has reshaped Asia’s power markets. Having pledged to phase out coal-fired generation by 2040, Asia’s fourth-largest economy h…",
       "source": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Inside-Saudi-Arabias-Plan-to-Make-the-Strait-of-Hormuz-Obsolete.html",
-      "time": "2026-12-15T20:00:00",
+      "url": "https://oilprice.com/Energy/Energy-General/Soaring-LNG-Prices-Are-Forcing-South-Korea-to-Rethink-Its-Coal-Exit.html",
+      "time": "2026-12-16T01:00:00",
       "country": "Iran",
-      "title_ur": "آبنائے ہرمز کو متروک کرنے کے سعودی عرب کے منصوبے کے اندر",
-      "desc_ur": "11 اکتوبر کو سعودی عرب نے قطر، کویت اور مصر کے ساتھ تاریخی توانائی اور بنیادی ڈھانچے میں تعاون کی یادداشت (ایم او یوز) کو حتمی شکل دینے کے لیے کام میں تیزی آئی ہے جس میں ایران کے حمایت یافتہ حوثی باغیوں کے حالیہ حملوں کے بعد ڈرامائی طور پر تیزی آئی ہے۔"
+      "title_ur": "ایل این جی کی بڑھتی ہوئی قیمتیں جنوبی کوریا کو کوئلے سے نکلنے پر نظر ثانی کرنے پر مجبور کر رہی ہیں۔",
+      "desc_ur": "جنوبی کوریا اس بات کی سب سے نمایاں مثالوں میں سے ایک کے طور پر ابھرا ہے کہ کس طرح امریکہ اور ایران جنگ کے بعد ایل این جی کی قیمتوں میں اضافے نے ایشیا کی پاور مارکیٹوں کو نئی شکل دی ہے۔ 2040 تک کوئلے سے چلنے والی پیداوار کو مرحلہ وار ختم کرنے کا عہد کرنے کے بعد، ایشیا کی چوتھی بڑی معیشت..."
     },
     {
-      "title": "Micheál Martin alternates between AI and 'superintelligence' in G20 speech as Trump nods along",
-      "desc": "The Taoiseach struck a delicate balance that kept US president Donald Trump visibly engaged.",
-      "source": "TheJournal.ie",
-      "url": "https://www.thejournal.ie/micheal-martin-ai-superintelligence-trump-g20-7259910-Dec2026/",
-      "time": "2026-12-15T19:59:38",
-      "country": "US",
-      "title_ur": "مائیکل مارٹن نے جی 20 تقریر میں AI اور 'سپر انٹیلی جنس' کے درمیان متبادل کیا جب ٹرمپ نے ساتھ دیا",
-      "desc_ur": "Taoiseach نے ایک نازک توازن کو مارا جس نے امریکی صدر ڈونلڈ ٹرمپ کو بظاہر مصروف رکھا۔"
-    },
-    {
-      "title": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
-      "desc": "What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties. Shortly after his appointment, Israel's…",
-      "source": "DW (English)",
-      "url": "https://www.dw.com/en/israels-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995",
-      "time": "2026-12-15T19:52:00",
-      "country": "Israel",
-      "title_ur": "اسرائیل کے نئے وزیر اعظم آئزن کوٹ نے پورے خطے میں امیدوں اور تحفظات کو جنم دیا۔",
-      "desc_ur": "اسرائیل کی نو منتخب حکومت مشرق وسطیٰ کے لیے کیا معنی رکھتی ہے؟ لبنان اور شام امکانات پر غور کر رہے ہیں، جبکہ مراکش نے اپنا پہلا سفیر مقرر کیا۔ سعودی عرب کو تعلقات کو معمول پر لانے کے لیے بڑھتے ہوئے امریکی دباؤ کا سامنا ہے۔ ان کی تقرری کے فوراً بعد اسرائیل کے…"
-    },
-    {
-      "title": "Trump Signals Iran Decision in Talks with Gadi Eisenkot — Says His Policy ‘Not Much Different’ from Netanyahu’s",
-      "desc": "President Donald Trump indicated Tuesday that he expects to determine the path forward on Iran during talks with Israeli Prime Minister Gadi Eisenkot next week, describing the new Israeli leader’s policy toward Tehran as “not much different” from that of his …",
-      "source": "Breitbart News",
-      "url": "https://www.breitbart.com/politics/2026/12/15/trump-signals-iran-decision-in-talks-with-gadi-eisenkot-says-his-policy-not-much-different-from-netanyahus/",
-      "time": "2026-12-15T19:49:51",
-      "country": "Iran",
-      "title_ur": "ٹرمپ نے گڈی آئزن کوٹ کے ساتھ بات چیت میں ایران کے فیصلے کا اشارہ دیا - کہتے ہیں کہ ان کی پالیسی نیتن یاہو سے 'زیادہ مختلف نہیں' ہے",
-      "desc_ur": "صدر ڈونلڈ ٹرمپ نے منگل کو اشارہ کیا کہ وہ اگلے ہفتے اسرائیلی وزیر اعظم گیڈی آئزن کوٹ کے ساتھ بات چیت کے دوران ایران کے بارے میں آگے بڑھنے کے راستے کا تعین کرنے کی توقع رکھتے ہیں، انہوں نے تہران کے بارے میں نئے اسرائیلی رہنما کی پالیسی کو ان کی پالیسی سے \"زیادہ مختلف نہیں\" قرار دیا۔"
-    },
-    {
-      "title": "Report: Damascus demands Israeli military pullback before talks with Eisenkot",
-      "desc": "A source close to Syria's leadership says Damascus expects Eisenkot to scale back Israeli military activity in southern Syria before talks resume.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/438752",
-      "time": "2026-12-15T19:49:39",
-      "country": "Israel",
-      "title_ur": "رپورٹ: دمشق نے آئزن کوٹ کے ساتھ بات چیت سے قبل اسرائیلی فوج کی واپسی کا مطالبہ کیا۔",
-      "desc_ur": "شام کی قیادت کے قریبی ذرائع کا کہنا ہے کہ دمشق کو توقع ہے کہ آئزن کوٹ مذاکرات کے دوبارہ شروع ہونے سے قبل جنوبی شام میں اسرائیلی فوجی سرگرمیوں کو کم کر دے گا۔"
-    },
-    {
-      "title": "US House Democrats lay out plan to renew Epstein investigation next year",
-      "desc": "The 'roadmap' outlines how Congress might obtain and release roughly 2.5 million pages of unreleased Epstein files.",
+      "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
+      "desc": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year",
-      "time": "2026-12-15T19:47:40",
+      "url": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court",
+      "time": "2026-12-16T00:55:37",
       "country": "US",
-      "title_ur": "امریکی ہاؤس ڈیموکریٹس نے اگلے سال ایپسٹین کی تحقیقات کی تجدید کا منصوبہ پیش کیا۔",
-      "desc_ur": "'روڈ میپ' اس بات کا خاکہ پیش کرتا ہے کہ کس طرح کانگریس تقریباً 2.5 ملین صفحات پر مشتمل ایپسٹین فائلوں کو حاصل اور جاری کر سکتی ہے۔"
+      "title_ur": "گھر کے لیے لڑائی: فلسطینی کارکن محسن مہدوی امریکی عدالت میں واپس آئے",
+      "desc_ur": "کولمبیا یونیورسٹی کے طالب علم مہدوی کو دوسری امریکی سرکٹ کورٹ آف اپیل کا سامنا ہے جب وہ ٹرمپ کے تحت ملک بدری کا مقابلہ کر رہے ہیں۔"
     },
     {
-      "title": "Israel mulls changes to PA tax revenue policy",
-      "desc": "Israel's Finance Minister Liran Avisar Ben Horin held a meeting on Tuesday to review the country's policy on transferring tax revenues collected on behalf of the Palestinian Authority (PA), with sever...",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/24f19cfdc25a9630",
-      "time": "2026-12-15T19:47:32",
+      "title": "As Trump Wages War on Iran, House GOP Revolt Helps Democrats Block Military Bill—Again",
+      "desc": "The Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027 faces an uncertain future in the final days of the 119th Congress after four Republicans in the US House of Representatives voted with all present Democrats on Tuesday to block the …",
+      "source": "Common Dreams",
+      "url": "https://www.commondreams.org/news/ndaa-2027",
+      "time": "2026-12-16T00:40:36",
       "country": "Iran",
-      "title_ur": "اسرائیل PA ٹیکس ریونیو پالیسی میں تبدیلیوں پر غور کر رہا ہے۔",
-      "desc_ur": "اسرائیل کے وزیر خزانہ لیران اویسر بین ہورین نے منگل کے روز فلسطینی اتھارٹی (PA) کی جانب سے جمع کیے گئے ٹیکس محصولات کی منتقلی سے متعلق ملک کی پالیسی کا جائزہ لینے کے لیے ایک اجلاس منعقد کیا۔"
+      "title_ur": "جیسا کہ ٹرمپ نے ایران کے خلاف جنگ چھیڑ دی، ہاؤس جی او پی کی بغاوت نے ڈیموکریٹس کو فوجی بل کو دوبارہ بلاک کرنے میں مدد کی",
+      "desc_ur": "مائیکل ڈی راجرز نیشنل ڈیفنس آتھرائزیشن ایکٹ برائے مالی سال 2027 کو 119 ویں کانگریس کے آخری دنوں میں ایک غیر یقینی مستقبل کا سامنا ہے جب منگل کو امریکی ایوان نمائندگان میں چار ریپبلکنز نے تمام موجودہ ڈیموکریٹس کے ساتھ ووٹ دیا…"
     },
     {
-      "title": "Irregular Raises $200 Million for AI Defenses",
-      "desc": "Israel-based artificial intelligence security lab Irregular has raised $200 million in new funding. The company’s Series B round, announced Tuesday (Dec. 15), values Irregular at $1.5 billion and will help it as it expands its compute, containment and control…",
-      "source": "pymnts.com",
-      "url": "https://www.pymnts.com/news/investment-tracker/2026/irregular-raises-200-million-for-ai-defenses/",
-      "time": "2026-12-15T19:44:26",
-      "country": "Israel",
-      "title_ur": "فاسد AI ڈیفنسز کے لیے $200 ملین اکٹھا کرتا ہے۔",
-      "desc_ur": "اسرائیل میں قائم مصنوعی ذہانت کی حفاظتی لیب بے ترتیب نے نئی فنڈنگ ​​میں 200 ملین ڈالر جمع کیے ہیں۔ کمپنی کے سیریز بی راؤنڈ کا اعلان منگل (15 دسمبر) کو ہوا، جس کی قیمت 1.5 بلین ڈالر ہے اور یہ اس کی مدد کرے گا کیونکہ یہ اپنے کمپیوٹ، کنٹینمنٹ اور کنٹرول کو وسعت دے گا…"
+      "title": "‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview",
+      "desc": "In a global box office weekend that will approach the GDP of Saint Kitts and Nevis, Disney/Marvel Studios’ Avengers: Doomsday and Warner Bros/Legendary’s Dune: Part Three still are on course to post a combined $1.1 billion worldwide opening. Already, the two …",
+      "source": "Deadline",
+      "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
+      "time": "2026-12-16T00:40:00",
+      "country": "International",
+      "title_ur": "'Doomsday' اور 'Dune 3' $612M+ WW Presales Point to $1.1B مشترکہ اوپننگ ویک اینڈ - باکس آفس کا پیش نظارہ",
+      "desc_ur": "ایک عالمی باکس آفس ویک اینڈ میں جو سینٹ کٹس اینڈ نیوس کے جی ڈی پی تک پہنچ جائے گا، ڈزنی/مارول اسٹوڈیوز کے ایوینجرز: ڈومس ڈے اور وارنر برادرز/لیجنڈریز ڈیون: پارٹ تھری اب بھی دنیا بھر میں $1.1 بلین کی مشترکہ افتتاحی پوسٹ کرنے کے راستے پر ہیں۔ پہلے ہی، دونوں…"
     },
     {
-      "title": "Turkish strongman Erdogan grabs Melania by the wrist in unscripted G20 moment... and her reaction says it all",
-      "desc": "Recep Tayyip Erdogan's relationship with Donald Trump has been under the spotlight for years. But it was the Turkish president's closeness to First Lady Melania that drew the attention last night.",
+      "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
+      "desc": "Donald Trump touted $625 billion in investments as the G20 summit closed with the Doral Declaration, deals with India and Vietnam, and a ceasefire.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
+      "time": "2026-12-16T00:35:55",
+      "country": "India",
+      "title_ur": "G20 سربراہی اجلاس کے اختتام پر صدر ٹرمپ نے امریکہ کو 'دنیا کا غیر متنازعہ لیڈر' قرار دے دیا۔",
+      "desc_ur": "ڈونلڈ ٹرمپ نے 625 بلین ڈالر کی سرمایہ کاری کا دعویٰ کیا کیونکہ جی 20 سربراہی اجلاس ڈورل اعلامیہ، بھارت اور ویتنام کے ساتھ سودے اور جنگ بندی کے ساتھ بند ہوا۔"
+    },
+    {
+      "title": "Burnham is making us look even weaker than Starmer did, Kemi says: Badenoch blasts 'unserious' PM on Ukraine and shambles over leaked ambassadors memo - then Trump sinks his AI plans",
+      "desc": "Mr Burnham was rocked by a damaging leak in which Britain's US ambassador branded Donald Trump an 'angry bird' whose 'friendship' with Vladimir Putin is an obstacle to peace.",
       "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16371567/turkish-president-erdogan-melania-trump-g20-miami.html",
-      "time": "2026-12-15T19:41:44",
-      "country": "US",
-      "title_ur": "ترکی کے طاقتور شخص اردگان نے غیر اسکرپٹڈ G20 لمحے میں میلانیا کو کلائی سے پکڑ لیا... اور اس کا ردعمل یہ سب کہتا ہے",
-      "desc_ur": "رجب طیب اردگان کے ڈونلڈ ٹرمپ کے ساتھ تعلقات برسوں سے زیر بحث رہے ہیں۔ لیکن یہ ترک صدر کی خاتون اول میلانیا سے قربت تھی جس نے گزشتہ رات توجہ مبذول کرائی۔"
+      "url": "https://www.dailymail.com/news/article-16372639/Burnham-weaker-Starmer-Badenoch.html",
+      "time": "2026-12-16T00:27:20",
+      "country": "Russia",
+      "title_ur": "برنہم ہمیں اسٹارمر کے مقابلے میں اور بھی کمزور دکھا رہا ہے، کیمی کا کہنا ہے کہ: بیڈینوک نے یوکرین پر 'غیر سنجیدہ' وزیر اعظم کو دھماکے سے اڑا دیا اور لیک ہونے والے سفیروں کے میمو پر ہلچل مچا دی - پھر ٹرمپ نے اپنے AI منصوبوں کو ڈبو دیا۔",
+      "desc_ur": "مسٹر برنہم ایک نقصان دہ لیک سے لرز گئے تھے جس میں برطانیہ کے امریکی سفیر نے ڈونلڈ ٹرمپ کو 'ناراض پرندہ' قرار دیا تھا جس کی ولادیمیر پوتن کے ساتھ 'دوستی' امن کی راہ میں رکاوٹ ہے۔"
     },
     {
-      "title": "Gaza documentary 'NAZA' shortlisted for Oscars 2027 Best Documentary Feature category",
-      "desc": "Directed by two Israelis, the film is one of 15 documentaries on the semifinal list of nominees. It first rose to global prominence after it won the special jury prize at the Venice Film Festival and was heavily slammed by the Netanyahu government",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/gaza/2026-12-15/ty-article/.premium/gaza-documentary-naza-on-oscars-2027-shortlist-for-best-documentary-feature/000001a2-7b2a-de8a-abe2-7b3a49400000",
-      "time": "2026-12-15T19:32:18",
-      "country": "Israel",
-      "title_ur": "غزہ کی دستاویزی فلم 'NAZA' آسکر 2027 کی بہترین دستاویزی فیچر کیٹیگری کے لیے شارٹ لسٹ",
-      "desc_ur": "دو اسرائیلیوں کی ہدایت کاری میں بننے والی یہ فلم سیمی فائنل کی نامزدگیوں کی فہرست میں شامل 15 دستاویزی فلموں میں سے ایک ہے۔ وینس فلم فیسٹیول میں اسپیشل جیوری پرائز جیتنے کے بعد یہ سب سے پہلے عالمی سطح پر مقبول ہوا اور نیتن یاہو حکومت کی طرف سے اس پر شدید تنقید کی گئی۔"
+      "title": "The stories that stuck: Australia’s movers and shakers on the year’s best journalism — and who to watch",
+      "desc": "Locally and abroad, there was no shortage of incisive storytelling — from mainstream establishments to independent outfits. The industry's heavyweights share their favourites, and who to keep your eye on.\nThe post The stories that stuck: Australia’s movers an…",
+      "source": "Crikey",
+      "url": "https://www.crikey.com.au/2026/12/16/2026-best-journalism-australia-news-media-movers-and-shakers/",
+      "time": "2026-12-16T00:16:35",
+      "country": "US",
+      "title_ur": "وہ کہانیاں جو پھنس گئیں: سال کی بہترین صحافت پر آسٹریلیا کے موورز اور شیکرز - اور کس کو دیکھنا ہے",
+      "desc_ur": "مقامی اور بیرون ملک، مرکزی دھارے کے اداروں سے لے کر آزاد تنظیموں تک - کہانی سنانے کی کوئی کمی نہیں تھی۔ انڈسٹری کے ہیوی ویٹ اپنی پسند کا اشتراک کرتے ہیں، اور آپ کو کس پر نظر رکھنا ہے۔\nپوسٹ وہ کہانیاں جو پھنس گئیں: آسٹریلیا کے موورز ایک…"
+    },
+    {
+      "title": "Workers now £172 worse off after a year of real-terms pay cuts",
+      "desc": "Official figures yesterday revealed wages in the private sector - four-fifths of the workforce - rose by just 3 per cent in the three months to October.",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16372633/Workers-172-worse-year-real-terms-pay-cuts.html",
+      "time": "2026-12-16T00:16:10",
+      "country": "US",
+      "title_ur": "ایک سال کی حقیقی شرائط کی تنخواہوں میں کٹوتیوں کے بعد ورکرز اب £172 بدتر ہیں۔",
+      "desc_ur": "سرکاری اعداد و شمار نے کل انکشاف کیا ہے کہ نجی شعبے میں اجرتوں میں - چار پانچواں افرادی قوت - اکتوبر کے تین مہینوں میں صرف 3 فیصد بڑھی ہے۔"
     }
   ],
   "pakistan": [
     {
-      "title": "A Guide to Gadi Eisenkot’s Policy Vision for Israel - Council on Foreign Relations",
-      "desc": "<ol><li>A Guide to Gadi Eisenkot’s Policy Vision for Israel  Council on Foreign Relations\r\n</li><li>How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister  The New York Times\r\n</li><li>Opinion | This Man May Have the World’s Hard…",
-      "source": "Google News",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMihgFBVV95cUxNalRMVlBub0J3NldPRzFzU29vTVgycTJZS2RVN05EVFI3REZyd1E4QkVlLUNqakwxM1dOdXNtcWRFOHcxVVJfVHZpRW9kMXdMU056ckxTQ0xjTldSSjFPSjUxSmk5djRZZmdHS0dEMWs4OUtjZjJjdU85VGJPNGJPdEhWclNQdw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9yOuEa7DNXn35gGAnyGsBR453myPjyxOF5j10tKhSGwZmYQ2XQZnI87c9_ROiucqs005NxSpjA-bFXpEv3yYUZI4DXdb7Ok",
-      "time": "2026-12-15T19:07:49",
+      "title": "Pakistan: Balochistan security lapses exposed as 10 civilians, soldier killed in Pasni violence",
+      "desc": "Armed attackers targeted traffic and infrastructure in Pasni, killing ten civilians and one soldier there. Three civilians were injured, while one soldier died and four soldiers were wounded during clashes. Security forces launched a clearance operation, kill…",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/news/international/world-news/pakistan-balochistan-security-lapses-exposed-as-10-civilians-soldier-killed-in-pasni-violence/articleshow/136774843.cms",
+      "time": "2026-12-16T01:19:42",
       "country": "Pakistan",
-      "title_ur": "اسرائیل کے لیے گڈی آئزن کوٹ کے پالیسی وژن کے لیے ایک گائیڈ - خارجہ تعلقات کی کونسل",
-      "desc_ur": "<ol><li>گڈی آئزن کوٹ کے پالیسی وژن برائے اسرائیل کی کونسل برائے خارجہ تعلقات\r\n</li>\r\n</li><li>رائے | اس آدمی کو دنیا کی مشکل ہو سکتی ہے…"
+      "title_ur": "پاکستان: بلوچستان میں سیکیورٹی کی خامیاں بے نقاب، پسنی تشدد میں 10 شہری، فوجی ہلاک",
+      "desc_ur": "مسلح حملہ آوروں نے پسنی میں ٹریفک اور انفراسٹرکچر کو نشانہ بنایا جس سے وہاں دس شہری اور ایک فوجی ہلاک ہو گیا۔ جھڑپوں میں تین شہری زخمی ہوئے جبکہ ایک فوجی ہلاک اور چار فوجی زخمی ہوئے۔ سیکیورٹی فورسز نے کلیئرنس آپریشن شروع کر دیا، ہلاک ..."
     },
     {
-      "title": "Capitalism and inefficient consumption",
-      "desc": "The same processes by which capitalism encourages innovation and efficiency in production also encourage inefficiency and malinnovation in consumption. In production terms, measured as GDP per capita, the United States is one of the wealthiest countries in th…",
-      "source": "Interfluidity.com",
-      "url": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html",
-      "time": "2026-12-15T19:05:00",
+      "title": "Could regional rivalries widen Sudan’s war?",
+      "desc": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war",
+      "time": "2026-12-16T00:11:02",
       "country": "Pakistan",
-      "title_ur": "سرمایہ داری اور ناکارہ کھپت",
-      "desc_ur": "وہی عمل جن کے ذریعے سرمایہ داری پیداوار میں جدت اور کارکردگی کی حوصلہ افزائی کرتی ہے وہ بھی کھپت میں ناکارہ پن اور بدعت کی حوصلہ افزائی کرتی ہے۔ پیداوار کے لحاظ سے، فی کس جی ڈی پی کے طور پر ماپا جاتا ہے، ریاستہائے متحدہ امریکہ کے سب سے امیر ممالک میں سے ایک ہے…"
-    },
-    {
-      "title": "Republicans Race To Jam Encryption-Breaking STOP CSAM Act Into The NDAA Before Losing Control Of Congress",
-      "desc": "Last week I mentioned that the latest version of the “must pass” National Defense Authorization Act (NDAA) appeared to include some problematic bills — including both the STOP CSAM Act and a Section 702 renewal. Both of these would be bad. And, even though bo…",
-      "source": "Techdirt",
-      "url": "http://www.techdirt.com/2026/12/15/republicans-race-to-jam-encryption-breaking-stop-csam-act-into-the-ndaa-before-losing-control-of-congress/",
-      "time": "2026-12-15T18:59:45",
-      "country": "Pakistan",
-      "title_ur": "ریپبلکن کانگریس کا کنٹرول کھونے سے پہلے این ڈی اے اے میں جام انکرپشن بریکنگ اسٹاپ سی ایس اے ایم ایکٹ کے لیے دوڑ رہے ہیں",
-      "desc_ur": "پچھلے ہفتے میں نے ذکر کیا کہ نیشنل ڈیفنس آتھرائزیشن ایکٹ (NDAA) کے \"مسٹ پاس\" کے تازہ ترین ورژن میں کچھ مسائل والے بل شامل ہیں - بشمول STOP CSAM ایکٹ اور سیکشن 702 کی تجدید۔ یہ دونوں خراب ہوں گے۔ اور، اگرچہ بو…"
-    },
-    {
-      "title": "Harry Brook offered incredible £12.45m deal in cricket's new cash war: Pakistan look to rival India's supremacy as England coach Stephen Fleming warns 'the foundations have been rocked'",
-      "desc": "RICHARD GIBSON IN JOHANNESBURG: England coach Stephen Fleming hopes the prestige of playing Test cricket will continue to deter top stars walking away.",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/sport/cricket/article-16371971/Harry-Brook-IPL-England.html",
-      "time": "2026-12-15T18:52:25",
-      "country": "Pakistan",
-      "title_ur": "ہیری بروک نے کرکٹ کی نئی نقد جنگ میں £ 12.45 ملین کے ناقابل یقین معاہدے کی پیشکش کی: پاکستان ہندوستان کی بالادستی کا مقابلہ کرنے کے لیے دیکھ رہا ہے کیونکہ انگلینڈ کے کوچ اسٹیفن فلیمنگ نے خبردار کیا ہے کہ 'بنیادیں ہل گئی ہیں'",
-      "desc_ur": "جوہانسبرگ میں رچرڈ گبسن: انگلینڈ کے کوچ اسٹیفن فلیمنگ نے امید ظاہر کی ہے کہ ٹیسٹ کرکٹ کھیلنے کا وقار ٹاپ اسٹارز کو دور ہونے سے روکتا رہے گا۔"
+      "title_ur": "کیا علاقائی دشمنی سوڈان کی جنگ کو وسیع کر سکتی ہے؟",
+      "desc_ur": "ایتھوپیا کے ساتھ سوڈان کی سرحد پر بڑھتی ہوئی کشیدگی نے قاہرہ کے فوجی اختیارات پر سوالات اٹھائے ہیں۔"
     }
   ],
   "business": {
-    "quote": "An investment in knowledge pays the best interest.",
-    "author": "Benjamin Franklin",
-    "quote_ur": "علم میں سرمایہ کاری سب سے بہتر سود دیتی ہے۔"
+    "quote": "Opportunities come infrequently. When it rains gold, put out a bucket, not a thimble.",
+    "author": "Warren Buffett",
+    "quote_ur": "موقعے کبھی کبھی آتے ہیں۔ جب سونے کی بارش ہو تو بالٹی نکالو، انگوٹھا نہیں۔"
   },
   "weather": {
     "city": "Lahore",
@@ -234,7 +214,7 @@
         "date": "2026-12-20",
         "day": "اتوار",
         "high": 20,
-        "low": 9,
+        "low": 10,
         "condition": "Partly Cloudy",
         "condition_ur": "جزوی ابر آلود",
         "precip": 0
@@ -246,16 +226,16 @@
         "low": 10,
         "condition": "Light Drizzle",
         "condition_ur": "ہلکی بوندا باندی",
-        "precip": 22
+        "precip": 29
       },
       {
         "date": "2026-12-22",
         "day": "منگل",
-        "high": 18,
+        "high": 19,
         "low": 10,
-        "condition": "Mainly Clear",
-        "condition_ur": "زیادہ تر صاف",
-        "precip": 4
+        "condition": "Light Drizzle",
+        "condition_ur": "ہلکی بوندا باندی",
+        "precip": 10
       },
       {
         "date": "2026-12-23",
