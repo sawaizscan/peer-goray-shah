@@ -1,197 +1,217 @@
 {
-  "generated": "2026-12-17T07:40:58Z",
+  "generated": "2026-12-17T14:48:18Z",
   "world": [
     {
-      "title": "India-US trade deal may lift LPG, LNG imports, but not shift crude sourcing",
-      "desc": "India's interim trade agreement with the United States could boost bilateral liquefied petroleum gas (LPG) and liquefied natural gas (LNG) trade, but is unlikely to trigger a significant shift in crude oil sourcing, which will continue to be driven by prices,…",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/india-us-trade-deal-may-lift-lpg-lng-imports-but-not-shift-crude-sourcing-126121600483_1.html",
-      "time": "2026-12-16T07:39:27",
-      "country": "India",
-      "title_ur": "ہندوستان-امریکہ تجارتی معاہدہ ایل پی جی، ایل این جی کی درآمدات کو اٹھا سکتا ہے، لیکن کروڈ سورسنگ کو تبدیل نہیں کرے گا",
-      "desc_ur": "ریاستہائے متحدہ کے ساتھ ہندوستان کا عبوری تجارتی معاہدہ دو طرفہ مائع پٹرولیم گیس (LPG) اور مائع قدرتی گیس (LNG) تجارت کو فروغ دے سکتا ہے، لیکن اس سے خام تیل کی سورسنگ میں کوئی خاص تبدیلی آنے کا امکان نہیں ہے، جو قیمتوں کی وجہ سے جاری رہے گا،…"
-    },
-    {
-      "title": "israel-weather-rs 0.12.0",
-      "desc": "Native Rust client for IMS weather forecasts and website data",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/israel-weather-rs/0.12.0/",
-      "time": "2026-12-16T07:36:08",
-      "country": "Israel",
-      "title_ur": "اسرائیل کا موسم 0.12.0",
-      "desc_ur": "IMS موسم کی پیشن گوئی اور ویب سائٹ کے ڈیٹا کے لیے مقامی مورچا کلائنٹ"
-    },
-    {
-      "title": "israel-weather-rs added to PyPI",
-      "desc": "Native Rust client for IMS weather forecasts and website data",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/israel-weather-rs/",
-      "time": "2026-12-16T07:36:03",
-      "country": "Israel",
-      "title_ur": "israel-weather-rs PyPI میں شامل کیا گیا۔",
-      "desc_ur": "IMS موسم کی پیشن گوئی اور ویب سائٹ کے ڈیٹا کے لیے مقامی مورچا کلائنٹ"
-    },
-    {
-      "title": "Sderot mayor's warning to Eisenkot",
-      "desc": "Sderot Mayor Alon Davidi urges Eisenkot to reject concessions in Gaza, citing the city's growth of over 7,000 residents as evidence of improved security.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/438785",
-      "time": "2026-12-16T07:35:23",
-      "country": "Israel",
-      "title_ur": "آئزن کوٹ کو سڈروٹ میئر کی وارننگ",
-      "desc_ur": "سڈروٹ کے میئر ایلون ڈیوڈی نے آئزن کوٹ پر زور دیا کہ وہ غزہ میں مراعات کو مسترد کر دے، اور شہر کے 7,000 سے زیادہ رہائشیوں کی تعداد میں اضافے کو سیکیورٹی میں بہتری کے ثبوت کے طور پر پیش کیا۔"
-    },
-    {
-      "title": "International Prize for Arabic Fiction Announces 2027 Longlist",
-      "desc": "The 16 novels on this year's longlist come from authors hailing from nine different countries: Algeria, Egypt, Iraq, Lebanon, Morocco, Palestine, Sudan, Syria and Tunisia.\nThe post International Prize for Arabic Fiction Announces 2027 Longlist appeared first …",
-      "source": "Publishingperspectives.com",
-      "url": "https://publishingperspectives.com/2026/12/international-prize-for-arabic-fiction-announces-2027-longlist/",
-      "time": "2026-12-16T07:32:45",
-      "country": "Iraq",
-      "title_ur": "عربی فکشن کے بین الاقوامی انعام نے 2027 کی لانگ لسٹ کا اعلان کیا۔",
-      "desc_ur": "اس سال کی طویل فہرست میں شامل 16 ناول نو مختلف ممالک سے تعلق رکھنے والے مصنفین کے ہیں: الجزائر، مصر، عراق، لبنان، مراکش، فلسطین، سوڈان، شام اور تیونس۔\nThe post عربی فکشن کے لیے بین الاقوامی انعام نے 2027 کی لانگ لسٹ کا اعلان کردیا appeared first on …"
-    },
-    {
-      "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
-      "desc": "US president takes centre stage in G20 photo, flanked by China's Xi and Turkiye's Erdogan.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back",
-      "time": "2026-12-16T07:24:57",
-      "country": "China",
-      "title_ur": "ٹرمپ کی جی 20 فوٹو لائن اپ نے بحث کو جنم دیا جب برطانیہ کے برنہم نے پیچھے چھوڑ دیا",
-      "desc_ur": "امریکی صدر جی 20 تصویر میں مرکزی سٹیج لے رہے ہیں، چین کے ژی اور ترکی کے اردگان کے ساتھ۔"
-    },
-    {
-      "title": "Indian Premier League auction: Trent Boult nets $1 million payday as Black Cap Nathan Smith lands surprise deal",
-      "desc": "Even at 37, the former Black Caps spearhead netted big after a bidding war.",
-      "source": "New Zealand Herald",
-      "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/indian-premier-league-auction-trent-boult-nets-1-million-payday-as-black-cap-nathan-smith-lands-surprise-deal/76MKKWHYQBDWJPOTDMZNTZ3WFI/",
-      "time": "2026-12-16T07:23:16",
-      "country": "India",
-      "title_ur": "انڈین پریمیئر لیگ کی نیلامی: بلیک کیپ ناتھن اسمتھ کی حیرت انگیز ڈیل کے طور پر ٹرینٹ بولٹ کو $1 ملین تنخواہ",
-      "desc_ur": "37 سال کی عمر میں بھی، سابق بلیک کیپس سپیئر ہیڈ نے بولی لگانے والی جنگ کے بعد بڑا جال لگایا۔"
-    },
-    {
-      "title": "From Asia to Latin America, small merchants are riding the cashless boom across emerging economies",
-      "desc": "Cashless payments are booming, with small businesses in developing economies like Nepal, Thailand, and Argentina embracing the trend and benefiting from having more customers as tourism rebounds from the pandemic",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/Technology/wireStory/asia-latin-america-small-merchants-riding-cashless-boom-138965494",
-      "time": "2026-12-16T07:22:02",
-      "country": "US",
-      "title_ur": "ایشیا سے لاطینی امریکہ تک، چھوٹے تاجر ابھرتی ہوئی معیشتوں میں بغیر نقدی کے عروج پر ہیں",
-      "desc_ur": "کیش لیس ادائیگیاں عروج پر ہیں، نیپال، تھائی لینڈ اور ارجنٹائن جیسی ترقی پذیر معیشتوں میں چھوٹے کاروبار اس رجحان کو اپنا رہے ہیں اور وبائی امراض سے سیاحت کی بحالی کے بعد زیادہ سے زیادہ صارفین حاصل کرنے سے فائدہ اٹھا رہے ہیں۔"
-    },
-    {
-      "title": "Nepotism Lecture Backfires: French Mayor Who Scolded Kushner Hired His Own Wife As Chief Of Staff",
-      "desc": "Nepotism Lecture Backfires: French Mayor Who Scolded Kushner Hired His Own Wife As Chief Of Staff\n\n Authored by Etienne Fauchaire via The Epoch Times,\r\nJean-Luc Moudenc, the Toulouse mayor who refused to meet with U.S. Ambassador Charles Kushner, is drawing c…",
-      "source": "Zerohedge.com",
-      "url": "https://www.zerohedge.com/geopolitical/nepotism-lecture-backfires-french-mayor-who-scolded-kushner-hired-his-own-wife-chief",
-      "time": "2026-12-16T07:15:00",
-      "country": "US",
-      "title_ur": "اقربا پروری کا لیکچر بیک فائر: فرانسیسی میئر جس نے کشنر کو ڈانٹا تھا اس نے اپنی ہی بیوی کو چیف آف اسٹاف کے طور پر رکھ لیا",
-      "desc_ur": "اقربا پروری کا لیکچر بیک فائر: فرانسیسی میئر جس نے کشنر کو ڈانٹا تھا اس نے اپنی ہی بیوی کو چیف آف اسٹاف کے طور پر رکھ لیا\n\n Etienne Fauchaire کی طرف سے The Epoch Times کے ذریعے تصنیف کردہ،\r\nToulouse کے میئر Jean-Luc Moudenc جس نے امریکی سفیر چارلس کشنر سے ملنے سے انکار کر دیا تھا، سی ڈرائنگ کر رہے ہیں…"
-    },
-    {
-      "title": "Katz warns: Withdrawal from Syrian security zone will endanger northern Israel",
-      "desc": "Former Defense Minister MK Israel Katz warned against withdrawing IDF forces from the summit of Mount Hermon and the security zone in Syria. According to Katz, Israel's presence provides strategic depth and protects communities in the Golan Heights and Galile…",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/flashes/700568",
-      "time": "2026-12-16T07:11:53",
-      "country": "Israel",
-      "title_ur": "کاٹز نے خبردار کیا: شام کے سیکورٹی زون سے انخلا شمالی اسرائیل کو خطرے میں ڈال دے گا۔",
-      "desc_ur": "سابق وزیر دفاع ایم کے اسرائیل کاٹز نے شام میں ماؤنٹ ہرمون کی چوٹی اور سیکیورٹی زون سے آئی ڈی ایف فورسز کو واپس نہ لینے کے خلاف خبردار کیا۔ کاٹز کے مطابق، اسرائیل کی موجودگی اسٹریٹجک گہرائی فراہم کرتی ہے اور گولان کی پہاڑیوں اور گلیل میں کمیونٹیز کی حفاظت کرتی ہے…"
-    },
-    {
-      "title": "UK inflation unexpectedly holds at 3.6% in November",
-      "desc": "British inflation unexpectedly held at an annual rate of 3.6% in November, official figures showed today, a day before the Bank of England is widely expected to raise interest rates for a second month in a row.",
-      "source": "RTE",
-      "url": "https://www.rte.ie/news/business/2026/1216/1603066-uk-inflation-figures/",
-      "time": "2026-12-16T07:11:53",
+      "title": "UK inflation holds steady as pump prices slide but it may not be enough to stop another rate hike",
+      "desc": "The Office for National Statistics found the annual rate of consumer price inflation in November was unchanged at 3.6 per cent, its highest rate since October 2025. Economists had expected a modest increase to 3.7 per cent, taking inflation further away from …",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/news/international/business/uk-inflation-holds-steady-as-pump-prices-slide-but-it-may-not-be-enough-to-stop-another-rate-hike/articleshow/136794867.cms",
+      "time": "2026-12-16T14:46:12",
       "country": "UK",
-      "title_ur": "نومبر میں برطانیہ کی افراط زر غیر متوقع طور پر 3.6 فیصد پر برقرار ہے۔",
-      "desc_ur": "برطانوی افراط زر غیر متوقع طور پر نومبر میں 3.6٪ کی سالانہ شرح پر منعقد ہوا، سرکاری اعداد و شمار نے آج ظاہر کیا، بینک آف انگلینڈ کی طرف سے مسلسل دوسرے مہینے سود کی شرح میں بڑے پیمانے پر اضافے کی توقع ہے۔"
+      "title_ur": "پمپ کی قیمتوں میں کمی کے ساتھ ہی برطانیہ کی افراط زر مستحکم ہے لیکن یہ شرح میں ایک اور اضافے کو روکنے کے لیے کافی نہیں ہو سکتی",
+      "desc_ur": "دفتر برائے قومی شماریات نے پایا کہ نومبر میں صارفین کی قیمتوں میں مہنگائی کی سالانہ شرح 3.6 فیصد پر کوئی تبدیلی نہیں کی گئی، جو اکتوبر 2025 کے بعد سے اس کی بلند ترین شرح ہے۔ اقتصادی ماہرین نے مہنگائی کو مزید دور لے کر 3.7 فیصد تک معمولی اضافے کی توقع کی تھی۔"
     },
     {
-      "title": "Bereaved Brother: 'Israel is returning to its old mindset'",
-      "desc": "Amishav Mellet, a bereaved brother and resident of a Samaria homestead in danger of eviction, tells Arutz Sheva about settlement growth in the Shiloh Valley and the families' struggle to keep their home.",
+      "title": "Man arrested over father’s death following drunken brawl",
+      "desc": "Attingal police arrest Vishnu, 38, after his father K Vijayachandran Nair, 70, died from a head injury during a drunken brawl at home in Thiruvananthapuram.",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/man-arrested-over-fathers-death-following-drunken-brawl/articleshow/136794622.cms",
+      "time": "2026-12-16T14:35:52",
+      "country": "International",
+      "title_ur": "نشے میں جھگڑے کے بعد باپ کی موت کے الزام میں ایک شخص گرفتار",
+      "desc_ur": "اٹنگل پولیس نے وشنو (38) کو گرفتار کیا جب اس کے والد کے وجئے چندرن نائر (70) کی ترواننت پورم میں گھر میں شرابی جھگڑے کے دوران سر پر چوٹ لگنے سے موت ہوگئی۔"
+    },
+    {
+      "title": "Health Trends to Take Into 2027 (and Which to Leave Behind)",
+      "desc": "From fibermaxxing to cortisol detoxes, 2026 saw a lot of health trends. But which ones are worth bringing into the new year and which should we ditch? Dr. Trisha Pasricha, a gastroenterologist and the director of the Institute for Gut-Brain Research at Beth I…",
+      "source": "TODAY",
+      "url": "https://www.today.com/video/health-trends-to-take-into-2027-and-which-to-leave-behind-275363397822",
+      "time": "2026-12-16T14:34:50",
+      "country": "International",
+      "title_ur": "2027 میں لے جانے والے صحت کے رجحانات (اور کس کو پیچھے چھوڑنا ہے)",
+      "desc_ur": "فائبر میکسنگ سے لے کر کورٹیسول ڈیٹوکس تک، 2026 میں صحت کے بہت سے رجحانات دیکھنے میں آئے۔ لیکن کون سے نئے سال میں لانے کے قابل ہیں اور ہمیں کون سا کھونا چاہئے؟ ڈاکٹر تریشا پسریچا، ایک معدے کی ماہر اور انسٹی ٹیوٹ فار گٹ برین ریسرچ کی ڈائریکٹر بیت I میں…"
+    },
+    {
+      "title": "From 1,445km cab rides to midnight trips: Mumbai tops India's late-night Uber travel chart in 2026",
+      "desc": "Uber’s 2026 report showed Indians’ travel habits, with bookings peaking during evening rush hours nationwide. Delhi NCR recorded the highest ride volumes, while Mumbai led late-night travel and Kolkata linked key transport hubs. The eve of Raksha Bandhan was …",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/from-1445km-cab-rides-to-midnight-trips-mumbai-tops-indias-late-night-uber-travel-chart-in-2026/articleshow/136794177.cms",
+      "time": "2026-12-16T14:33:04",
+      "country": "India",
+      "title_ur": "1,445 کلومیٹر ٹیکسی کی سواری سے آدھی رات کے سفر تک: ممبئی 2026 میں ہندوستان کے دیر رات کے Uber سفری چارٹ میں سرفہرست ہے",
+      "desc_ur": "Uber کی 2026 کی رپورٹ نے ہندوستانیوں کی سفری عادات کو ظاہر کیا، ملک بھر میں شام کے رش کے اوقات میں بکنگ عروج پر تھی۔ دہلی این سی آر میں سواری کی سب سے زیادہ تعداد ریکارڈ کی گئی، جب کہ ممبئی نے رات گئے سفر کی قیادت کی اور کولکتہ نے ٹرانسپورٹ کے اہم مراکز سے منسلک کیا۔ رکشا بندھن کی شام تھی…"
+    },
+    {
+      "title": "Suspected accidental shooting at UN post in Syria",
+      "desc": "According to an initial report, IDF forces accidentally fired at a UN post in Syria. According to the report, several people were killed in the incident and many more were injured. Some of the injured were evacuated to hospitals in Israel.",
       "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/flashes/700567",
-      "time": "2026-12-16T07:06:43",
+      "url": "https://www.israelnationalnews.com/flashes/700621",
+      "time": "2026-12-16T14:33:01",
       "country": "Israel",
-      "title_ur": "سوگوار بھائی: 'اسرائیل اپنی پرانی ذہنیت کی طرف لوٹ رہا ہے'",
-      "desc_ur": "امیشو میلٹ، ایک سوگوار بھائی اور سامریہ کے ایک آبائی گھر کا رہائشی ہے جو بے دخلی کے خطرے میں ہے، اروٹز شیوا کو وادی شیلو میں آباد کاری میں اضافے اور اپنے گھر کو برقرار رکھنے کے لیے خاندانوں کی جدوجہد کے بارے میں بتاتا ہے۔"
+      "title_ur": "شام میں اقوام متحدہ کی پوسٹ پر مشتبہ حادثاتی فائرنگ",
+      "desc_ur": "ابتدائی رپورٹ کے مطابق آئی ڈی ایف فورسز نے غلطی سے شام میں اقوام متحدہ کی ایک پوسٹ پر فائرنگ کی۔ رپورٹ کے مطابق واقعے میں متعدد افراد ہلاک اور متعدد زخمی ہوئے ہیں۔ کچھ زخمیوں کو اسرائیل کے ہسپتالوں میں منتقل کر دیا گیا ہے۔"
     },
     {
-      "title": "Japan's imports soar as energy costs rise, resulting in a bigger trade deficit",
-      "desc": "Japan has recorded the eighth straight month of trade deficits, logging a 1.22 trillion yen, or $7.5 billion, trade deficit in November as the soaring costs of energy imports continue to outpace exports",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/International/wireStory/japans-imports-soar-energy-costs-rise-resulting-bigger-138964209",
-      "time": "2026-12-16T07:02:12",
-      "country": "International",
-      "title_ur": "توانائی کی قیمتوں میں اضافے کے ساتھ جاپان کی درآمدات میں اضافہ ہوتا ہے، جس کے نتیجے میں تجارتی خسارہ بڑھتا ہے۔",
-      "desc_ur": "جاپان نے مسلسل آٹھویں ماہ تجارتی خسارے کو ریکارڈ کیا ہے، نومبر میں تجارتی خسارہ 1.22 ٹریلین ین یا 7.5 بلین ڈالر تک پہنچ گیا ہے کیونکہ توانائی کی درآمدات کے بڑھتے ہوئے اخراجات برآمدات کو آگے بڑھا رہے ہیں۔"
+      "title": "Iran: How war and poverty are militarizing classrooms",
+      "desc": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
+      "source": "DW (English)",
+      "url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713",
+      "time": "2026-12-16T14:31:00",
+      "country": "Iran",
+      "title_ur": "ایران: جنگ اور غربت کس طرح کلاس رومز کو عسکری بنا رہے ہیں۔",
+      "desc_ur": "جیسا کہ ایران کے سرکاری ٹی وی نے ہتھیاروں کے سبق اور آتشیں ہتھیاروں کے بوتھس کو حکومت کے حامی ریلیوں میں دکھایا ہے، والدین اور اساتذہ نے خبردار کیا ہے کہ حکام اسکولوں اور غربت کو استعمال کر کے نابالغوں کو نیم فوجی نیٹ ورک میں لے جا رہے ہیں۔"
     },
     {
-      "title": "Outgoing Ohio governor DeWine says after midterms both major parties must figure out 'who they are'",
-      "desc": "Ohio Gov. Mike DeWine’s 50-year career has taken him from the county courthouse to the statehouse to Capitol Hill and back again",
-      "source": "Abcnews.com",
-      "url": "https://abcnews.com/Politics/wireStory/outgoing-ohio-governor-dewine-after-midterms-major-parties-138965223",
-      "time": "2026-12-16T07:01:58",
+      "title": "Erdoğan confirms S-400 contacts with Indonesia",
+      "desc": "President Recep Tayyip Erdoğan has confirmed contacts with Indonesia over Türkiye’s Russian-made S-400 air defense systems, whose acquisition led to Ankara’s removal from the U.S.-led F-35 fighter jet program in 2019.",
+      "source": "Hurriyet Daily News",
+      "url": "https://www.hurriyetdailynews.com/erdogan-confirms-s-400-contacts-with-indonesia-230658",
+      "time": "2026-12-16T14:28:30",
+      "country": "Russia",
+      "title_ur": "ایردوان نے انڈونیشیا کے ساتھ S-400 رابطوں کی تصدیق کی۔",
+      "desc_ur": "صدر رجب طیب ایردوان نے ترکی کے روسی ساختہ S-400 فضائی دفاعی نظام کے حوالے سے انڈونیشیا کے ساتھ رابطوں کی تصدیق کی ہے، جس کے حصول کے نتیجے میں انقرہ کو 2019 میں امریکی قیادت میں F-35 لڑاکا جیٹ پروگرام سے ہٹا دیا گیا تھا۔"
+    },
+    {
+      "title": "BTS Leaves Middle East Off Final Arirang Tour Dates As Record Seven-Night Tokyo Finale Disappoints Fans",
+      "desc": "BTS has announced nine final Japan concerts for its record-breaking 'Arirang' world tour, but the schedule omits the Middle East and offers no update for fans in India.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/bts-arirang-tour-final-dates-middle-east-india-1880661",
+      "time": "2026-12-16T14:27:54",
+      "country": "Iran",
+      "title_ur": "بی ٹی ایس نے مشرق وسطیٰ کو آخری ایرینگ ٹور کی تاریخوں سے باہر چھوڑ دیا کیونکہ ریکارڈ سات رات کے ٹوکیو فائنل نے شائقین کو مایوس کیا",
+      "desc_ur": "BTS نے اپنے ریکارڈ توڑنے والے 'Arirang' ورلڈ ٹور کے لیے نو فائنل جاپان کنسرٹس کا اعلان کیا ہے، لیکن شیڈول میں مشرق وسطیٰ کو چھوڑ دیا گیا ہے اور ہندوستان میں شائقین کے لیے کوئی اپ ڈیٹ نہیں ہے۔"
+    },
+    {
+      "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+      "desc": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb",
+      "time": "2026-12-16T14:25:59",
+      "country": "Yemen",
+      "title_ur": "سیٹلائٹ تصاویر میں حوثیوں کو باب المندب کے گرد 'خندقیں' کھودتے ہوئے دکھایا گیا ہے۔",
+      "desc_ur": "جنوب مغربی یمن کی نئی قلعہ بندی ایک اہم سمندری راستے پر غلبہ حاصل کرنے اور سمندر کی گہرائی میں جہازوں کو خطرہ بنانے کی حکمت عملی تجویز کرتی ہے۔"
+    },
+    {
+      "title": "Shock, anger among IDF leaders revealed",
+      "desc": "The dismissal of the PM's military secretary and a bid to replace his defense counterpart anger IDF leaders. Yossi Yehoshua describes a political-military crisis of trust and warns of operational costs ahead of the Eisenkot-Trump meeting.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/438826",
+      "time": "2026-12-16T14:25:37",
       "country": "US",
-      "title_ur": "اوہائیو کے سبکدوش ہونے والے گورنر ڈی وائن کا کہنا ہے کہ وسط مدت کے بعد دونوں بڑی جماعتوں کو یہ معلوم کرنا ہوگا کہ 'وہ کون ہیں'",
-      "desc_ur": "اوہائیو کے گورنمنٹ مائیک ڈی وائن کا 50 سالہ کیریئر انہیں کاؤنٹی کورٹ ہاؤس سے اسٹیٹ ہاؤس سے کیپیٹل ہل اور دوبارہ واپس لے گیا"
+      "title_ur": "IDF رہنماؤں میں صدمہ، غصہ سامنے آیا",
+      "desc_ur": "وزیر اعظم کے ملٹری سکریٹری کی برطرفی اور ان کے دفاعی ہم منصب کو تبدیل کرنے کی کوشش آئی ڈی ایف کے رہنماؤں پر غصے میں ہے۔ Yossi Yehoshua اعتماد کے سیاسی-فوجی بحران کی وضاحت کرتا ہے اور آئزن کوٹ-ٹرمپ ملاقات سے قبل آپریشنل اخراجات کے بارے میں خبردار کرتا ہے۔"
     },
     {
-      "title": "Morning recap: Harvesters probes allegations against Pastor Bolaji, Soyinka names Tinubu 2027 frontrunner, other top stories",
-      "desc": "Morning recap: Harvesters probes allegations against Pastor Bolaji Idowu, Soyinka names Tinubu 2027 frontrunner, NNPC cedes refinery control, Sylva gets ba\n\nRead More: https://punchng.com/morning-recap-harvesters-probes-allegations-against-pastor-bolaji-soyin…",
-      "source": "The Punch",
-      "url": "https://punchng.com/morning-recap-harvesters-probes-allegations-against-pastor-bolaji-soyinka-names-tinubu-2027-frontrunner-other-top-stories/",
-      "time": "2026-12-16T06:52:14",
+      "title": "Russia and Ukraine Swap 502 Prisoners on Each Side in Deal Overseen by US Envoys, Officials Say",
+      "desc": "Exchanges are one of the few areas in which the two sides have been able to reach agreement.",
+      "source": "Military.com",
+      "url": "https://www.military.com/russia-and-ukraine-swap-502-prisoners-on-each-side-in-deal-overseen-by-us-envoys-officials-say",
+      "time": "2026-12-16T14:21:51",
+      "country": "Russia",
+      "title_ur": "حکام کا کہنا ہے کہ روس اور یوکرین نے ڈیل میں ہر طرف 502 قیدیوں کا تبادلہ کیا جس کی نگرانی امریکی ایلچی کرتے ہیں",
+      "desc_ur": "تبادلہ ان چند شعبوں میں سے ایک ہے جس میں دونوں فریق معاہدے تک پہنچنے میں کامیاب ہوئے ہیں۔"
+    },
+    {
+      "title": "Supreme Court scraps BMC circular declaring four activists ‘persona non grata’ over filing repeat complaints",
+      "desc": "Supreme Court quashes BMC’s 2021 circular branding four activists “persona non grata” for repeat complaints, ruling it violates RTI Act and due process.",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/supreme-court-scraps-bmc-circular-declaring-four-activists-persona-non-grata-over-filing-repeat-complaints/articleshow/136794165.cms",
+      "time": "2026-12-16T14:19:04",
       "country": "International",
-      "title_ur": "مارننگ ریکیپ: ہارویسٹرز نے پادری بولاجی کے خلاف الزامات کی تحقیقات کی، سوینکا نے ٹینوبو 2027 کو سب سے آگے کا نام دیا، دیگر اہم کہانیاں",
-      "desc_ur": "مارننگ ریکیپ: ہارویسٹرز پادری بولاجی آئیڈو کے خلاف الزامات کی تحقیقات کر رہے ہیں، سوینکا نے ٹینوبو 2027 کو فرنٹ رنر کا نام دیا، این این پی سی نے ریفائنری کا کنٹرول سنبھال لیا، سلوا کو بی اے مل گیا۔\n\nمزید پڑھیں: https://punchng.com/morning-recap-harvesters-probes-allegations-against-pastor-bolaji-soyin…"
+      "title_ur": "سپریم کورٹ نے بار بار شکایات درج کرنے پر چار کارکنوں کو 'شخصی نان گریٹا' قرار دینے والے بی ایم سی کے سرکلر کو منسوخ کردیا",
+      "desc_ur": "سپریم کورٹ نے بی ایم سی کے 2021 کے سرکلر کو منسوخ کر دیا جس میں چار کارکنوں کو بار بار کی جانے والی شکایات پر \"پرسننا نان گراٹا\" کا نام دیا گیا تھا، یہ حکم دیتے ہوئے کہ یہ آر ٹی آئی ایکٹ اور مناسب عمل کی خلاف ورزی ہے۔"
+    },
+    {
+      "title": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
+      "desc": "Iran's oil income runs out in December, but experts say billions held abroad by trustees could keep Tehran afloat until the economic pain peaks in spring.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat",
+      "time": "2026-12-16T14:15:48",
+      "country": "Iran",
+      "title_ur": "ٹرمپ کی ایران ناکہ بندی اہم آخری تاریخ کے قریب پہنچ گئی ہے کیونکہ تہران حکومت کو برقرار رکھنے کے لئے جدوجہد کر رہا ہے",
+      "desc_ur": "ایران کی تیل کی آمدنی دسمبر میں ختم ہو جاتی ہے، لیکن ماہرین کا کہنا ہے کہ ٹرسٹیز کے پاس بیرون ملک رکھے گئے اربوں ڈالر موسم بہار میں اقتصادی درد کے عروج تک تہران کو رواں دواں رکھ سکتے ہیں۔"
+    },
+    {
+      "title": "UAE ambassador meets Eisenkot, conveys congratulations on new government",
+      "desc": "UAE Ambassador Mohamed Al Khaja meets PM Eisenkot, delivering congratulations from Emirati leadership and discussing stronger bilateral and strategic ties.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/438825",
+      "time": "2026-12-16T14:15:39",
+      "country": "US",
+      "title_ur": "متحدہ عرب امارات کے سفیر کی آئزن کوٹ سے ملاقات، نئی حکومت کو مبارکباد پیش کی۔",
+      "desc_ur": "متحدہ عرب امارات کے سفیر محمد الخجا نے وزیر اعظم آئزن کوٹ سے ملاقات کی، اماراتی قیادت کی جانب سے مبارکباد پیش کی اور مضبوط دوطرفہ اور اسٹریٹجک تعلقات پر تبادلہ خیال کیا۔"
+    },
+    {
+      "title": "MGNREGA vendors, contractors protest in Trichy seeking payment",
+      "desc": "MGNREGA vendors and contractors protest outside Trichy collectorate, seeking payment of dues for infrastructure works completed three years ago across 14 panchayat unions.",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/trichy/mgnrega-vendors-contractors-protest-in-trichy-seeking-payment/articleshow/136793873.cms",
+      "time": "2026-12-16T14:08:46",
+      "country": "International",
+      "title_ur": "ترچی میں منریگا کے دکاندار، ٹھیکیدار ادائیگی کے لیے احتجاج کر رہے ہیں۔",
+      "desc_ur": "منریگا کے دکانداروں اور ٹھیکیداروں نے تریچی کلکٹریٹ کے باہر احتجاج کرتے ہوئے 14 پنچایت یونینوں میں تین سال قبل مکمل ہونے والے بنیادی ڈھانچے کے کاموں کے واجبات کی ادائیگی کا مطالبہ کیا۔"
     }
   ],
   "pakistan": [
     {
-      "title": "The Mosul Cultural Museum in Iraq: A History of Interruption and Renewal",
-      "desc": "The Mosul Cultural Museum's history is closely tied to the changing circumstances of the city it serves. Established in 1952, it was Iraq's second museum after the National Museum in Baghdad, and was initially housed in a former royal pavilion. Its creation r…",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1189991/the-mosul-cultural-museum-in-iraq-a-history-of-interruption-and-renewal",
-      "time": "2026-12-16T07:30:00",
+      "title": "Militants launch deadly attack in Pakistan days after killing an Australian",
+      "desc": "The same separatist militant group which struck the Barrick project site earlier this month has claimed responsibility for the latest attack which Pakistan's army says killed 10 civilians.",
+      "source": "ABC News (AU)",
+      "url": "https://www.abc.net.au/news/2026-12-17/militants-kill-civilians-in-pakistan-military-says/107509552",
+      "time": "2026-12-16T14:46:23",
       "country": "Pakistan",
-      "title_ur": "عراق میں موصل ثقافتی میوزیم: رکاوٹ اور تجدید کی تاریخ",
-      "desc_ur": "موصل ثقافتی عجائب گھر کی تاریخ شہر کے بدلتے ہوئے حالات سے بہت گہرا تعلق رکھتی ہے۔ 1952 میں قائم کیا گیا، یہ بغداد کے قومی عجائب گھر کے بعد عراق کا دوسرا عجائب گھر تھا، اور ابتدائی طور پر ایک سابق شاہی پویلین میں رکھا گیا تھا۔ اس کی تخلیق آر…"
+      "title_ur": "عسکریت پسندوں نے ایک آسٹریلوی کو قتل کرنے کے چند دن بعد پاکستان میں مہلک حملہ کیا۔",
+      "desc_ur": "اسی علیحدگی پسند عسکریت پسند گروپ نے جس نے اس ماہ کے شروع میں بیرک پروجیکٹ سائٹ پر حملہ کیا تھا، اس تازہ حملے کی ذمہ داری قبول کی ہے جس میں پاکستانی فوج کا کہنا ہے کہ 10 شہری ہلاک ہوئے تھے۔"
     },
     {
-      "title": "A civic inspection finds 44 trees missing at two Mumbai's Oshiwara construction sites; Maharashtra govt seizes Kalpataru, Puravankara security deposits and initiates police action over violations",
-      "desc": "Inspections found 44 trees missing at two Oshiwara construction sites, prompting Maharashtra authorities to seize developers’ security deposits. Police registered non-cognisable offences against Kalpataru Township and Puravankara after complaints alleged exce…",
+      "title": "Rs 10,000 bribe trap leads CBI to Rs 2.06 crore at Raipur mining officer’s home",
+      "desc": "Raipur: The CBI recovered Rs 2.06 crore in cash from the Raipur regional controller of mines’ residence after catching an alleged middleman accepting Rs",
       "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/a-civic-inspection-finds-44-trees-missing-at-two-mumbais-oshiwara-construction-sites-maharashtra-govt-seizes-kalpataru-puravankara-security-deposits-and-initiates-police-action-over-violations/articleshow/136781378.cms",
-      "time": "2026-12-16T07:28:12",
+      "url": "https://timesofindia.indiatimes.com/city/raipur/rs-10000-bribe-trap-leads-cbi-to-rs-2-06-crore-at-raipur-mining-officers-home/articleshow/136794075.cms",
+      "time": "2026-12-16T14:16:59",
       "country": "Pakistan",
-      "title_ur": "ایک شہری معائنہ میں ممبئی کے دو اوشیوارا تعمیراتی مقامات پر 44 درخت غائب پائے گئے۔ مہاراشٹر حکومت نے کلپتارو، پوروانکارا کے حفاظتی ذخائر ضبط کر لیے اور خلاف ورزیوں پر پولیس کارروائی شروع کی",
-      "desc_ur": "معائنے میں اوشیوارہ کے دو تعمیراتی مقامات پر 44 درخت غائب پائے گئے، جس سے مہاراشٹر کے حکام نے ڈویلپرز کے حفاظتی ذخائر ضبط کر لیے۔ پولیس نے مبینہ زیادتی کی شکایات کے بعد کلپاتارو ٹاؤن شپ اور پوروانکارا کے خلاف ناقابل شناخت جرائم درج کیے ہیں۔"
+      "title_ur": "رائے پور مائننگ آفیسر کے گھر پر 10,000 روپے کی رشوت کا جال سی بی آئی کو 2.06 کروڑ روپے تک پہنچایا",
+      "desc_ur": "رائے پور: سی بی آئی نے رائے پور کے ریجنل کنٹرولر آف مائنز کی رہائش گاہ سے 2.06 کروڑ روپے کی نقد رقم برآمد کرنے کے بعد ایک مبینہ درمیانی شخص کو پکڑا"
     },
     {
-      "title": "Pakistan's T20 league challenges IPL supremacy with big-money signings",
-      "desc": "Pakistan is taking its bitter rivalry with India into the lucrative world of T20 cricket, luring stars such as Australia's Mitchell Marsh, but the spending spree is raising questions over financial sustainability.- Spending spree -\nDoubts are already being ex…",
-      "source": "Yahoo Entertainment",
-      "url": "https://sports.yahoo.com/cricket/articles/pakistans-t20-league-challenges-ipl-072153779.html",
-      "time": "2026-12-16T07:21:53",
+      "title": "Cricket: Why IPL players are being poached by Pakistan",
+      "desc": "Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.",
+      "source": "DW (English)",
+      "url": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545",
+      "time": "2026-12-16T14:03:00",
       "country": "Pakistan",
-      "title_ur": "پاکستان کی T20 لیگ بڑی رقم کے دستخطوں کے ساتھ IPL کی بالادستی کو چیلنج کرتی ہے۔",
-      "desc_ur": "پاکستان بھارت کے ساتھ اپنی تلخ دشمنی کو T20 کرکٹ کی منافع بخش دنیا میں لے جا رہا ہے، آسٹریلیا کے مچل مارش جیسے ستاروں کو اپنی طرف راغب کر رہا ہے، لیکن اخراجات کی رفتار مالی استحکام پر سوال اٹھا رہی ہے۔\nشکوک پہلے ہی موجود ہیں…"
+      "title_ur": "کرکٹ: آئی پی ایل کے کھلاڑیوں کا پاکستان کیوں شکار کر رہا ہے؟",
+      "desc_ur": "اپنے آغاز سے ہی، انڈین پریمیئر لیگ (آئی پی ایل) دنیا کے بہترین T20 کرکٹرز کے لیے پسندیدہ مقام رہا ہے۔ لیکن اب حریف پاکستان سپر لیگ ٹاپ غیر ملکی ٹیلنٹ کو بھارت سے دور کر رہی ہے۔"
     },
     {
-      "title": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack - Reuters",
-      "desc": "<ol><li>Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack  Reuters\r\n</li><li>Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians  Al Jazeera\r\n</li><li>Baloch Separatists Say They Killed 46 Pakistani Troops…",
-      "source": "Google News",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9yb7SKKb8mlXGWiaIZ-UrB9jEG6Un_tj8FOhw4cWeSRAToSR_1S_qn_zSeiqgTq5jpcuhUPg70s7LHlOMx_fiUUjFQqiebt",
-      "time": "2026-12-16T06:09:03",
+      "title": "Holocaustianity",
+      "desc": "Dear Ehud, Before we get to a discussion of your relationship with your parents, and what would happen with them if you were to be baptized as a Christian, we need to discuss something else first. This is actually one of three or four elephants in the room, b…",
+      "source": "Dougwils.com",
+      "url": "https://dougwils.com/books-and-culture/s7-engaging-the-culture/holocaustianity.html",
+      "time": "2026-12-16T14:00:00",
       "country": "Pakistan",
-      "title_ur": "بیرک مائن حملے کے چند دن بعد پاکستان میں عسکریت پسندوں نے 10 شہریوں اور ایک فوجی کو ہلاک کر دیا - رائٹرز",
-      "desc_ur": "<ol><li>پاکستان میں عسکریت پسندوں نے 10 شہریوں اور ایک فوجی کو بیرک کان پر حملے کے چند دن بعد ہلاک کر دیا روئٹرز\r\n</li><li>پاکستان کے بلوچستان میں علیحدگی پسندوں کا ہائی وے پر حملہ، 10 شہری ہلاک الجزیرہ\r\n</li><li>بلوچ علیحدگی پسندوں کا کہنا ہے کہ انہوں نے 46 پاکستانی فوجیوں کو ہلاک کیا…"
+      "title_ur": "ہولوکاسٹینٹی",
+      "desc_ur": "پیارے ایہود، اس سے پہلے کہ ہم آپ کے والدین کے ساتھ آپ کے تعلقات کے بارے میں بحث کریں، اور اگر آپ ایک عیسائی کے طور پر بپتسمہ لیں گے تو ان کے ساتھ کیا ہوگا، ہمیں پہلے کچھ اور بات کرنے کی ضرورت ہے۔ یہ دراصل کمرے میں موجود تین یا چار ہاتھیوں میں سے ایک ہے، ب…"
+    },
+    {
+      "title": "Rabbi Stav: A moral and Zionist bankruptcy",
+      "desc": "Tzohar Rabbinical Organization chairman Rabbi David Stav sharply criticizes broken promises to voters and agreements on military conscription, pledging to fight draft exemption laws under the new government as well.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/438824",
+      "time": "2026-12-16T13:53:26",
+      "country": "Pakistan",
+      "title_ur": "ربی اسٹاو: ایک اخلاقی اور صیہونی دیوالیہ پن",
+      "desc_ur": "زوہر ربینیکل آرگنائزیشن کے چیئرمین ربی ڈیوڈ اسٹاو نے ووٹروں سے ٹوٹے ہوئے وعدوں اور فوجی بھرتی کے معاہدوں پر کڑی تنقید کرتے ہوئے نئی حکومت کے تحت بھی مستثنیٰ قوانین کے مسودے سے لڑنے کا عہد کیا۔"
+    },
+    {
+      "title": "No talks, no trade, no Indus Waters Treaty: How India maintained pressure on Pakistan in 2026",
+      "desc": "A year of confrontation was followed by a year of silence. India and Pakistan entered 2026 with diplomatic ties frozen, trade suspended and a decades-old water-sharing agreement in abeyance.",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/india/no-talks-no-trade-no-indus-waters-treaty-how-india-maintained-pressure-on-pakistan-in-2026/articleshow/136792705.cms",
+      "time": "2026-12-16T13:50:43",
+      "country": "Pakistan",
+      "title_ur": "نہ مذاکرات، نہ تجارت، نہ سندھ طاس معاہدہ: بھارت نے 2026 میں پاکستان پر دباؤ کیسے برقرار رکھا",
+      "desc_ur": "تصادم کے ایک سال کے بعد خاموشی کا ایک سال رہا۔ بھارت اور پاکستان نے 2026 میں سفارتی تعلقات منجمد، تجارت معطل اور پانی کی تقسیم کا ایک دہائیوں پرانا معاہدہ منسوخ کر دیا۔"
     }
   ],
   "business": {
@@ -225,7 +245,7 @@
         "date": "2026-12-19",
         "day": "ہفتہ",
         "high": 19,
-        "low": 10,
+        "low": 9,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
         "precip": 0
@@ -242,20 +262,20 @@
       {
         "date": "2026-12-21",
         "day": "پیر",
-        "high": 21,
+        "high": 20,
         "low": 10,
-        "condition": "Partly Cloudy",
-        "condition_ur": "جزوی ابر آلود",
-        "precip": 12
+        "condition": "Light Drizzle",
+        "condition_ur": "ہلکی بوندا باندی",
+        "precip": 18
       },
       {
         "date": "2026-12-22",
         "day": "منگل",
         "high": 19,
-        "low": 10,
-        "condition": "Mainly Clear",
-        "condition_ur": "زیادہ تر صاف",
-        "precip": 12
+        "low": 9,
+        "condition": "Foggy",
+        "condition_ur": "دھند",
+        "precip": 4
       },
       {
         "date": "2026-12-23",
