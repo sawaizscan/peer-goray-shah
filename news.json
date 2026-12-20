@@ -1,207 +1,167 @@
 {
-  "generated": "2026-12-20T09:38:02Z",
+  "generated": "2026-12-20T15:30:13Z",
   "world": [
     {
-      "title": "Weekly Highlights | Here’s What You Missed Over the Week | YNaija",
-      "desc": "US approves $6bn arms sale to Israel without congressional approval Police invite Burna Boy over viral gun video in Lagos Rihanna shooting suspect sought",
-      "source": "Ynaija.com",
-      "url": "https://ynaija.com/weekly-highlights-heres-what-you-missed-over-the-week-40/",
-      "time": "2026-12-19T09:32:01",
+      "title": "Israeli forces arrest some 230 in Judea and Samaria crackdown",
+      "desc": "IDF, Shin Bet, and Israel Police say forces questioned about 1,000 suspects over the past week in an ongoing operation targeting Hamas and Islamic Jihad.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/flashes/700843",
+      "time": "2026-12-19T15:29:37",
       "country": "Israel",
-      "title_ur": "ہفتہ وار جھلکیاں | یہ ہے جو آپ نے ہفتے بھر میں یاد کیا | YNaija",
-      "desc_ur": "امریکہ نے کانگریس کی منظوری کے بغیر اسرائیل کو 6 بلین ڈالر کے ہتھیاروں کی فروخت کی منظوری دے دی پولیس نے لاگوس میں وائرل گن ویڈیو پر برنا بوائے کو مدعو کیا ریحانہ شوٹنگ کے ملزم کی تلاش"
+      "title_ur": "اسرائیلی فورسز نے یہودیہ اور سامریہ میں کریک ڈاؤن میں تقریباً 230 کو گرفتار کر لیا۔",
+      "desc_ur": "آئی ڈی ایف، شن بیٹ اور اسرائیل پولیس کا کہنا ہے کہ فورسز نے حماس اور اسلامی جہاد کو نشانہ بنانے کے لیے جاری آپریشن میں گزشتہ ہفتے کے دوران تقریباً 1000 مشتبہ افراد سے پوچھ گچھ کی۔"
     },
     {
-      "title": "'Unique pick-up': Ricky Ponting decodes Vaibhav Sooryavanshi's batting technique",
-      "desc": "Commenting on the Australia-New Zealand Test, Ricky Ponting praised Vaibhav Sooryavanshi’s power and six-hitting, noting his bat lift and recalling the six off Mohammed Siraj on his IPL debut. He said Sooryavanshi was not yet ready for India’s January-Februar…",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/news/unique-pick-up-ricky-ponting-decodes-vaibhav-sooryavanshis-batting-technique/articleshow/136873077.cms",
-      "time": "2026-12-19T09:26:07",
-      "country": "India",
-      "title_ur": "'منفرد پک اپ': رکی پونٹنگ نے ویبھو سوریاونشی کی بیٹنگ تکنیک کو ڈی کوڈ کیا",
-      "desc_ur": "آسٹریلیا-نیوزی لینڈ ٹیسٹ پر تبصرہ کرتے ہوئے، رکی پونٹنگ نے ویبھو سوریاونشی کی طاقت اور چھکے مارنے کی تعریف کی، ان کے بلے سے لفٹ کو نوٹ کیا اور اپنے آئی پی ایل ڈیبیو پر محمد سراج کے چھکے کو یاد کیا۔ انہوں نے کہا کہ سوریاونشی ابھی تک ہندوستان کے جنوری فروری کے لیے تیار نہیں تھے…"
-    },
-    {
-      "title": "Ships in Hormuz hit by strikes, not mines: Report",
-      "desc": "Experts say Iran’s repeated claims that ships struck mines in the Strait of Hormuz lack evidence. Maritime industry groups report that vessels have instead been hit by drones and anti-ship missiles. Iran has blamed mines for more than forty incidents in three…",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/news/international/world-news/ships-in-hormuz-hit-by-strikes-not-mines-report/articleshow/136873032.cms",
-      "time": "2026-12-19T09:18:47",
-      "country": "Iran",
-      "title_ur": "ہرمز میں بحری جہاز بارودی سرنگوں سے نہیں بلکہ حملوں کی زد میں: رپورٹ",
-      "desc_ur": "ماہرین کا کہنا ہے کہ ایران کے بار بار یہ دعوے کہ آبنائے ہرمز میں بحری جہاز بارودی سرنگوں سے ٹکرا گئے ہیں، ثبوت نہیں ہیں۔ سمندری صنعت کے گروپوں نے رپورٹ کیا ہے کہ جہازوں کو ڈرونز اور اینٹی شپ میزائلوں نے نشانہ بنایا ہے۔ ایران نے بارودی سرنگوں کو تین میں چالیس سے زائد واقعات کا ذمہ دار ٹھہرایا ہے…"
-    },
-    {
-      "title": "Micheál Martin is right about one thing - the vibe sure isn't good",
-      "desc": "Okay, who taught him the word ‘vibecession’?",
-      "source": "TheJournal.ie",
-      "url": "https://www.thejournal.ie/readme/surrealing-in-the-years-146-7262963-Dec2026/",
-      "time": "2026-12-19T09:00:27",
-      "country": "International",
-      "title_ur": "مائیکل مارٹن ایک چیز کے بارے میں ٹھیک کہتے ہیں - یقین کا ماحول اچھا نہیں ہے۔",
-      "desc_ur": "ٹھیک ہے، اسے کس نے 'ویبیسیشن' کا لفظ سکھایا؟"
-    },
-    {
-      "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages",
-      "desc": "A team from CBC News was taken on a rare escorted visit to Israeli-occupied southern Lebanon just weeks before a decades-long UN mission in the country is set to wind down. UN investigators have accused both Hezbollah and Israel Defence Forces of committing w…",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064",
-      "time": "2026-12-19T09:00:00",
+      "title": "Israel braces for new Netanyahu-backed protest on Saturday",
+      "desc": "Israeli prime minister Gadi Eisenkot called for calm ahead of the rally, after previous protests backed by Benjamin Netanyahu descended into anti-Arab violence and attacks on journalists.",
+      "source": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/israel-braces-for-new-netanyahu-backed-protest-on-saturday",
+      "time": "2026-12-19T15:23:11",
       "country": "Israel",
-      "title_ur": "سی بی سی نیوز کی ایک ٹیم نے جنوبی لبنان کا دورہ کیا۔ ہم نے دیکھا جہاں اسرائیلی فوج نے پورے گاؤں کو مٹا دیا۔",
-      "desc_ur": "سی بی سی نیوز کی ایک ٹیم کو اسرائیل کے زیر قبضہ جنوبی لبنان کا ایک غیر معمولی حفاظتی دورہ پر لے جایا گیا جب کہ ملک میں اقوام متحدہ کے کئی دہائیوں سے جاری مشن کو ختم کرنے کے لیے تیار کیا گیا ہے۔ اقوام متحدہ کے تفتیش کاروں نے حزب اللہ اور اسرائیل کی دفاعی افواج دونوں پر الزام عائد کیا ہے کہ انہوں نے ..."
+      "title_ur": "اسرائیل ہفتے کے روز نیتن یاہو کے حمایت یافتہ نئے احتجاج کے لیے تیار ہے۔",
+      "desc_ur": "اسرائیلی وزیر اعظم گیڈی آئزن کوٹ نے ریلی سے قبل پرامن رہنے کا مطالبہ کیا، بنجمن نیتن یاہو کے حمایت یافتہ پچھلے مظاہروں کے بعد عرب مخالف تشدد اور صحافیوں پر حملوں میں اتر آئے۔"
     },
     {
-      "title": "A fourth-generation blueberry farmer admits he would ‘hate to have to farm right now’ and lives on leasing his land to a solar-energy company",
-      "desc": "Chris Barnhill's solar lease has become more lucrative than growing blueberries, allowing him to pay for travel and his grandkids’ private school tuition.",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/19/farmer-solar-energy-agriculture-blueberries-costs/",
-      "time": "2026-12-19T09:00:00",
-      "country": "International",
-      "title_ur": "بلیو بیری کے چوتھی نسل کے کسان نے اعتراف کیا کہ وہ 'ابھی کھیتی باڑی کرنے سے نفرت کرے گا' اور اپنی زمین شمسی توانائی کی کمپنی کو لیز پر دے کر زندگی گزار رہا ہے۔",
-      "desc_ur": "کرس بارن ہل کی سولر لیز نیلی بیری اگانے سے زیادہ منافع بخش بن گئی ہے، جس سے وہ سفر اور اپنے پوتے پوتیوں کے نجی اسکول کی ٹیوشن کی ادائیگی کر سکتا ہے۔"
+      "title": "Shin Bet calls up special units overnight after Judea and Samaria alert",
+      "desc": "Shin Bet special units, regional personnel, called up overnight as part of heightened security readiness following unusual alert.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/439006",
+      "time": "2026-12-19T15:22:00",
+      "country": "US",
+      "title_ur": "شن بیٹ نے یہودیہ اور سامریہ کے الرٹ کے بعد راتوں رات خصوصی یونٹوں کو بلایا",
+      "desc_ur": "شن بیٹ کے خصوصی یونٹس، علاقائی عملے کو، غیر معمولی الرٹ کے بعد سخت حفاظتی تیاری کے حصے کے طور پر راتوں رات بلایا گیا۔"
     },
     {
-      "title": "ocrmypdf-heocr added to PyPI",
-      "desc": "Local Hebrew OCR for OCRmyPDF with HeOCR",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/ocrmypdf-heocr/",
-      "time": "2026-12-19T08:59:41",
-      "country": "International",
-      "title_ur": "ocrmypdf-heocr کو PyPI میں شامل کیا گیا۔",
-      "desc_ur": "HeOCR کے ساتھ OCRmyPDF کے لیے مقامی عبرانی OCR"
-    },
-    {
-      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-      "desc": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+      "desc": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
-      "time": "2026-12-19T08:55:02",
-      "country": "US",
-      "title_ur": "ٹرمپ نے تجارتی خسارے پر جنوبی کوریا سے امریکی فوجیوں کو نکالنے کی دھمکی دی ہے۔",
-      "desc_ur": "امریکی صدر کا کہنا ہے کہ جب تک دونوں تجارتی اور فوجی اخراجات پر سمجھوتہ نہیں کر لیتے وہ فوجوں کو واپس بلا لیں گے۔"
-    },
-    {
-      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-      "desc": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria",
-      "time": "2026-12-19T08:53:59",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank",
+      "time": "2026-12-19T15:11:58",
       "country": "Israel",
-      "title_ur": "'ہمیں انصاف کی ضرورت ہے': اہل خانہ شام میں اسرائیل کے ہاتھوں مارے گئے نیپالی فوجیوں پر سوگ منا رہے ہیں۔",
-      "desc_ur": "جنوبی شام میں اقوام متحدہ کی پوسٹ پر اسرائیلی حملے میں ہلاک ہونے والے چار نیپالی امن فوجیوں کے لواحقین نے احتساب کا مطالبہ کیا ہے۔"
+      "title_ur": "یروشلم ڈیلی: اسرائیل نے مقبوضہ مغربی کنارے پر اپنی گرفت مضبوط کر لی",
+      "desc_ur": "اسرائیلی فورسز نے مقبوضہ مغربی کنارے میں بڑے پیمانے پر آپریشن شروع کیا، قصبوں پر چھاپے مارے اور فلسطینیوں کو گرفتار کر لیا۔"
     },
     {
-      "title": "Românii au ocupat primul loc în clasamentul cetățenilor străini condamnați pentru infracțiuni sexuale în Anglia și Țara Galilor, în perioada 2021-2025, potrivit autorităților britanice. Cetățenii străini au reprezentat 31% din condamnările pentru agresiuni sexuale asupra femeilor și fetelor anul trecut.",
-      "desc": "Ministerul de Justiție din Marea Britanie a publicat date care indică naționalitatea înregistrată a persoanelor condamnate pentru infracțiuni în Anglia și Țara Galilor, în urma unei dispute juridice purtate de Centrul pentru Controlul Migrației cu autoritățil…",
-      "source": "Biziday.ro",
-      "url": "https://www.biziday.ro/379718-2/",
-      "time": "2026-12-19T08:46:49",
-      "country": "US",
-      "title_ur": "Românii au ocupat primul loc în clasamentul cetățenilor străini condamnați pentru infracțiuni sexe în Anglia și Țara Galilor, în perioada 2021-2025, potrivit autoritțenilor. Cetățenii străini au reprezentat 31% din condamnările pentru agresiuni sexuale asupra femeilor și fetelor anul trecut.",
-      "desc_ur": "Ministerul de Justiție din Marea Britanie a publicat date care indică naționalitatea înregistrată a persoanelor condamnate pentru infracțiuni în Anglia și Țara Galilor, în urma unei تنازعہ juridice purtate de Centrulicurită Contrulcuită…"
-    },
-    {
-      "title": "Polish construction on suspected Holocaust burial site triggers outrage in Israel",
-      "desc": "An Israeli minister has demanded that Poland halt the construction of a police station on a suspected Holocaust burial site Read Full Article at RT.com",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/news/650342-israel-poland-holocaust-goldknopf/",
-      "time": "2026-12-19T08:34:16",
+      "title": "Israel Locks Down West Bank After Mysterious Security Threat",
+      "desc": "Israel shut down dozens of checkpoints across the West Bank on Saturday following reports of an imminent terrorist threat.",
+      "source": "The Daily Caller",
+      "url": "https://dailycaller.com/2026/12/19/israel-locks-down-west-bank-mysterious-security-threat-palestinians/",
+      "time": "2026-12-19T15:11:28",
       "country": "Israel",
-      "title_ur": "ہولوکاسٹ کے مشتبہ تدفین کے مقام پر پولینڈ کی تعمیر نے اسرائیل میں غم و غصے کو جنم دیا ہے۔",
-      "desc_ur": "ایک اسرائیلی وزیر نے پولینڈ سے ہولوکاسٹ کے ایک مشتبہ تدفین کے مقام پر پولیس اسٹیشن کی تعمیر روکنے کا مطالبہ کیا ہے RT.com پر مکمل مضمون پڑھیں"
+      "title_ur": "پراسرار سیکیورٹی خطرے کے بعد اسرائیل نے مغربی کنارے کو بند کر دیا۔",
+      "desc_ur": "اسرائیل نے دہشت گردی کے خطرے کی اطلاع کے بعد ہفتے کے روز مغربی کنارے میں درجنوں چوکیاں بند کر دیں۔"
     },
     {
-      "title": "A fractured world, a shifting India and a weakening Trump",
-      "desc": "The G20’s strains, India’s trade pivot, cracks in Trump’s Republican support and Japan’s defence push offer a glimpse of a world order in transition.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/opinion/a-fractured-world-a-shifting-india-and-a-weakening-trump-11797660420932.html",
-      "time": "2026-12-19T08:30:50",
-      "country": "India",
-      "title_ur": "ایک ٹوٹی ہوئی دنیا، ایک بدلتا ہوا ہندوستان اور ایک کمزور ٹرمپ",
-      "desc_ur": "G20 کے تناؤ، ہندوستان کا تجارتی محور، ٹرمپ کی ریپبلکن حمایت میں دراڑیں اور جاپان کا دفاعی دباؤ تبدیلی کے عالمی نظام کی ایک جھلک پیش کرتا ہے۔"
+      "title": "Trump’s $7B arms package for Israel sparks Dem fury over holiday maneuver",
+      "desc": "The Trump administration's decision to push through a $7 billion arms package for Israel has infuriated senior congressional Democrats -- who accuse the White House of exploiting the holiday recess to sidestep congressional scrutiny.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/19/world-news/democrats-fume-over-trumps-new-7b-arms-package-to-israel/",
+      "time": "2026-12-19T15:09:53",
+      "country": "Israel",
+      "title_ur": "اسرائیل کے لیے ٹرمپ کے 7 بلین ڈالر کے ہتھیاروں کے پیکج نے چھٹیوں کی چالوں پر ڈیم کے غصے کو جنم دیا۔",
+      "desc_ur": "اسرائیل کے لیے 7 بلین ڈالر کے ہتھیاروں کے پیکج کو آگے بڑھانے کے ٹرمپ انتظامیہ کے فیصلے نے کانگریس کے سینیئر ڈیموکریٹس کو مشتعل کر دیا ہے – جو وائٹ ہاؤس پر کانگریس کی جانچ پڑتال کو پس پشت ڈالنے کے لیے تعطیلات کا فائدہ اٹھانے کا الزام لگاتے ہیں۔"
     },
     {
-      "title": "2026: The year when Trump 2.0 crashed and burned",
-      "desc": "US president Donald Trump put on a masterclass in gross political malpractice in front of a global audience this year.",
-      "source": "TheJournal.ie",
-      "url": "https://www.thejournal.ie/readme/trump-2026-7264016-Dec2026/",
-      "time": "2026-12-19T08:15:29",
+      "title": "Valar Atomics Wants 456 Nuclear Reactors In The Utah Desert To Power A 9.6 GW AI Campus",
+      "desc": "Valar Atomics Wants 456 Nuclear Reactors In The Utah Desert To Power A 9.6 GW AI Campus\n\n On Thursday, the Department of Energy cleared nuclear startup Valar Atomics for \"unrestricted operations\" of its small Utah test reactor. By Friday, the local press was …",
+      "source": "Zerohedge.com",
+      "url": "https://www.zerohedge.com/energy/valar-atomics-wants-456-nuclear-reactors-utah-desert-power-96-gw-ai-campus",
+      "time": "2026-12-19T15:06:49",
       "country": "US",
-      "title_ur": "2026: وہ سال جب ٹرمپ 2.0 کریش ہوا اور جل گیا۔",
-      "desc_ur": "امریکی صدر ڈونلڈ ٹرمپ نے اس سال عالمی سامعین کے سامنے مجموعی سیاسی بددیانتی میں ایک ماسٹر کلاس کا مظاہرہ کیا۔"
+      "title_ur": "ویلار ایٹمکس یوٹاہ کے صحرا میں 9.6 GW AI کیمپس کو پاور کرنے کے لیے 456 نیوکلیئر ری ایکٹر چاہتا ہے۔",
+      "desc_ur": "ویلار ایٹمکس یوٹاہ کے صحرا میں 9.6 GW AI کیمپس کو پاور کرنے کے لیے 456 نیوکلیئر ری ایکٹر چاہتا ہے۔\n\n جمعرات کو، توانائی کے محکمے نے نیوکلیئر اسٹارٹ اپ ویلار ایٹمکس کو اپنے چھوٹے یوٹاہ ٹیسٹ ری ایکٹر کے \"غیر محدود آپریشنز\" کے لیے کلیئر کر دیا۔ جمعہ تک، مقامی پریس تھا…"
     },
     {
-      "title": "REBELS: 'The world wasn't made with me in mind' - How USMNT legend and gay icon Megan Rapinoe became a champion of equal rights",
-      "desc": "The former midfielder never made any apologies for speaking her mind and, thus, played a pivotal role in raising the profile - and the plight - of women's football",
-      "source": "Goal.com",
-      "url": "https://www.goal.com/en-us/originals/rebels-how-usmnt-legend-gay-icon-megan-rapinoe-champion-equal-rights/bltd4a84dffa67adfae",
-      "time": "2026-12-19T08:07:46",
-      "country": "Iran",
-      "title_ur": "باغی: 'دنیا مجھے ذہن میں رکھ کر نہیں بنائی گئی' - کس طرح USMNT لیجنڈ اور ہم جنس پرستوں کی آئیکن میگن ریپینو مساوی حقوق کی چیمپئن بن گئیں۔",
-      "desc_ur": "سابق مڈفیلڈر نے کبھی بھی اپنے ذہن کی بات کرنے پر معذرت نہیں کی اور اس طرح خواتین کے فٹ بال کی پروفائل - اور حالت زار کو بڑھانے میں ایک اہم کردار ادا کیا۔"
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers | CNN",
+      "desc": "Syria and Nepal on Saturday called for an independent, United Nations-led probe into the killing of four Nepalese peacekeepers",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/12/19/middleeast/syria-nepal-israel-investigation-intl",
+      "time": "2026-12-19T14:51:20",
+      "country": "Israel",
+      "title_ur": "شام، نیپال اسرائیل کی فائرنگ سے چار امن فوجیوں کی ہلاکت کی اقوام متحدہ کی آزادانہ تحقیقات کے لیے زور دے رہے ہیں۔ سی این این",
+      "desc_ur": "شام اور نیپال نے ہفتے کے روز چار نیپالی امن فوجیوں کے قتل کی اقوام متحدہ کی زیر قیادت آزادانہ تحقیقات کا مطالبہ کیا ہے۔"
     },
     {
-      "title": "21-year-old engineering student heading to college dies after two-wheeler collides with scooter in Mangaluru",
-      "desc": "Engineering student Mohammed Suhaib died after his two-wheeler collided with a scooter near Konaje, outside Mangaluru, on Friday. He was travelling to his college in Innoli when the collision occurred near a temple entrance. Suhaib suffered serious injuries a…",
-      "source": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/city/mangaluru/21-year-old-engineering-student-heading-to-college-dies-after-two-wheeler-collides-with-scooter-in-mangaluru/articleshow/136871928.cms",
-      "time": "2026-12-19T08:06:39",
+      "title": "The Economist UK - 19 December 2026",
+      "desc": "The Economist is the premier source for the analysis of world business and current affairs, providing authoritative insight and opinion on international news, world politics, business, finance, science and technology, as well as overviews of cultural trends a…",
+      "source": "Rlsbb.cc",
+      "url": "https://post.rlsbb.cc/the-economist-uk-19-december-2026/",
+      "time": "2026-12-19T14:49:28",
+      "country": "UK",
+      "title_ur": "دی اکانومسٹ یو کے - 19 دسمبر 2026",
+      "desc_ur": "دی اکانومسٹ عالمی کاروبار اور حالات حاضرہ کے تجزیے کا سب سے بڑا ذریعہ ہے، جو بین الاقوامی خبروں، عالمی سیاست، کاروبار، مالیات، سائنس اور ٹیکنالوجی کے ساتھ ساتھ ثقافتی رجحانات کے جائزہ کے بارے میں مستند بصیرت اور رائے فراہم کرتا ہے۔"
+    },
+    {
+      "title": "Queer Artists Are Rejecting Israel’s Pinkwashing — and Facing Backlash",
+      "desc": "Pinkwashing — painting Israel as an LGBTQ+ safe haven — is a propaganda strategy. Queer artists are challenging it.",
+      "source": "Truthout",
+      "url": "https://truthout.org/articles/queer-artists-are-rejecting-israels-pinkwashing-and-facing-backlash/",
+      "time": "2026-12-19T14:36:37",
+      "country": "Israel",
+      "title_ur": "کوئیر آرٹسٹ اسرائیل کی پنک واشنگ کو مسترد کر رہے ہیں — اور ردعمل کا سامنا کر رہے ہیں۔",
+      "desc_ur": "پنک واشنگ - اسرائیل کو LGBTQ+ محفوظ پناہ گاہ کے طور پر پینٹ کرنا - ایک پروپیگنڈہ حکمت عملی ہے۔ کوئیر فنکار اسے چیلنج کر رہے ہیں۔"
+    },
+    {
+      "title": "Kodaline salute fans as the curtain comes down",
+      "desc": "Kodaline have paid tribute to their fans after the quartet played their final show at Dublin's 3Arena on Friday night.",
+      "source": "RTE",
+      "url": "https://www.rte.ie/entertainment/2026/1219/1603494-kodaline-salute-fans-as-the-curtain-comes-down/",
+      "time": "2026-12-19T14:34:44",
+      "country": "International",
+      "title_ur": "پردے کے نیچے آتے ہی کوڈالین شائقین کو سلام کرتی ہے۔",
+      "desc_ur": "جمعہ کی رات ڈبلن کے 3 ایرینا میں چوکیدار نے اپنا آخری شو کھیلنے کے بعد کوڈالین نے اپنے مداحوں کو خراج تحسین پیش کیا۔"
+    },
+    {
+      "title": "First U.S. Men With Recurrent Prostate Cancer Receive Alpha DaRT, a Radiation Implant Placed Directly Inside Tumors",
+      "desc": "The first two U.S. patients with recurrent prostate cancer received experimental Alpha DaRT implants in the small ReFOCUS safety trial. No effectiveness or safety results are available yet.",
+      "source": "Medical Daily",
+      "url": "https://www.medicaldaily.com/alpha-dart-recurrent-prostate-cancer-refocus-trial-482602",
+      "time": "2026-12-19T14:30:38",
       "country": "US",
-      "title_ur": "منگلورو میں دو پہیہ گاڑی کی اسکوٹر سے ٹکر سے کالج جا رہے انجینئرنگ کے 21 سالہ طالب علم کی موت",
-      "desc_ur": "انجینئرنگ کے طالب علم محمد صہیب جمعہ کو منگلورو کے باہر کوناجے کے قریب اسکوٹر سے ٹکرا جانے کے بعد ہلاک ہو گئے۔ وہ انولی میں اپنے کالج جا رہا تھا کہ ایک مندر کے دروازے کے قریب تصادم ہوا۔ صہیب کو شدید چوٹیں آئیں…"
+      "title_ur": "بار بار پروسٹیٹ کینسر والے پہلے امریکی مرد الفا ڈی آر ٹی حاصل کرتے ہیں، ایک تابکاری امپلانٹ جو براہ راست ٹیومر کے اندر رکھا جاتا ہے۔",
+      "desc_ur": "بار بار پروسٹیٹ کینسر والے پہلے دو امریکی مریضوں نے چھوٹے ReFOCUS حفاظتی ٹرائل میں تجرباتی الفا ڈی آر ٹی امپلانٹس حاصل کیے۔ ابھی تک کوئی تاثیر یا حفاظتی نتائج دستیاب نہیں ہیں۔"
+    },
+    {
+      "title": "Alvin Bragg’s farebeating blind eye and more: Letters to the Editor — Dec. 20, 2026",
+      "desc": "Bragg’s blind eye Saritha Komatireddy is correct to point out that lefty politicians are at fault when it comes to crime (“Crime is a tax on the poor,” Dec. 17).  But incredibly, neither she nor anyone else in recent days has stated the obvious: The blame res…",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/19/opinion/alvin-braggs-farebeating-blind-eye-and-more-letters/",
+      "time": "2026-12-19T14:23:16",
+      "country": "US",
+      "title_ur": "ایلون بریگ کی اندھی آنکھ اور مزید: ایڈیٹر کو خطوط - دسمبر 20، 2026",
+      "desc_ur": "بریگ کی اندھی آنکھوں والی سریتھا کوماتیریڈی کا کہنا درست ہے کہ جب جرم کی بات آتی ہے تو بائیں بازو کے سیاست دان غلطی پر ہوتے ہیں (\"جرم غریبوں پر ٹیکس ہے،\" دسمبر 17)۔  لیکن حیرت انگیز طور پر، حالیہ دنوں میں نہ تو اس نے اور نہ ہی کسی اور نے واضح طور پر کہا ہے: الزام ہے…"
+    },
+    {
+      "title": "Syria and Nepal urge UN-led probe into IDF killing of peacekeepers",
+      "desc": "Israel said it launched its own investigation after Israeli artillery fire struck a UN peacekeeping post, the deadliest incident for the UN force operating in the buffer zone between Israel and Syria in decades",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/syria/2026-12-19/ty-article/syria-and-nepal-urge-un-led-probe-into-idf-killing-of-peacekeepers/000001a2-8e89-deb3-adbe-cecdc9d50000",
+      "time": "2026-12-19T14:22:34",
+      "country": "Israel",
+      "title_ur": "شام اور نیپال نے امن فوجیوں کی IDF کے قتل کی اقوام متحدہ کی قیادت میں تحقیقات کا مطالبہ کیا ہے۔",
+      "desc_ur": "اسرائیل نے کہا کہ اس نے اپنی تحقیقات کا آغاز کیا جب اسرائیلی توپ خانے سے اقوام متحدہ کی امن فوج کی ایک پوسٹ کو نشانہ بنایا گیا، یہ کئی دہائیوں میں اسرائیل اور شام کے درمیان بفر زون میں کام کرنے والی اقوام متحدہ کی فورس کے لیے سب سے مہلک واقعہ ہے۔"
+    },
+    {
+      "title": "Spain's rail operator hit by cyberattack",
+      "desc": "Renfe said that online intruders gained access to personal data such as email addresses and telephone numbers, as well as passwords for its loyalty programme.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191",
+      "time": "2026-12-19T14:21:34",
+      "country": "International",
+      "title_ur": "اسپین کا ریل آپریٹر سائبر حملے کا نشانہ بن گیا۔",
+      "desc_ur": "رینفے نے کہا کہ آن لائن مداخلت کرنے والوں نے ذاتی ڈیٹا جیسے ای میل ایڈریسز اور ٹیلی فون نمبرز کے ساتھ ساتھ اس کے لائلٹی پروگرام کے پاس ورڈز تک رسائی حاصل کی۔"
     }
   ],
   "pakistan": [
     {
-      "title": "‘This Congress stops working for Trump’: Schumer unveils Democratic plan, puts AI oversight in focus",
-      "desc": "<p>Senate Democratic Leader Chuck Schumer and fellow Democrats have unveiled their legislative agenda for the incoming 120th Congress, outlining a two-phase plan to lower costs, strengthen oversight and curb corruption in Washington. Joined by Senators Brian …",
-      "source": "The Times of India",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/this-congress-stops-working-for-trump-schumer-unveils-democratic-plan-puts-ai-oversight-in-focus/videoshow/136872815.cms",
-      "time": "2026-12-19T09:06:02",
+      "title": "100 người ảnh hưởng nhất lịch sử #31: Alexander Đại đế, 11 năm chinh chiến không thua trận nào",
+      "desc": "Năm 323 trước Công nguyên, một vị vua chưa đầy 33 tuổi qua đời trong cung điện ở Babylon, để lại một đế quốc rộng khoảng 5,2 triệu km², lớn nhất thế giới thời đó, trải từ Hy Lạp, Ai Cập tới tận vùng Punjab ở Pakistan và Ấn Độ ngày nay.",
+      "source": "Tinhte.vn",
+      "url": "https://tinhte.vn/thread/100-nguoi-anh-huong-nhat-lich-su-31-alexander-dai-de-11-nam-chinh-chien-khong-thua-tran-nao.4200166/",
+      "time": "2026-12-19T13:42:44",
       "country": "Pakistan",
-      "title_ur": "'یہ کانگریس ٹرمپ کے لیے کام کرنا چھوڑ دیتی ہے': شمر نے ڈیموکریٹک پلان کی نقاب کشائی کی، AI کی نگرانی کو فوکس میں رکھا",
-      "desc_ur": "<p>سینیٹ کے ڈیموکریٹک لیڈر چک شومر اور ساتھی ڈیموکریٹس نے آنے والی 120 ویں کانگریس کے لیے اپنے قانون سازی کے ایجنڈے کی نقاب کشائی کی ہے، جس میں اخراجات کو کم کرنے، نگرانی کو مضبوط بنانے اور واشنگٹن میں بدعنوانی کو روکنے کے لیے دو مرحلوں کے منصوبے کا خاکہ پیش کیا گیا ہے۔ سینیٹرز برائن کے ساتھ شامل ہوئے…"
-    },
-    {
-      "title": "India rides out Hormuz oil shock through diplomacy, but pays $41 bn price",
-      "desc": "India emerged from one of the biggest disruptions to global energy supplies in decades with petrol and diesel available across the country and household cooking gas supplies largely protected, as Oil Minister Hardeep Singh Puri's deft diplomatic outreach, bac…",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/india-rides-out-hormuz-oil-shock-through-diplomacy-but-pays-41-bn-price-126121900334_1.html",
-      "time": "2026-12-19T08:42:08",
-      "country": "Pakistan",
-      "title_ur": "بھارت نے سفارت کاری کے ذریعے ہرمز کے تیل کے جھٹکے کو دور کیا، لیکن قیمت 41 بلین ڈالر ادا کی۔",
-      "desc_ur": "ہندوستان کئی دہائیوں میں عالمی توانائی کی سپلائی میں سب سے بڑی رکاوٹوں میں سے ایک سے ابھرا ہے جس میں ملک بھر میں پٹرول اور ڈیزل دستیاب ہے اور گھریلو کھانا پکانے والی گیس کی سپلائی بڑی حد تک محفوظ ہے، جیسا کہ وزیر تیل ہردیپ سنگھ پوری کی قابل سفارتی رسائی، bac…"
-    },
-    {
-      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-      "desc": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank",
-      "time": "2026-12-19T08:41:21",
-      "country": "Pakistan",
-      "title_ur": "اسرائیل نے مقبوضہ مغربی کنارے میں بڑے پیمانے پر ’فوجی آپریشن‘ شروع کر دیا۔",
-      "desc_ur": "اسرائیلی فورسز نے مقبوضہ مغربی کنارے میں چھاپے مارے ہیں، جس سے بیس لاکھ سے زائد لوگوں کی زندگی درہم برہم ہو گئی ہے۔"
-    },
-    {
-      "title": "Pakistan Agrees Not to Provide Fuel Subsidies Under IMF Deal",
-      "desc": "Pakistan has agreed with the International Monetary Fund (IMF) not to introduce any fuel subsidy or cross-subsidy scheme as part of its",
-      "source": "Gtvnewshd.com",
-      "url": "https://gtvnewshd.com/business/2026/12/19/pakistan-agrees-not-to-provide-fuel-subsidies-under-imf-deal/",
-      "time": "2026-12-19T08:10:21",
-      "country": "Pakistan",
-      "title_ur": "پاکستان نے آئی ایم ایف ڈیل کے تحت ایندھن پر سبسڈی نہ دینے پر اتفاق کیا ہے۔",
-      "desc_ur": "پاکستان نے بین الاقوامی مالیاتی فنڈ (آئی ایم ایف) کے ساتھ ایندھن پر سبسڈی یا کراس سبسڈی اسکیم متعارف نہ کرنے پر اتفاق کیا ہے۔"
-    },
-    {
-      "title": "'Don't change his game': Wasim Akram's advice to India coaches on Vaibhav Sooryavanshi",
-      "desc": "15-year-old Vaibhav Sooryavanshi has taken the cricket world by storm, and Wasim Akram believes India must resist the temptation to turn him into a different kind of batter. The former Pakistan captain explains why the teenager's fearless approach should be l…",
-      "source": "Yahoo Entertainment",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_4c83e631-b382-4a43-8c17-a7bd0b79b005",
-      "time": "2026-12-19T08:01:00",
-      "country": "Pakistan",
-      "title_ur": "'اپنا کھیل تبدیل نہ کریں': وسیم اکرم کا ہندوستانی کوچز کو ویبھو سوریاونشی پر مشورہ",
-      "desc_ur": "15 سالہ ویبھو سوریاونشی نے کرکٹ کی دنیا میں طوفان برپا کر رکھا ہے، اور وسیم اکرم کا خیال ہے کہ بھارت کو اسے ایک مختلف قسم کے بلے باز میں تبدیل کرنے کے لالچ کا مقابلہ کرنا چاہیے۔ پاکستان کے سابق کپتان بتاتے ہیں کہ نوجوان کا بے خوف رویہ کیوں ہونا چاہیے؟"
+      "title_ur": "100 người ảnh hưởng nhất lịch sử #31: Alexander Đại đế, 11 năm chinh chiến không thua trận nào",
+      "desc_ur": "Năm 323 trước Công nguyên، một vị vua chưa đầy 33 tuổi qua đời trong cung điện ở Babylon, để lại một đế quốc rộng kớả, kho25 km nhất thế giới thời đó، trải từ Hy Lạp، Ai Cập tới tận vùng پنجاب ở پاکستان và Ấn Độ ngày nay."
     }
   ],
   "business": {
@@ -216,7 +176,7 @@
       {
         "date": "2026-12-20",
         "day": "اتوار",
-        "high": 18,
+        "high": 19,
         "low": 9,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
@@ -227,53 +187,53 @@
         "day": "پیر",
         "high": 20,
         "low": 11,
-        "condition": "Overcast",
-        "condition_ur": "ابر آلود",
-        "precip": 18
+        "condition": "Drizzle",
+        "condition_ur": "بوندا باندی",
+        "precip": 6
       },
       {
         "date": "2026-12-22",
         "day": "منگل",
         "high": 19,
-        "low": 10,
+        "low": 9,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
-        "precip": 5
+        "precip": 0
       },
       {
         "date": "2026-12-23",
         "day": "بدھ",
         "high": 19,
         "low": 9,
-        "condition": "Clear",
-        "condition_ur": "صاف",
-        "precip": 2
+        "condition": "Mainly Clear",
+        "condition_ur": "زیادہ تر صاف",
+        "precip": 0
       },
       {
         "date": "2026-12-24",
         "day": "جمعرات",
-        "high": 17,
-        "low": 6,
+        "high": 18,
+        "low": 8,
         "condition": "Foggy",
         "condition_ur": "دھند",
-        "precip": 2
+        "precip": 0
       },
       {
         "date": "2026-12-25",
         "day": "جمعہ",
-        "high": 17,
-        "low": 6,
-        "condition": "Light Showers",
-        "condition_ur": "ہلکی بارش",
-        "precip": 47
+        "high": 18,
+        "low": 9,
+        "condition": "Heavy Drizzle",
+        "condition_ur": "تیز بوندا باندی",
+        "precip": 61
       },
       {
         "date": "2026-12-26",
         "day": "ہفتہ",
         "high": 20,
         "low": 13,
-        "condition": "Showers",
-        "condition_ur": "بارش",
+        "condition": "Heavy Drizzle",
+        "condition_ur": "تیز بوندا باندی",
         "precip": 96
       }
     ]
