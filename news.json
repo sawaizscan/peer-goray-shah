@@ -1,177 +1,167 @@
 {
-  "generated": "2026-12-20T19:30:37Z",
+  "generated": "2026-12-20T22:42:24Z",
   "world": [
     {
-      "title": "Houthis threaten Red Sea ports after Saudi strikes",
-      "desc": "Seven people are dead after Saudi-led strikes on Yemen's capital, as Houthi forces launch attacks on the Saudi power grid.",
+      "title": "Netanyahu to protesters: Don't raise a hand against police, document and share",
+      "desc": "Former Prime Minister Benjamin Netanyahu sharply criticized National Security Minister Yair Golan over what he described as police violence during demonstrations, urging protesters not to raise a hand against police officers.\"Even when the police, under the o…",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/flashes/700895",
+      "time": "2026-12-19T22:36:01",
+      "country": "Israel",
+      "title_ur": "نیتن یاہو مظاہرین سے: پولیس کے خلاف ہاتھ نہ اٹھائیں، دستاویز اور شیئر کریں۔",
+      "desc_ur": "سابق وزیر اعظم بینجمن نیتن یاہو نے قومی سلامتی کے وزیر یائر گولن پر سخت تنقید کی جسے انہوں نے مظاہروں کے دوران پولیس کے تشدد سے تعبیر کیا، مظاہرین پر زور دیا کہ وہ پولیس افسران کے خلاف ہاتھ نہ اٹھائیں۔\"یہاں تک کہ جب پولیس، O…"
+    },
+    {
+      "title": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
+      "desc": "JD Vance delivered a teleprompter-free AmericaFest speech in Phoenix, honoring Charlie Kirk and vowing to keep the faith after the GOP's midterm setbacks.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream",
+      "time": "2026-12-19T22:32:26",
+      "country": "US",
+      "title_ur": "VP Vance نے امریکہ فیسٹ میں چارلی کرک کی میراث کو امریکی خواب کی بحالی کے پُر امید پیغام کے ساتھ نوازا۔",
+      "desc_ur": "JD Vance نے Phoenix میں ٹیلی پرمپٹر سے پاک AmericaFest تقریر کی، جس میں چارلی کرک کا احترام کیا گیا اور GOP کی وسط مدتی ناکامیوں کے بعد ایمان کو برقرار رکھنے کا عہد کیا۔"
+    },
+    {
+      "title": "US Pilot Granted First Honorable Discharge As 'Conscientious Objector' Over Iran War",
+      "desc": "US Pilot Granted First Honorable Discharge As 'Conscientious Objector' Over Iran War\n \nAuthored by Devin B. Martinez via Breakthrough News\nOn Dec. 15, the first honorable discharge in the wake of the US-Israeli war on Iran was granted by the United States Arm…",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/12ec1c56a0ea1bc7",
+      "time": "2026-12-19T22:32:21",
+      "country": "Iran",
+      "title_ur": "امریکی پائلٹ کو ایران کی جنگ پر 'دیانت دار اعتراض کرنے والے' کے طور پر پہلا اعزازی ڈسچارج دیا گیا۔",
+      "desc_ur": "امریکی پائلٹ کو ایران کی جنگ پر 'دیانت دار اعتراض کرنے والے' کے طور پر پہلا اعزازی ڈسچارج دیا گیا۔\n \nبریک تھرو نیوز کے ذریعے ڈیوین بی مارٹنیز کے ذریعہ تحریر کردہ\n15 دسمبر کو، ایران کے خلاف امریکہ اسرائیل جنگ کے تناظر میں پہلی باعزت رخصتی امریکی بازو کی طرف سے دی گئی…"
+    },
+    {
+      "title": "Jeffries slams arms sales to Israel, UAE",
+      "desc": "United States House Speaker-designate Hakeem Jeffries and Representatives Gregory Meeks and Rosa DeLauro condemned on Saturday arms sales to Israel and the United Arab Emirates, which the Trump admini...",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/66eabf57e0a798cb",
+      "time": "2026-12-19T22:32:13",
+      "country": "Israel",
+      "title_ur": "جیفریز نے اسرائیل، متحدہ عرب امارات کو ہتھیاروں کی فروخت پر تنقید کی۔",
+      "desc_ur": "امریکی ایوان نمائندگان کے نامزد اسپیکر حکیم جیفریز اور نمائندگان گریگوری میکس اور روزا ڈی لارو نے ہفتے کے روز اسرائیل اور متحدہ عرب امارات کو ہتھیاروں کی فروخت کی مذمت کی، جسے ٹرمپ انتظامیہ نے..."
+    },
+    {
+      "title": "Zaluzhny in contact with Trump’s Ukraine envoy – Bloomberg",
+      "desc": "Ukraine’s former top commander and Vladimir Zelensky’s political rival, Valery Zaluzhny, maintains contact with Washington, Bloomberg claims Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/russia/650353-ukraine-zaluzhny-contacts-witkoff/",
+      "time": "2026-12-19T22:28:58",
+      "country": "UK",
+      "title_ur": "زلوزنی ٹرمپ کے یوکرین کے ایلچی – بلومبرگ سے رابطے میں ہیں۔",
+      "desc_ur": "یوکرین کے سابق اعلیٰ کمانڈر اور ولادیمیر زیلنسکی کے سیاسی حریف ویلری زلوزنی کا واشنگٹن سے رابطہ برقرار ہے، بلومبرگ کا دعویٰ ہے کہ RT.com پر مکمل مضمون پڑھیں"
+    },
+    {
+      "title": "Six police injured at protests against new Israeli govt",
+      "desc": "Six Israeli police officers were wounded on Saturday, the force said, as supporters of former prime minister Benjamin Netanyahu rallied in Tel Aviv against his newly elected replacement Gadi Eisenkot.\n\nRead More: https://punchng.com/six-police-injured-at-prot…",
+      "source": "The Punch",
+      "url": "https://punchng.com/six-police-injured-at-protests-against-new-israeli-govt/",
+      "time": "2026-12-19T22:25:35",
+      "country": "Israel",
+      "title_ur": "نئی اسرائیلی حکومت کے خلاف مظاہروں میں چھ پولیس اہلکار زخمی",
+      "desc_ur": "فورس نے بتایا کہ ہفتے کے روز چھ اسرائیلی پولیس اہلکار زخمی ہوئے جب سابق وزیر اعظم بنجمن نیتن یاہو کے حامیوں نے تل ابیب میں ان کے نو منتخب متبادل گاڈی آئزن کوٹ کے خلاف ریلی نکالی۔\n\nمزید پڑھیں: https://punchng.com/six-police-injured-at-prot…"
+    },
+    {
+      "title": "Israel’s new PM breaks with Netanyahu on Iran regime change ahead of Trump summit",
+      "desc": "Israel’s new Prime Minister Gadi Eisenkot is not seeking regime change in Iran -- a potentially dramatic break from his predecessor's strategy ahead of a high-stakes meeting with President Trump, according to a report citing US and Israeli officials.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/19/world-news/gadi-eisenkot-not-seeking-regime-change-in-iran-say-israeli-officials/",
+      "time": "2026-12-19T22:25:05",
+      "country": "Iran",
+      "title_ur": "اسرائیل کے نئے وزیر اعظم کا ٹرمپ سربراہی اجلاس سے قبل ایرانی حکومت کی تبدیلی پر نیتن یاہو سے علیحدگی",
+      "desc_ur": "اسرائیل کے نئے وزیر اعظم گیڈی آئزن کوٹ ایران میں حکومت کی تبدیلی کے خواہاں نہیں ہیں - امریکی اور اسرائیلی حکام کے حوالے سے ایک رپورٹ کے مطابق، صدر ٹرمپ کے ساتھ اعلیٰ سطحی ملاقات سے قبل اپنے پیشرو کی حکمت عملی سے ممکنہ طور پر ڈرامائی وقفہ۔"
+    },
+    {
+      "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+      "desc": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
+      "time": "2026-12-19T22:19:15",
+      "country": "US",
+      "title_ur": "ٹرننگ پوائنٹ USA's AmericaFest میں Vance پر ریپبلکن تقسیم ہو گئے۔",
+      "desc_ur": "نائب صدر جے ڈی وینس کا استقبال ناقدین کے ایک آوازی دستے نے کیا جنہوں نے ریپبلکنز کے لیے وسط مدتی انتخابات کے خراب ہونے کا اعتراف کرتے ہوئے نعرے لگائے۔"
+    },
+    {
+      "title": "US to sell nearly $US7 billion worth of weapons to Israel",
+      "desc": "The Trump administration approves $US7.7 billion in arms sales to four countries including Israel and the UAE, despite congressional objections.",
       "source": "ABC News (AU)",
-      "url": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660",
-      "time": "2026-12-19T19:28:03",
-      "country": "Saudi Arabia",
-      "title_ur": "سعودی حملوں کے بعد حوثیوں نے بحیرہ احمر کی بندرگاہوں کو دھمکی دی ہے۔",
-      "desc_ur": "یمن کے دارالحکومت پر سعودی قیادت میں حملوں میں سات افراد ہلاک ہو گئے ہیں، جب کہ حوثی فورسز نے سعودی پاور گرڈ پر حملے شروع کر دیے ہیں۔"
+      "url": "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944",
+      "time": "2026-12-19T22:16:42",
+      "country": "Israel",
+      "title_ur": "امریکہ اسرائیل کو تقریباً 7 بلین ڈالر مالیت کے ہتھیار فروخت کرے گا۔",
+      "desc_ur": "ٹرمپ انتظامیہ نے کانگریس کے اعتراضات کے باوجود اسرائیل اور متحدہ عرب امارات سمیت چار ممالک کو 7.7 بلین ڈالر کے ہتھیاروں کی فروخت کی منظوری دی۔"
     },
     {
-      "title": "Senate Reworked Sweeping Chinese Car Ban After It Threatened To Snare Mercedes-Benz",
-      "desc": "Congress raised the foreign-ownership thresholds in a sweeping Chinese vehicle ban after Sen. Rand Paul warned the original language could eventually sweep in Mercedes-Benz.",
-      "source": "The Daily Caller",
-      "url": "https://dailycaller.com/2026/12/19/congress-reworked-sweeping-chinese-car-ban-after-it-threatened-to-snare-mercedes-benz/",
-      "time": "2026-12-19T19:24:48",
-      "country": "International",
-      "title_ur": "مرسڈیز بینز کو پھنسانے کی دھمکی کے بعد سینیٹ نے چینی کاروں پر پابندی پر دوبارہ کام کیا",
-      "desc_ur": "کانگریس نے چینی گاڑیوں پر زبردست پابندی لگاتے ہوئے غیر ملکی ملکیت کی حد کو بڑھا دیا جب سین رینڈ پال نے متنبہ کیا کہ اصل زبان مرسڈیز بینز میں ختم ہو سکتی ہے۔"
+      "title": "Nepal demands ‘full accountability’ for peacekeepers’ killing",
+      "desc": "The blue helmets were killed in an area of southern Syria occupied by Israel.",
+      "source": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/20/nepal-demands-full-accountability-for-peacekeepers-killing",
+      "time": "2026-12-19T22:10:24",
+      "country": "Israel",
+      "title_ur": "نیپال امن فوجیوں کے قتل کے لیے 'مکمل احتساب' کا مطالبہ کرتا ہے۔",
+      "desc_ur": "نیلے رنگ کے ہیلمٹ کو اسرائیل کے زیر قبضہ جنوبی شام کے علاقے میں مارا گیا۔"
     },
     {
-      "title": "‘Boys are boys and girls are girls’: Pete Hegseth rejects trans identities at AmericaFest",
-      "desc": "The US defence secretary dismissed trans identities as he set out his ‘Bibles, babies, borders and bullets’ vision in Phoenix.\nThe post ‘Boys are boys and girls are girls’: Pete Hegseth rejects trans identities at AmericaFest appeared first on PinkNews | Late…",
-      "source": "Thepinknews.com",
-      "url": "https://www.thepinknews.com/2026/12/19/hegseth-americafest-trans-2026/",
-      "time": "2026-12-19T19:22:16",
+      "title": "Rail service collapses under protest crowds",
+      "desc": "Overcrowding, fainting passengers, and protesters on electrified tracks halted rail service in Tel Aviv and central Israel.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/439056",
+      "time": "2026-12-19T22:08:40",
+      "country": "Israel",
+      "title_ur": "احتجاجی ہجوم کی وجہ سے ریل سروس منہدم",
+      "desc_ur": "ہجوم، بے ہوش مسافروں اور برقی پٹریوں پر مظاہرین نے تل ابیب اور وسطی اسرائیل میں ریل سروس روک دی۔"
+    },
+    {
+      "title": "Israeli strikes kill 8 in Gaza as army reinforces troops in West Bank, and other Mideast news",
+      "desc": "Israeli strikes kill 8 in Gaza as army reinforces troops in West Bank, and other Mideast newsclick2houston.com",
+      "source": "KPRC Click2Houston",
+      "url": "https://www.click2houston.com/news/world/2026/12/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and-other-mideast-news/",
+      "time": "2026-12-19T22:07:27",
+      "country": "Israel",
+      "title_ur": "غزہ میں اسرائیلی حملوں میں 8 ہلاک جب کہ فوج مغربی کنارے میں فوجیوں کو مزید تقویت دے رہی ہے، اور مشرق وسطی کی دیگر خبریں",
+      "desc_ur": "غزہ میں اسرائیلی حملوں میں 8 ہلاک جب کہ فوج مغربی کنارے اور دیگر مشرق وسطیٰ میں فوجیوں کو مزید تقویت دے رہی ہے Newsclick2houston.com"
+    },
+    {
+      "title": "Meet the Jewish comedians who are fighting antisemitism with apolitical 'joy'",
+      "desc": "Max Cohen and Noa Bess Solomon say the viral skits they perform are an effort to use apolitical Jewish comedy to spread joy and fight antisemitism online.",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/media/jewish-comedians-fighting-antisemitism-apolitical-joy",
+      "time": "2026-12-19T22:00:13",
       "country": "US",
-      "title_ur": "'لڑکے لڑکے ہیں اور لڑکیاں لڑکیاں': پیٹ ہیگستھ نے امریکہ فیسٹ میں ٹرانس شناختوں کو مسترد کردیا",
-      "desc_ur": "امریکی وزیر دفاع نے فینکس میں اپنے 'بائبلز، بیبیز، بارڈرز اینڈ بلٹس' کے وژن کو ترتیب دیتے ہوئے ٹرانس شناختوں کو مسترد کر دیا۔\nThe post ’لڑکے لڑکے ہوتے ہیں اور لڑکیاں لڑکیاں‘: پیٹ ہیگستھ نے امریکہ فیسٹ میں ٹرانس شناختوں کو مسترد کردیا appeared first on PinkNews | دیر سے…"
+      "title_ur": "یہودی مزاح نگاروں سے ملیں جو غیر سیاسی 'خوشی' کے ساتھ سام دشمنی کا مقابلہ کر رہے ہیں",
+      "desc_ur": "میکس کوہن اور نوا بیس سولومن کا کہنا ہے کہ وہ جو وائرل اسکیٹس کرتے ہیں وہ غیر سیاسی یہودی کامیڈی کو خوشی پھیلانے اور آن لائن سام دشمنی سے لڑنے کی کوشش ہے۔"
     },
     {
-      "title": "Combat Veteran Tulsi Gabbard BLASTS Washington ‘Warmongers’ as Automatic Military Draft Registration Takes Effect for Young Men Ages 18–25 — “End Stupid Wars of Choice. End the Draft.”",
-      "desc": "Former Director of National Intelligence and combat veteran Tulsi Gabbard is taking a sledgehammer to Washington’s war machine.\nThe post Combat Veteran Tulsi Gabbard BLASTS Washington ‘Warmongers’ as Automatic Military Draft Registration Takes Effect for Youn…",
-      "source": "Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/12/combat-veteran-tulsi-gabbard-blasts-washington-warmongers-as/",
-      "time": "2026-12-19T19:20:02",
+      "title": "Noam Lemish, Sid Robinovitch, James Rolfe – Pursue Peace: Contemporary Chamber Music by Canadian Jewish Composers (2026)",
+      "desc": "Pursue Peace, the inaugural recording from the “Jewish Music at York” initiative, celebrates the artistry of contemporary Canadian Jewish music with chamber works by Noam Lemish, Sid Robinovitch, and James Rolfe. Its release couldn’t be more timely, of course…",
+      "source": "Exystence.net",
+      "url": "https://exystence.net/blog/2026/12/19/noam-lemish-sid-robinovitch-james-rolfe-pursue-peace-contemporary-chamber-music-by-canadian-jewish-composers-2026/",
+      "time": "2026-12-19T22:00:03",
       "country": "US",
-      "title_ur": "جنگی تجربہ کار تلسی گبارڈ نے واشنگٹن کے 'وارمنجرز' کو دھماکے سے اڑا دیا کیونکہ 18-25 سال کی عمر کے نوجوانوں کے لیے خودکار ملٹری ڈرافٹ رجسٹریشن کا اثر ہوتا ہے - \"انتخاب کی احمقانہ جنگیں ختم کریں۔ ڈرافٹ ختم کریں۔\"",
-      "desc_ur": "نیشنل انٹیلی جنس کے سابق ڈائریکٹر اور جنگی تجربہ کار تلسی گبارڈ واشنگٹن کی جنگی مشین میں ہتھوڑا لے جا رہے ہیں۔\nThe post جنگی تجربہ کار تلسی گبارڈ نے واشنگٹن کے ’وارمنجرز‘ کو دھماکے سے اڑا دیا کیونکہ آٹومیٹک ملٹری ڈرافٹ رجسٹریشن نوجوانوں پر اثر انداز ہوتی ہے…"
+      "title_ur": "نوم لیمش، سڈ روبینووچ، جیمز رولف - پرسیو پیس: کنٹمپریری چیمبر میوزک بذریعہ کینیڈا کے یہودی کمپوزرز (2026)",
+      "desc_ur": "پرسیو پیس، \"یہودی میوزک ایٹ یارک\" پہل کی افتتاحی ریکارڈنگ، نوم لیمش، سِڈ روبینووِچ، اور جیمز رولف کے چیمبر کاموں کے ساتھ ہم عصر کینیڈین یہودی موسیقی کی فنکاری کا جشن مناتی ہے۔ اس کی ریلیز زیادہ بروقت نہیں ہو سکتی، یقیناً…"
     },
     {
-      "title": "Senatul american va investiga modul în care Donald Trump a implicat SUA în războiul cu Iranul. Democrații amenință cu blocarea bugetului Pentagonului, dacă liderul american nu își schimbă abordarea.",
-      "desc": "Într-un interviu acordat agenției Reuters, viitorul președinte al Comisiei pentru Relații Externe a Senatului SUA, democratul Chris Coons, a declarat că decizia Administrației Trump de a intra în război cu Iranul trebuie analizată, în special în ceea ce prive…",
-      "source": "Biziday.ro",
-      "url": "https://www.biziday.ro/379835-2/",
-      "time": "2026-12-19T19:19:29",
-      "country": "Iran",
-      "title_ur": "سینیٹول امریکن va تحقیقاتی ماڈیول ان کیئر ڈونالڈ ٹرمپ ایک مضمر SUA în războiul cu Iranul۔ Democrații amenință cu blocarea bugetului Pentagonului, dacă liderul American nu își schimbă abordarea.",
-      "desc_ur": "Într-un interviu acordat agenției Reuters, viitorul președinte al Comisiei pentru Relații Externe a Senatului SUA, democratul Chris Coons, a declarat că decizia Administrației Trump de a intra în , an răuliăn răuliebuatre speciali. în cea ce prive…"
-    },
-    {
-      "title": "Israel has experienced a coup d'état",
-      "desc": "The Jewish world's most famous \"refusenik\" sums up the situation in Israel as he sees it in a talk with author and playwright Tzvi Fishman: on elections, the deep state and government figures. Op-ed.",
+      "title": "The right must protest firmly - without tearing Israel apart",
+      "desc": "Citing broken promises and no Jewish majority under Eisenkot, Rabbi Yaakov Medan urges the right to reject Kaplan’s tactics. Opinion.",
       "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439036",
-      "time": "2026-12-19T19:15:27",
+      "url": "https://www.israelnationalnews.com/flashes/700892",
+      "time": "2026-12-19T21:58:01",
       "country": "Israel",
-      "title_ur": "اسرائیل نے بغاوت کا تجربہ کیا ہے۔",
-      "desc_ur": "یہودی دنیا کے سب سے مشہور \"ریفیوسینک\" نے اسرائیل کی صورت حال کا خلاصہ کیا ہے جب وہ اسے مصنف اور ڈرامہ نگار Tzvi Fishman کے ساتھ گفتگو میں دیکھتا ہے: انتخابات، گہری ریاست اور حکومتی شخصیات پر۔ Op-ed."
-    },
-    {
-      "title": "Chabad rabbinical court rules: Supporting the new government is forbidden",
-      "desc": "Chabad’s rabbinical court issues strongly-worded statement opposing haredi participation in the new government, warning that it puts lives at risk.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439033",
-      "time": "2026-12-19T19:14:00",
-      "country": "International",
-      "title_ur": "چباد ربینیکل کورٹ کے قوانین: نئی حکومت کی حمایت حرام ہے۔",
-      "desc_ur": "چابڈ کی ربینیکل عدالت نے نئی حکومت میں ہریدی کی شرکت کی مخالفت کرتے ہوئے سخت الفاظ میں بیان جاری کیا، خبردار کیا کہ اس سے جانوں کو خطرہ لاحق ہے۔"
-    },
-    {
-      "title": "Finland to buy Israel coastal artillery",
-      "desc": "Finland’s Navy is set to purchase a new Israeli-made coastal artillery system, despite Prime Minister Petteri Orpo’s previously expressed reservations about acquiring weapons from Israel.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/flashes/700871",
-      "time": "2026-12-19T19:12:53",
-      "country": "Israel",
-      "title_ur": "فن لینڈ اسرائیل سے ساحلی توپ خانہ خریدے گا۔",
-      "desc_ur": "فن لینڈ کی بحریہ اسرائیلی ساختہ ایک نیا ساحلی توپ خانہ خریدنے کے لیے تیار ہے، اس کے باوجود وزیر اعظم پیٹری اورپو نے اسرائیل سے ہتھیاروں کے حصول کے بارے میں تحفظات کا اظہار کیا تھا۔"
-    },
-    {
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "desc": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
-      "time": "2026-12-19T19:12:38",
-      "country": "Israel",
-      "title_ur": "اسرائیل کو 6 بلین ڈالر کا اسلحہ بھیجنے کے امریکی منصوبے سے اعلیٰ ڈیموکریٹ 'غصے میں'",
-      "desc_ur": "امریکی محکمہ خارجہ کا کہنا ہے کہ وہ چار اتحادیوں کو $7.8bn (£6.1bn) کے ہتھیار فروخت کرے گا۔"
-    },
-    {
-      "title": "'That's F**king Crazy!': Joe Rogan Loses It Over Tucker Carlson Calling ISIS 'Dignified'",
-      "desc": "The designated terrorist organization has reportedly filmed more than 1,000 of its executions and released hundreds of the videos online.",
-      "source": "HuffPost",
-      "url": "https://www.huffpost.com/entry/joe-rogan-loses-it-tucker-carlson-isis-dignified-thats-fking-crazy_n_6b26b67ce4b01f37956b6467",
-      "time": "2026-12-19T19:09:42",
-      "country": "International",
-      "title_ur": "'یہ F** بادشاہ پاگل ہے!': جو روگن نے اسے ٹکر کارلسن کے مقابلے میں کھو دیا جس میں ISIS کو 'باوقار' کہا گیا",
-      "desc_ur": "نامزد دہشت گرد تنظیم نے مبینہ طور پر اپنی 1,000 سے زیادہ پھانسیوں کی فلم بندی کی ہے اور سینکڑوں ویڈیوز آن لائن جاری کی ہیں۔"
-    },
-    {
-      "title": "California Democrat Facing Possible Charges Over Filming ICE Officers In Bathroom",
-      "desc": "California Democrat Facing Possible Charges Over Filming ICE Officers In Bathroom\n\n Authored by Jonathan Turley via JonathanTurley.org,\r\nThe continued violence and harassment directed at ICE agents continue unabated across the country as politicians continue …",
-      "source": "Zerohedge.com",
-      "url": "https://www.zerohedge.com/political/california-democrat-facing-possible-charges-over-filming-ice-officers-bathroom",
-      "time": "2026-12-19T19:05:54",
-      "country": "International",
-      "title_ur": "کیلیفورنیا کے ڈیموکریٹ کو باتھ روم میں ICE افسران کی فلم بندی پر ممکنہ الزامات کا سامنا ہے۔",
-      "desc_ur": "کیلیفورنیا کے ڈیموکریٹ کو باتھ روم میں ICE افسران کی فلم بندی پر ممکنہ الزامات کا سامنا ہے۔\n\n JonathanTurley.org کے ذریعے جوناتھن ٹرلی کے ذریعہ تصنیف کردہ،\r\nICE ایجنٹوں پر مسلسل تشدد اور ہراساں کیے جانے کا سلسلہ ملک بھر میں بلا روک ٹوک جاری ہے کیونکہ سیاست دان جاری ہیں…"
-    },
-    {
-      "title": "‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran",
-      "desc": "The Pentagon chief’s partisan rhetoric marks a departure from his predecessors, a civil-military relations expert tells TIME.",
-      "source": "Time",
-      "url": "https://time.com/article/2026/12/19/-bibles-babies-borders-and-bullets-hegseth-lays-out-his-vision-for-america-without-mentioning-iran/",
-      "time": "2026-12-19T19:02:44",
-      "country": "Iran",
-      "title_ur": "'بائبل، بیبیز، بارڈرز اور بلٹس': ہیگستھ نے ایران کا ذکر کیے بغیر امریکہ کے لیے اپنا وژن بیان کیا",
-      "desc_ur": "سول ملٹری تعلقات کے ایک ماہر نے ٹائم کو بتایا کہ پینٹاگون کے سربراہ کی متعصبانہ بیان بازی اپنے پیشروؤں سے علیحدگی کی علامت ہے۔"
-    },
-    {
-      "title": "Report: Haredim earn less but have higher homeownership rates",
-      "desc": "The study puts Haredi homeownership slightly above the national average despite an average income gap of nearly NIS 9,000.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439034",
-      "time": "2026-12-19T19:02:29",
-      "country": "International",
-      "title_ur": "رپورٹ: حریم کم کماتے ہیں لیکن گھر کی ملکیت کی شرح زیادہ ہے۔",
-      "desc_ur": "یہ مطالعہ تقریباً NIS 9,000 کے اوسط آمدنی کے فرق کے باوجود ہریدی کے گھر کی ملکیت کو قومی اوسط سے تھوڑا اوپر رکھتا ہے۔"
-    },
-    {
-      "title": "Former Trump White House Advisor John McEntee Is SWARMED by Young Supporters at AmFest 2026 Chanting “Dark Horse” and “2028”",
-      "desc": "Former Trump White House advisor John McEntee was swarmed by a mob of loud, chanting young men at Amfest 2026 on Friday, before his speech at this year's Turning Point USA annual conference.\nThe post Former Trump White House Advisor John McEntee Is SWARMED by…",
-      "source": "Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/12/former-trump-white-house-advisor-john-mcentee-is/",
-      "time": "2026-12-19T19:00:20",
-      "country": "US",
-      "title_ur": "ٹرمپ کے وائٹ ہاؤس کے سابق مشیر جان میک اینٹی کو AmFest 2026 میں نوجوان حامیوں نے \"ڈارک ہارس\" اور \"2028\" کے نعرے لگاتے ہوئے بھیڑ میں ڈال دیا۔",
-      "desc_ur": "ٹرمپ کے وائٹ ہاؤس کے سابق مشیر جان میک اینٹی اس سال کی ٹرننگ پوائنٹ یو ایس اے کی سالانہ کانفرنس میں اپنی تقریر سے پہلے جمعہ کے روز ایمفیسٹ 2026 میں نوجوانوں کے نعرے لگاتے ہوئے ایک ہجوم سے بھرے ہوئے تھے۔\nThe post ٹرمپ کے وائٹ ہاؤس کے سابق مشیر جان مکینٹی کی بھیڑ ہے…"
-    },
-    {
-      "title": "Looking back on 2026: 11 Snopes member-exclusive investigations",
-      "desc": "These reports ranged from tackling a claim that Trump's campaign paid for Jan. 6 rioters' travel to analyzing decades of data on U.S. aid to Israel.",
-      "source": "Snopes.com",
-      "url": "https://www.snopes.com/collections/2026-snopes-investigations-member-exclusives/",
-      "time": "2026-12-19T19:00:00",
-      "country": "Israel",
-      "title_ur": "2026 کو پیچھے دیکھتے ہوئے: 11 Snopes ممبر کی خصوصی تحقیقات",
-      "desc_ur": "ان رپورٹوں میں اس دعوے سے نمٹنا تھا کہ ٹرمپ کی مہم نے 6 جنوری کو فسادیوں کے سفر کے لیے رقم ادا کی تھی جس سے اسرائیل کو امریکی امداد سے متعلق دہائیوں کے ڈیٹا کا تجزیہ کیا گیا تھا۔"
+      "title_ur": "حق کو مضبوطی سے احتجاج کرنا چاہیے - اسرائیل کو ٹکڑے ٹکڑے کیے بغیر",
+      "desc_ur": "ٹوٹے ہوئے وعدوں اور آئزن کوٹ کے تحت یہودیوں کی اکثریت نہ ہونے کا حوالہ دیتے ہوئے، ربی یاکوف میڈن نے کپلان کے ہتھکنڈوں کو مسترد کرنے کے حق پر زور دیا۔ رائے۔"
     }
   ],
   "pakistan": [
     {
-      "title": "Finance Ministry warns draft exemption plan will hurt those who serve and the economy",
-      "desc": "Finance Ministry opposes haredi service plan, says it won't meet IDF staffing needs, will bring 'double loss' for economy.'",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439031",
-      "time": "2026-12-19T18:52:13",
+      "title": "Quitting the US Military",
+      "desc": "“I quit.” By saying these two words to their bosses, most employees in America can terminate their jobs. For members of the military, this option tends to not work out so well. Telling the boss “I quit” is likely to be met with a response that you cannot quit…",
+      "source": "Antiwar.com",
+      "url": "https://www.antiwar.com/blog/2026/12/19/quitting-the-us-military/",
+      "time": "2026-12-19T20:48:58",
       "country": "Pakistan",
-      "title_ur": "وزارت خزانہ نے متنبہ کیا کہ مستثنیٰ پلان کے مسودے سے خدمت کرنے والوں اور معیشت کو نقصان پہنچے گا۔",
-      "desc_ur": "وزارت خزانہ نے ہریڈی سروس پلان کی مخالفت کی، کہتے ہیں کہ یہ IDF کے عملے کی ضروریات کو پورا نہیں کرے گا، معیشت کے لیے 'دوہرا نقصان' لائے گا۔"
-    },
-    {
-      "title": "BSF rejects Pakistan's border firing claim, says intruder opened fire first",
-      "desc": "The BSF also said a Pakistani Computerised National Identity Card was recovered from the deceased. The card identified the individual as Mohd Aslam, a resident of Kasur district in Pakistan",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/external-affairs-defence-security/news/bsf-rejects-pakistan-s-border-firing-claim-says-intruder-opened-fire-first-126121900979_1.html",
-      "time": "2026-12-19T17:33:19",
-      "country": "Pakistan",
-      "title_ur": "بی ایس ایف نے پاکستان کے سرحدی فائرنگ کے دعوے کو مسترد کر دیا، کہا کہ دراندازی نے پہلے فائرنگ کی۔",
-      "desc_ur": "بی ایس ایف نے یہ بھی کہا کہ متوفی کے پاس سے ایک پاکستانی کمپیوٹرائزڈ قومی شناختی کارڈ برآمد ہوا ہے۔ کارڈ میں اس شخص کی شناخت محمد اسلم کے نام سے ہوئی جو پاکستان کے ضلع قصور کا رہائشی ہے۔"
+      "title_ur": "امریکی فوج کو چھوڑنا",
+      "desc_ur": "\"میں نے چھوڑ دیا۔\" اپنے مالکان کو یہ دو الفاظ کہہ کر، امریکہ میں زیادہ تر ملازمین اپنی ملازمتیں ختم کر سکتے ہیں۔ فوج کے ارکان کے لیے، یہ اختیار اتنا اچھا کام نہیں کرتا ہے۔ باس کو \"میں چھوڑتا ہوں\" کے بارے میں بتانے کا امکان ہے کہ آپ اسے چھوڑ نہیں سکتے…"
     }
   ],
   "business": {
