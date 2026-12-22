@@ -1,177 +1,197 @@
 {
-  "generated": "2026-12-22T00:55:10Z",
+  "generated": "2026-12-22T07:14:22Z",
   "world": [
     {
-      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-      "desc": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel",
-      "time": "2026-12-21T00:51:23",
-      "country": "Israel",
-      "title_ur": "حزب اللہ کے سربراہ نعیم قاسم کا کہنا ہے کہ اسرائیل نے 10,000 افراد کو ہلاک کیا۔",
-      "desc_ur": "حزب اللہ کے رہنما نعیم قاسم کا کہنا ہے کہ دو سال سے بھی کم عرصے میں 10,000 افراد ہلاک اور کم از کم 30,000 زخمی ہوئے ہیں۔"
-    },
-    {
-      "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
-      "desc": "SYDNEY, Dec 21 : Asian share markets crept higher on Monday to track gains on Wall Street, though a key US inflation report due this week is likely to underline the risk that yet higher interest rates are coming from the Federal Reserve. Concerns over the AI …",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/shares-rise-in-asia-inflation-and-nvidia-remain-risk-6728621",
-      "time": "2026-12-21T00:51:07",
-      "country": "US",
-      "title_ur": "ایشیا میں حصص کی قیمتوں میں اضافہ، افراط زر اور Nvidia ایک خطرہ ہیں۔",
-      "desc_ur": "سڈنی، 21 دسمبر: وال سٹریٹ پر حاصلات کو ٹریک کرنے کے لیے پیر کے روز ایشیائی حصص کی منڈیوں میں اضافہ ہوا، حالانکہ اس ہفتے ہونے والی اہم امریکی افراط زر کی رپورٹ اس خطرے کی نشاندہی کرے گی کہ فیڈرل ریزرو کی جانب سے ابھی تک بلند شرح سود آ رہی ہے۔ اے آئی پر تشویش…"
-    },
-    {
-      "title": "US redirects 174 ships, clears 122 in Iran blockade",
-      "desc": "United States Central Command (CENTCOM) reported that as of December 20, US forces redirected 174 commercial vessels, disabled seven, and allowed 122 to pass in the blockade against Iran.\"USS Carl M. ...",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/fbc0d056dd1de486",
-      "time": "2026-12-21T00:44:07",
-      "country": "Iran",
-      "title_ur": "امریکہ نے 174 بحری جہازوں کو ری ڈائریکٹ کیا، 122 کو ایران کی ناکہ بندی میں ختم کر دیا۔",
-      "desc_ur": "ریاستہائے متحدہ کی سینٹرل کمانڈ (CENTCOM) نے اطلاع دی ہے کہ 20 دسمبر تک، امریکی افواج نے 174 تجارتی جہازوں کو ری ڈائریکٹ کیا، سات کو ناکارہ بنا دیا، اور 122 کو ایران کے خلاف ناکہ بندی میں گزرنے کی اجازت دی۔\" USS Carl M."
-    },
-    {
-      "title": "Obi’s camp demands Tinubu’s financial records over account row",
-      "desc": "The camp of the Nigeria Democratic Congress presidential candidate, Peter Obi, has challenged President Bola Tinubu to disclose his financial records and sources of wealth amid allegations that the…\n\nRead More: https://punchng.com/obis-camp-demands-tinubus-fi…",
-      "source": "The Punch",
-      "url": "https://punchng.com/obis-camp-demands-tinubus-financial-records-over-account-row/",
-      "time": "2026-12-21T00:41:37",
-      "country": "US",
-      "title_ur": "اوبی کا کیمپ اکاؤنٹ کی قطار پر ٹینوبو کے مالی ریکارڈ کا مطالبہ کرتا ہے۔",
-      "desc_ur": "نائیجیریا ڈیموکریٹک کانگریس کے صدارتی امیدوار پیٹر اوبی کے کیمپ نے صدر بولا ٹینوبو کو چیلنج کیا ہے کہ وہ ان الزامات کے درمیان اپنے مالیاتی ریکارڈ اور دولت کے ذرائع کا انکشاف کریں۔\n\nمزید پڑھیں: https://punchng.com/obis-camp-demands-tinubus-fi…"
-    },
-    {
-      "title": "Report: Israel’s Eisenkot Breaks with Netanyahu on Iran Regime Change — Seeks Joint Strategy with Trump",
-      "desc": "Israeli Prime Minister Gadi Eisenkot is breaking with predecessor Benjamin Netanyahu’s pursuit of regime change in Iran, seeking to forge a joint strategy with President Donald Trump focused on neutralizing Tehran’s nuclear threat when the two meet Tuesday, a…",
-      "source": "Breitbart News",
-      "url": "https://www.breitbart.com/politics/2026/12/20/report-israels-eisenkot-breaks-with-netanyahu-on-iran-regime-change-seeks-joint-strategy-with-trump/",
-      "time": "2026-12-21T00:38:50",
-      "country": "Iran",
-      "title_ur": "رپورٹ: اسرائیل کا آئزن کوٹ ایرانی حکومت کی تبدیلی پر نیتن یاہو کے ساتھ ٹوٹ گیا - ٹرمپ کے ساتھ مشترکہ حکمت عملی کی تلاش",
-      "desc_ur": "اسرائیلی وزیر اعظم گیڈی آئزن کوٹ پیش رو بنجمن نیتن یاہو کے ایران میں حکومت کی تبدیلی کے حصول کے ساتھ توڑ رہے ہیں، صدر ڈونلڈ ٹرمپ کے ساتھ ایک مشترکہ حکمت عملی بنانے کی کوشش کر رہے ہیں جس میں تہران کے جوہری خطرے کو بے اثر کرنے پر توجہ مرکوز کی جائے گی جب دونوں منگل کو ملاقات کریں گے، ایک…"
-    },
-    {
-      "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
-      "desc": "Iranian commander Mostafa Izadi claims U.S. warships are \"highly vulnerable\" as drone strikes hit tankers near Basra and mine-laying video airs.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video",
-      "time": "2026-12-21T00:35:48",
-      "country": "Iran",
-      "title_ur": "ایران نے آبنائے ہرمز میں کان بچھانے کی ویڈیو گرنے پر امریکی بحریہ کے بیڑے کو نوٹس پر رکھا",
-      "desc_ur": "ایرانی کمانڈر مصطفی ایزدی نے دعویٰ کیا ہے کہ امریکی جنگی جہاز \"انتہائی کمزور\" ہیں کیونکہ ڈرون حملے بصرہ کے قریب ٹینکروں کو نشانہ بناتے ہیں اور بارودی سرنگ بچھانے کی ویڈیو نشر ہوتی ہے۔"
-    },
-    {
-      "title": "60 Minutes Transcript: Singapore, the U.S. and Nvidia AI chips",
-      "desc": "Singapore is caught between the U.S. and China amid investigations into the diversion of Nvidia chips to China. Singapore's Home Affairs minister says he will do what's needed to protect U.S. AI chips.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/singapore-the-us-china-and-nvidia-ai-chips-60-minutes-transcript/",
-      "time": "2026-12-21T00:32:29",
-      "country": "China",
-      "title_ur": "60 منٹ ٹرانسکرپٹ: سنگاپور، یو ایس اور Nvidia AI چپس",
-      "desc_ur": "Nvidia چپس کو چین کی طرف موڑنے کی تحقیقات کے درمیان سنگاپور امریکہ اور چین کے درمیان پھنس گیا ہے۔ سنگاپور کے وزیر داخلہ کا کہنا ہے کہ وہ یو ایس اے آئی چپس کی حفاظت کے لیے جو کچھ ضروری ہوگا وہ کریں گے۔"
-    },
-    {
-      "title": "Liberman gives Hamas three months to disarm",
-      "desc": "Defense Minister Avigdor Liberman tells Tony Blair and Nickolay Mladenov that Hamas must disarm within three months or face Israeli action.",
+      "title": "The Divine Plan behind Israel headlines",
+      "desc": "There is another reading of events, a reading where politics grow spiritual dimensions that both explain their game and offer a teleological reason for their apparent inevitability.",
       "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439141",
-      "time": "2026-12-21T00:22:28",
+      "url": "https://www.israelnationalnews.com/news/439156",
+      "time": "2026-12-21T07:07:11",
       "country": "Israel",
-      "title_ur": "لبرمین نے حماس کو غیر مسلح کرنے کے لیے تین ماہ کا وقت دیا ہے۔",
-      "desc_ur": "وزیر دفاع Avigdor Liberman نے ٹونی بلیئر اور Nickolay Mladenov سے کہا کہ حماس کو تین ماہ کے اندر غیر مسلح کرنا ہو گا ورنہ اسرائیلی کارروائی کا سامنا کرنا پڑے گا۔"
+      "title_ur": "اسرائیل کی سرخیوں کے پیچھے الہی منصوبہ",
+      "desc_ur": "واقعات کا ایک اور مطالعہ ہے، ایک ایسا مطالعہ جہاں سیاست روحانی جہتوں کو بڑھاتی ہے جو دونوں اپنے کھیل کی وضاحت کرتی ہے اور ان کی ظاہری ناگزیریت کی ٹیلیولوجیکل وجہ پیش کرتی ہے۔"
     },
     {
-      "title": "Spencer Pratt commits to staying in politics at AmFest, threatens to find ‘patriot farmer’ to challenge Thune",
-      "desc": "Spencer Pratt doubles down on politics at Turning Point USA's AmericaFest and threatened to seek out a primary challenger against Sen. John Thune, R-S.D.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/media/spencer-pratt-commits-staying-politics-amfest-threatens-find-patriot-farmer-challenge-thune",
-      "time": "2026-12-21T00:11:14",
-      "country": "US",
-      "title_ur": "اسپینسر پریٹ نے AmFest میں سیاست میں رہنے کا عہد کیا، تھون کو چیلنج کرنے کے لیے 'محب وطن کسان' تلاش کرنے کی دھمکی دی",
-      "desc_ur": "اسپینسر پریٹ نے ٹرننگ پوائنٹ یو ایس اے کے امریکہ فیسٹ میں سیاست پر دوگنا کمی کی اور دھمکی دی کہ وہ سین جان تھون، R-S.D کے خلاف ایک پرائمری چیلنجر تلاش کریں گے۔"
+      "title": "India bonds tread water; oil rally keeps traders wary",
+      "desc": "Indian government bonds remained range-bound on Monday as elevated oil prices and central bank policy minutes kept investors cautious. Brent crude held above $90 after regional attacks, stoking worries over import costs, the rupee and inflation. November reta…",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+      "time": "2026-12-21T07:03:23",
+      "country": "India",
+      "title_ur": "بھارت کے بانڈز پانی کو چلائیں؛ تیل کی ریلی تاجروں کو ہوشیار رکھتی ہے۔",
+      "desc_ur": "تیل کی بلند قیمتوں اور مرکزی بینک کی پالیسی منٹس نے سرمایہ کاروں کو محتاط رہنے کی وجہ سے پیر کو ہندوستانی حکومت کے بانڈز رینج کے پابند رہے۔ علاقائی حملوں کے بعد برینٹ کروڈ کی قیمت 90 ڈالر سے اوپر ہے، جس سے درآمدی لاگت، روپے اور مہنگائی پر تشویش پائی جاتی ہے۔ نومبر ریٹا…"
     },
     {
-      "title": "Democrats’ block of Defense bill puts partisanship ahead of patriotism",
-      "desc": "In an appalling triumph of partisanship over patriotism, Senate Democrats on Sunday used the filibuster to torpedo the National Defense Authorization Act — the first failure to pass the NDAA in 65 years. That long streak of basic bipartisanship seems sure to …",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/20/opinion/democrats-block-of-defense-bill-puts-partisanship-ahead-of-patriotism/",
-      "time": "2026-12-21T00:06:59",
-      "country": "US",
-      "title_ur": "ڈیموکریٹس کا بلاک آف ڈیفنس بل حب الوطنی کو آگے رکھتا ہے۔",
-      "desc_ur": "حب الوطنی پر تعصب کی ایک خوفناک فتح میں، سینیٹ کے ڈیموکریٹس نے اتوار کو نیشنل ڈیفنس آتھرائزیشن ایکٹ کو ٹارپیڈو کرنے کے لیے فلبسٹر کا استعمال کیا - 65 سالوں میں NDAA کو پاس کرنے میں پہلی ناکامی۔ بنیادی دو طرفہ تعلقات کا یہ طویل سلسلہ یقینی طور پر لگتا ہے…"
-    },
-    {
-      "title": "JUST IN: Senior Pentagon Official and Top Middle East Policy Advisor Mike DiMino Abruptly Resigns",
-      "desc": "Deputy Assistant Secretary of War for the Near East Mike DiMino on Sunday evening announced he is stepping down from the role in January.\nThe post JUST IN: Senior Pentagon Official and Top Middle East Policy Advisor Mike DiMino Abruptly Resigns appeared first…",
-      "source": "Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/12/just-senior-pentagon-official-top-middle-east-policy/",
-      "time": "2026-12-21T00:00:51",
-      "country": "US",
-      "title_ur": "ابھی: پینٹاگون کے سینئر اہلکار اور مشرق وسطیٰ کے اعلیٰ پالیسی مشیر مائیک ڈی مینو نے اچانک استعفیٰ دے دیا",
-      "desc_ur": "ڈپٹی اسسٹنٹ سکریٹری برائے جنگ برائے مشرق وسطیٰ مائیک ڈی مینو نے اتوار کی شام اعلان کیا کہ وہ جنوری میں اس عہدے سے سبکدوش ہو رہے ہیں۔\nThe post ابھی: پینٹاگون کے سینئر عہدیدار اور مشرق وسطیٰ کے اعلیٰ پالیسی مشیر مائیک ڈی مینو نے اچانک استعفیٰ دے دیا"
-    },
-    {
-      "title": "Meet the New Boss. Same as the Old Boss",
-      "desc": "The formation of a new Israeli government on December 10 was celebrated by Western corporate media and liberal politicians as a turning point for the Israeli nation and the Palestinians whose lives it controls. Anticipating more humane Israeli government poli…",
-      "source": "Antiwar.com",
-      "url": "https://original.antiwar.com/harrison_berger/2026/12/20/meet-the-new-boss-same-as-the-old-boss-2/",
-      "time": "2026-12-21T00:00:37",
+      "title": "Von der Leyen’s man in Israel",
+      "desc": "Also, in Monday's edition: Canada’s associate ambitions",
+      "source": "Biztoc.com",
+      "url": "https://biztoc.com/x/f52c79dab20da1fe",
+      "time": "2026-12-21T06:53:12",
       "country": "Israel",
-      "title_ur": "نئے باس سے ملو۔ اولڈ باس کی طرح",
-      "desc_ur": "10 دسمبر کو ایک نئی اسرائیلی حکومت کی تشکیل کو مغربی کارپوریٹ میڈیا اور لبرل سیاست دانوں نے اسرائیلی قوم اور فلسطینیوں کے لیے ایک اہم موڑ کے طور پر منایا جن کی زندگی اس کے کنٹرول میں ہے۔ اسرائیلی حکومت کی مزید انسانی پالیسی کی توقع…"
+      "title_ur": "اسرائیل میں وان ڈیر لیین کا آدمی",
+      "desc_ur": "نیز، پیر کے ایڈیشن میں: کینیڈا کے ساتھی عزائم"
     },
     {
-      "title": "‘International Legitimacy’: Eisenkot and the Rebranding of a Genocidal War",
-      "desc": "The genocide in Gaza has not ended, yet Europe is already talking about a fresh start with Israel. Ursula von der Leyen is eager to “seize this opportunity to reset relations between Europe and Israel.” The president of the European Commission, who was among …",
-      "source": "Antiwar.com",
-      "url": "https://original.antiwar.com/ramzy-baroud/2026/12/20/international-legitimacy-eisenkot-and-the-rebranding-of-a-genocidal-war/",
-      "time": "2026-12-21T00:00:03",
+      "title": "‘Hamas must be destroyed’: Israel’s foreign minister Yair Lapid warns against another Oct 7 attack",
+      "desc": "<p>Israel’s new foreign minister Yair Lapid said Sunday that he believed France’s recognition of a Palestinian state last year had been a “mistake”. “I do not agree with France’s decision to unilaterally recognise the Palestinian state. I think it was a mista…",
+      "source": "The Times of India",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/hamas-must-be-destroyed-israels-foreign-minister-yair-lapid-warns-against-another-oct-7-attack/videoshow/136913473.cms",
+      "time": "2026-12-21T06:47:02",
       "country": "Israel",
-      "title_ur": "'بین الاقوامی قانونی حیثیت': آئزن کوٹ اور نسل کشی کی جنگ کا ری برانڈنگ",
-      "desc_ur": "غزہ میں نسل کشی ختم نہیں ہوئی ہے، اس کے باوجود یورپ اسرائیل کے ساتھ نئے سرے سے آغاز کی بات کر رہا ہے۔ Ursula von der Leyen \"یورپ اور اسرائیل کے درمیان تعلقات بحال کرنے کے اس موقع سے فائدہ اٹھانے کے لیے بے چین ہیں۔\" یورپی کمیشن کے صدر، جو ان میں شامل تھے…"
+      "title_ur": "'حماس کو تباہ کرنا ہوگا': اسرائیل کے وزیر خارجہ یائر لاپڈ نے 7 اکتوبر کو ایک اور حملے کے خلاف خبردار کیا ہے",
+      "desc_ur": "<p>اسرائیل کے نئے وزیر خارجہ یائر لاپڈ نے اتوار کو کہا کہ ان کا خیال ہے کہ فرانس کی طرف سے گزشتہ سال فلسطینی ریاست کو تسلیم کرنا ایک \"غلطی\" تھی۔ \"میں فلسطینی ریاست کو یکطرفہ طور پر تسلیم کرنے کے فرانس کے فیصلے سے اتفاق نہیں کرتا۔ میرے خیال میں یہ غلط تھا…"
     },
     {
-      "title": "Retraction Note: Hesperidin Loaded on Gold Nanoparticles as a Drug Delivery System for a Successful Biocompatible, Anti-Cancer, Anti-Inflammatory and Phagocytosis Inducer Model",
-      "desc": "Scientific Reports - Retraction Note: Hesperidin Loaded on Gold Nanoparticles as a Drug Delivery System for a Successful Biocompatible, Anti-Cancer, Anti-Inflammatory and Phagocytosis Inducer Model",
-      "source": "Nature.com",
-      "url": "https://www.nature.com/articles/s41598-026-84346-w",
-      "time": "2026-12-21T00:00:00",
-      "country": "International",
-      "title_ur": "رجوع کا نوٹ: Hesperidin ایک کامیاب بائیو کمپیٹیبل، اینٹی کینسر، اینٹی انفلامیٹری اور Phagocytosis Inducer ماڈل کے لیے ایک منشیات کی ترسیل کے نظام کے طور پر گولڈ نینو پارٹیکلز پر بھری ہوئی ہے۔",
-      "desc_ur": "سائنسی رپورٹس - مراجعت کا نوٹ: Hesperidin ایک کامیاب بایو کمپیٹیبل، اینٹی کینسر، اینٹی انفلامیٹری اور Phagocytosis Inducer ماڈل کے لیے منشیات کی ترسیل کے نظام کے طور پر گولڈ نینو پارٹیکلز پر بھری ہوئی ہے۔"
+      "title": "Asian shares advance after US stocks rally to their best 3-day stretch since two Aprils ago",
+      "desc": "Asian markets have advanced after U.S. stocks closed out last week with a 3-day rally",
+      "source": "Abcnews.com",
+      "url": "https://abcnews.com/US/wireStory/asian-shares-advance-after-us-stocks-rally-best-139084488",
+      "time": "2026-12-21T06:43:44",
+      "country": "US",
+      "title_ur": "دو اپریل پہلے کے بعد سے امریکی سٹاک کے اپنے بہترین 3 دن تک پہنچنے کے بعد ایشیائی حصص آگے بڑھ رہے ہیں۔",
+      "desc_ur": "گزشتہ ہفتے امریکی سٹاک 3 روزہ ریلی کے ساتھ بند ہونے کے بعد ایشیائی منڈیوں میں ترقی ہوئی ہے۔"
     },
     {
-      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-      "desc": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
-      "time": "2026-12-21T00:00:00",
+      "title": "Terrorists plotted a series of attacks in Judea and Samaria from Israeli prisons",
+      "desc": "Shin Bet and the Israel Prison Service investigating after terrorists, including mass murderers, sought to stage attacks.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/439154",
+      "time": "2026-12-21T06:36:21",
+      "country": "Israel",
+      "title_ur": "دہشت گردوں نے اسرائیلی جیلوں سے یہودیہ اور سامریہ میں کئی حملوں کی منصوبہ بندی کی۔",
+      "desc_ur": "شن بیٹ اور اسرائیل جیل سروس دہشت گردوں کے بعد تحقیقات کر رہی ہے، جن میں اجتماعی قاتل بھی شامل ہیں، نے حملے کرنے کی کوشش کی۔"
+    },
+    {
+      "title": "Netanyahu supporters clash with police, target Arab citizens",
+      "desc": "Israeli Prime Minister Gadi Eisenkot on Dec. 20 condemned violence at a Tel Aviv rally where supporters of his predecessor, Benjamin Netanyahu, attacked Arab drivers and clashed with police.",
+      "source": "Hurriyet Daily News",
+      "url": "https://www.hurriyetdailynews.com/netanyahu-supporters-clash-with-police-target-arab-citizens-230814",
+      "time": "2026-12-21T06:35:13",
+      "country": "Israel",
+      "title_ur": "نیتن یاہو کے حامیوں کی پولیس سے جھڑپ، عرب شہریوں کو نشانہ بنایا گیا۔",
+      "desc_ur": "اسرائیلی وزیر اعظم گیڈی آئزن کوٹ نے 20 دسمبر کو تل ابیب کی ایک ریلی میں تشدد کی مذمت کی جہاں ان کے پیشرو بنجمن نیتن یاہو کے حامیوں نے عرب ڈرائیوروں پر حملہ کیا اور پولیس کے ساتھ جھڑپیں ہوئیں۔"
+    },
+    {
+      "title": "Fidan warns of global security risks if Iran war reignites",
+      "desc": "Foreign Minister Hakan Fidan warned on Dec. 20 that renewed fighting in the U.S.-Israeli war with Iran would threaten regional stability and global security.",
+      "source": "Hurriyet Daily News",
+      "url": "https://www.hurriyetdailynews.com/fidan-warns-of-global-security-risks-if-iran-war-reignites-230808",
+      "time": "2026-12-21T06:26:40",
       "country": "Iran",
-      "title_ur": "ایران جنگ زندہ باد: عراقچی کا کہنا ہے کہ امریکی پابندیوں کے باوجود ایرانی گھٹنے نہیں ٹیکیں گے۔",
-      "desc_ur": "اعلیٰ سفارت کار کے تبصرے ایسے وقت میں سامنے آئے ہیں جب ایرانی فورسز نے کہا کہ آبنائے ہرمز میں دو اور ٹینکرز بارودی سرنگوں سے ٹکرا گئے اور آگ لگ گئی۔"
+      "title_ur": "فیڈان نے خبردار کیا ہے کہ اگر ایران میں جنگ دوبارہ شروع ہوئی تو عالمی سلامتی کو خطرات لاحق ہو سکتے ہیں۔",
+      "desc_ur": "وزیر خارجہ ہاکان فیدان نے 20 دسمبر کو خبردار کیا تھا کہ ایران کے ساتھ امریکہ اسرائیل جنگ میں نئے سرے سے لڑائی سے علاقائی استحکام اور عالمی سلامتی کو خطرہ ہو گا۔"
+    },
+    {
+      "title": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
+      "desc": "For decades, Christmas orders provided a crucial source of income for the disputed region's artisans.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars",
+      "time": "2026-12-21T06:15:49",
+      "country": "International",
+      "title_ur": "کشمیر کا پیپر میچ کرسمس کرافٹ دور دراز کی جنگوں میں پھنس گیا۔",
+      "desc_ur": "کئی دہائیوں تک، کرسمس کے آرڈرز نے متنازعہ علاقے کے کاریگروں کے لیے آمدنی کا ایک اہم ذریعہ فراہم کیا۔"
+    },
+    {
+      "title": "Ger hasidim prepare for mass gathering despite closure order",
+      "desc": "Gur leaders tell students to stay put despite 30-day fire safety closure order, with thousands expected at a ceremony at the Jerusalem center.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/439152",
+      "time": "2026-12-21T06:08:36",
+      "country": "US",
+      "title_ur": "Ger hasidim بندش کے حکم کے باوجود بڑے پیمانے پر اجتماع کی تیاری کر رہے ہیں۔",
+      "desc_ur": "گرو کے رہنما طلباء کو 30 دن کے فائر سیفٹی بند کرنے کے حکم کے باوجود کھڑے رہنے کو کہتے ہیں، جس میں یروشلم کے مرکز میں ایک تقریب میں ہزاروں افراد کی آمد متوقع ہے۔"
+    },
+    {
+      "title": "Una Mullally: 2026 was a year when hope shone through the darkness",
+      "desc": "It was a year when the global youth uprising took hold and there were huge strides in scientific progress",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/opinion/2026/12/21/2026-was-a-year-when-hope-shone-through-the-darkness/",
+      "time": "2026-12-21T06:02:00",
+      "country": "International",
+      "title_ur": "اونا ملالی: 2026 ایک ایسا سال تھا جب اندھیرے میں امید چمکی۔",
+      "desc_ur": "یہ وہ سال تھا جب عالمی سطح پر نوجوانوں کی بغاوت نے زور پکڑا اور سائنسی ترقی میں بہت بڑی پیش رفت ہوئی۔"
+    },
+    {
+      "title": "Gadi Eisenkot says he will not ‘surrender to violence’ following right-wing protests",
+      "desc": "Dozens injured in clashes in Israel over the weekend, with Binyamin Netanyahu blamed as the instigator",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/world/middle-east/2026/12/21/gadi-eisenkot-says-he-will-not-surrender-to-violence-following-right-wing-protests/",
+      "time": "2026-12-21T06:00:01",
+      "country": "Israel",
+      "title_ur": "گاڈی آئزن کوٹ کا کہنا ہے کہ وہ دائیں بازو کے مظاہروں کے بعد ’تشدد کے آگے ہتھیار نہیں ڈالیں گے‘",
+      "desc_ur": "ہفتے کے آخر میں اسرائیل میں جھڑپوں میں درجنوں زخمی، بنیامین نیتن یاہو کو اشتعال انگیزی کا ذمہ دار قرار دیا گیا"
+    },
+    {
+      "title": "Gadi Eisenkot to meet Donald Trump in Florida as both sides seek a reset",
+      "desc": "Iran war will top agenda when Israel’s new prime minister visits Mar-a-Lago, with peace plan for Gaza also up for discussion",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/world/middle-east/2026/12/21/gadi-eisenkot-to-meet-donald-trump-in-florida-as-both-sides-seek-a-reset/",
+      "time": "2026-12-21T06:00:01",
+      "country": "Iran",
+      "title_ur": "گیڈی آئزن کوٹ فلوریڈا میں ڈونلڈ ٹرمپ سے ملاقات کریں گے کیونکہ دونوں فریق دوبارہ ترتیب دینے کے خواہاں ہیں۔",
+      "desc_ur": "جب اسرائیل کے نئے وزیر اعظم مار-ا لاگو کا دورہ کریں گے تو ایران جنگ کا ایجنڈا سرفہرست ہوگا، غزہ کے لیے امن منصوبہ بھی زیر بحث آئے گا۔"
+    },
+    {
+      "title": "Trump Says He Seeks Meeting With Kim Jong Un",
+      "desc": "President Donald Trump said Friday that he plans to meet North Korean leader Kim Jong Un “sometime next year,” even after Kim declined to meet him during Trump’s trip to Shenzhen, China, in November [1][2]. The announcement came while Trump was hosting South …",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-21-trump-seeks-meeting-with-kim-jong-un.html",
+      "time": "2026-12-21T06:00:00",
+      "country": "China",
+      "title_ur": "ٹرمپ کا کہنا ہے کہ وہ کم جونگ ان سے ملاقات کے خواہاں ہیں۔",
+      "desc_ur": "صدر ڈونلڈ ٹرمپ نے جمعہ کو کہا کہ وہ شمالی کوریا کے رہنما کم جونگ اُن سے \"اگلے سال کسی وقت\" ملاقات کرنے کا ارادہ رکھتے ہیں، یہاں تک کہ نومبر میں ٹرمپ کے چین کے شہر شینزین کے دورے کے دوران کم نے ان سے ملنے سے انکار کر دیا تھا [1][2]۔ یہ اعلان اس وقت سامنے آیا جب ٹرمپ جنوبی…"
+    },
+    {
+      "title": "“How did he make this big a mistake?” Incoming Senate chair targets Trump’s Iran war",
+      "desc": "Americans have been paying for the Iran war through rising gas and grocery costs. Senator Chris Coons will prioritize a hearing on the origins of the Iran war. NATO and Gulf allies were shut out of the war decision-making process. Democrats plan to pressure t…",
+      "source": "Naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-21-mistake-senate-chair-trump-iran-war.html",
+      "time": "2026-12-21T06:00:00",
+      "country": "Iran",
+      "title_ur": "’’اس نے اتنی بڑی غلطی کیسے کی؟‘‘ آنے والی سینیٹ کی چیئر ٹرمپ کی ایران جنگ کو نشانہ بناتی ہے۔",
+      "desc_ur": "امریکی گیس اور گروسری کے بڑھتے ہوئے اخراجات کے ذریعے ایران جنگ کی ادائیگی کر رہے ہیں۔ سینیٹر کرس کونز ایران جنگ کی ابتدا کے بارے میں سماعت کو ترجیح دیں گے۔ نیٹو اور خلیجی اتحادیوں کو جنگی فیصلہ سازی کے عمل سے باہر کر دیا گیا۔ ڈیموکریٹس دباؤ ڈالنے کا ارادہ رکھتے ہیں…"
     }
   ],
   "pakistan": [
     {
-      "title": "Punjab: Drug-carrying drones leave Indian state in a grip of fear and addiction",
-      "desc": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "source": "BBC News",
-      "url": "https://www.bbc.com/news/articles/c6pw4grlzepvo",
-      "time": "2026-12-21T00:15:21",
+      "title": "India, Pakistan summon diplomats over fatal border shooting",
+      "desc": "Pakistan’s Foreign Ministry accused Indian border guards of killing a farmer in “unprovoked firing” on Thursday near Kasur in the eastern province of Punjab",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/india-summons-senior-pakistani-diplomat-over-border-intrusion",
+      "time": "2026-12-21T07:02:04",
       "country": "Pakistan",
-      "title_ur": "پنجاب: منشیات لے جانے والے ڈرون بھارتی ریاست کو خوف اور نشے کی لپیٹ میں لے گئے۔",
-      "desc_ur": "جیسے ہی ڈرون پاکستان سے سرحد پار ہیروئن لے جاتے ہیں، ہندوستان کے پنجاب میں خاندان اپنے بچوں کو منشیات کی زیادہ مقدار میں کھو رہے ہیں۔"
+      "title_ur": "بھارت اور پاکستان نے مہلک سرحدی فائرنگ پر سفارتکاروں کو طلب کر لیا۔",
+      "desc_ur": "پاکستان کی وزارت خارجہ نے الزام لگایا ہے کہ ہندوستانی سرحدی محافظوں نے جمعرات کو مشرقی صوبہ پنجاب میں قصور کے قریب \"بلا اشتعال فائرنگ\" میں ایک کسان کو ہلاک کر دیا۔"
     },
     {
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "desc": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "desc": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
-      "time": "2026-12-21T00:12:22",
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o",
+      "time": "2026-12-21T06:24:40",
       "country": "Pakistan",
-      "title_ur": "منشیات لے جانے والے ڈرون ہندوستان کے پنجاب کو خوف اور نشے کی لپیٹ میں لے جاتے ہیں۔",
-      "desc_ur": "جیسے ہی ڈرون پاکستان سے سرحد پار ہیروئن لے جاتے ہیں، ہندوستان کے پنجاب میں خاندان اپنے بچوں کو منشیات کی زیادہ مقدار میں کھو رہے ہیں۔"
+      "title_ur": "'نوجوان مر رہے ہیں': ہیروئن لے جانے والے ڈرون ہندوستان کے پنجاب کے طاعون کے آسمان پر",
+      "desc_ur": "ہندوستان کے پنجاب میں خاندان اپنے بچوں کو منشیات کی زیادہ مقدار میں کھو رہے ہیں کیونکہ ڈرون پاکستان کی سرحد کے پار ہیروئن لے جاتے ہیں۔"
+    },
+    {
+      "title": "Canadian miner Barrick declares force majeure at Reko Diq mine in Pakistan",
+      "desc": "Operations remain suspended following terrorist attack that killed 8 earlier this month",
+      "source": "Nikkei.com",
+      "url": "https://asia.nikkei.com/business/materials/canadian-miner-barrick-declares-force-majeure-at-reko-diq-mine-in-pakistan",
+      "time": "2026-12-21T06:15:16",
+      "country": "Pakistan",
+      "title_ur": "کینیڈین کان کن بیرک نے پاکستان میں ریکوڈک کان میں فورس میجر کا اعلان کیا۔",
+      "desc_ur": "رواں ماہ کے اوائل میں 8 افراد کی ہلاکت کے بعد دہشت گردانہ حملے کے بعد کارروائیاں معطل ہیں۔"
+    },
+    {
+      "title": "HONOR Magic9 Pro Max UAE Pre-Orders Include a Teleconverter",
+      "desc": "UAE buyers can reserve HONOR’s Magic9 Pro Max with a deposit and pay the balance by December 24.\nThe Magic9 Pro Max starts at US$1,225 (AED 4,499) in the UAE, with a monthly payment option and an ARRI Cinema Mode that records up to 4K at 60fps.",
+      "source": "PCMag.com",
+      "url": "https://me.pcmag.com/en/mobile-phones/38880/honor-magic9-pro-max-uae-pre-orders-include-a-teleconverter",
+      "time": "2026-12-21T06:10:34",
+      "country": "Pakistan",
+      "title_ur": "HONOR Magic9 Pro Max UAE کے پری آرڈرز میں ایک Teleconverter شامل ہے۔",
+      "desc_ur": "UAE کے خریدار ڈپازٹ کے ساتھ HONOR's Magic9 Pro Max کو محفوظ کر سکتے ہیں اور 24 دسمبر تک بیلنس ادا کر سکتے ہیں۔\nMagic9 Pro Max UAE میں US$1,225 (AED 4,499) سے شروع ہوتا ہے، ماہانہ ادائیگی کے اختیار اور ARRI سنیما موڈ کے ساتھ جو 60fps پر 4K تک ریکارڈ کرتا ہے۔"
     }
   ],
   "business": {
@@ -186,7 +206,7 @@
       {
         "date": "2026-12-22",
         "day": "منگل",
-        "high": 19,
+        "high": 20,
         "low": 11,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
@@ -196,7 +216,7 @@
         "date": "2026-12-23",
         "day": "بدھ",
         "high": 20,
-        "low": 9,
+        "low": 10,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
         "precip": 0
@@ -204,38 +224,38 @@
       {
         "date": "2026-12-24",
         "day": "جمعرات",
-        "high": 19,
-        "low": 8,
+        "high": 20,
+        "low": 9,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
-        "precip": 2
+        "precip": 0
       },
       {
         "date": "2026-12-25",
         "day": "جمعہ",
         "high": 18,
-        "low": 10,
-        "condition": "Showers",
-        "condition_ur": "بارش",
-        "precip": 46
+        "low": 11,
+        "condition": "Drizzle",
+        "condition_ur": "بوندا باندی",
+        "precip": 40
       },
       {
         "date": "2026-12-26",
         "day": "ہفتہ",
         "high": 19,
-        "low": 12,
-        "condition": "Light Showers",
-        "condition_ur": "ہلکی بارش",
-        "precip": 86
+        "low": 14,
+        "condition": "Showers",
+        "condition_ur": "بارش",
+        "precip": 79
       },
       {
         "date": "2026-12-27",
         "day": "اتوار",
         "high": 18,
         "low": 8,
-        "condition": "Overcast",
-        "condition_ur": "ابر آلود",
-        "precip": 24
+        "condition": "Light Drizzle",
+        "condition_ur": "ہلکی بوندا باندی",
+        "precip": 36
       },
       {
         "date": "2026-12-28",
@@ -244,7 +264,7 @@
         "low": 6,
         "condition": "Clear",
         "condition_ur": "صاف",
-        "precip": 0
+        "precip": 1
       }
     ]
   },
