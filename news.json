@@ -1,217 +1,167 @@
 {
-  "generated": "2026-12-26T04:09:42Z",
+  "generated": "2026-12-26T11:11:10Z",
   "world": [
     {
-      "title": "Israel's greatest threat is enemy from within",
-      "desc": "Netanyahu has proved he is not only unfit to be PM but also unfit to be opposition leader",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.premium/israels-greatest-threat-is-enemy-from-within/000001a2-a96b-da91-afeb-e9ff99550000",
-      "time": "2026-12-25T04:08:26",
-      "country": "Israel",
-      "title_ur": "اسرائیل کا سب سے بڑا خطرہ اندر سے دشمن ہے۔",
-      "desc_ur": "نیتن یاہو نے ثابت کیا ہے کہ وہ نہ صرف وزیراعظم بننے کے لیے نااہل ہیں بلکہ اپوزیشن لیڈر بننے کے لیے بھی نااہل ہیں۔"
-    },
-    {
-      "title": "Eisenkot sounds different on Iran after seeing Trump. Is a bigger attack coming?",
-      "desc": "The wild atmosphere in the streets is already forcing the government to delay moves that were on the agenda, and not only the dismissal of the Shin Bet chief",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-25/ty-article/.highlight/eisenkot-sounds-different-on-iran-after-seeing-trump-is-a-bigger-attack-coming/000001a2-a998-df37-aff6-bbbad6860000",
-      "time": "2026-12-25T04:05:27",
-      "country": "Iran",
-      "title_ur": "آئزن کوٹ ٹرمپ کو دیکھنے کے بعد ایران پر مختلف آوازیں کیا کوئی بڑا حملہ آ رہا ہے؟",
-      "desc_ur": "گلیوں میں جنگلی ماحول پہلے ہی حکومت کو ان اقدامات میں تاخیر پر مجبور کر رہا ہے جو ایجنڈے پر تھے، اور نہ صرف شن بیٹ کے سربراہ کی برطرفی"
-    },
-    {
-      "title": "The Rising Cost of Christmas in America",
-      "desc": "PLEASE DONATE The cost of celebrating Christmas for an American family of four has reached $2,862.81, according to Affinity Federal Credit Union’s Holiday Spending Index. The financial press is reporting that this represents an increase of only 1.2% over last…",
-      "source": "Lewrockwell.com",
-      "url": "https://www.lewrockwell.com/2026/12/martin-armstrong/the-rising-cost-of-christmas-in-america/",
-      "time": "2026-12-25T04:01:00",
+      "title": "How Countries Navigated Washington’s Absence in 2026",
+      "desc": "Middle powers banded together—but they have also unintentionally driven disorder.",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/12/25/us-absence-global-order-middle-powers-trump/",
+      "time": "2026-12-25T11:00:20",
       "country": "US",
-      "title_ur": "امریکہ میں کرسمس کی بڑھتی ہوئی قیمت",
-      "desc_ur": "براہ کرم عطیہ کریں چار افراد کے ایک امریکی خاندان کے لیے کرسمس منانے کی لاگت $2,862.81 تک پہنچ گئی ہے، Affinity Federal Credit Union کے Holiday Spending Index کے مطابق۔ مالیاتی پریس رپورٹ کر رہا ہے کہ یہ گزشتہ کے مقابلے میں صرف 1.2 فیصد اضافہ کی نمائندگی کرتا ہے…"
+      "title_ur": "کس طرح ممالک نے 2026 میں واشنگٹن کی غیر موجودگی کو نیویگیٹ کیا۔",
+      "desc_ur": "درمیانی طاقتیں ایک دوسرے کے ساتھ جڑی ہوئی ہیں — لیکن ان میں غیر ارادی طور پر خرابی پیدا ہوئی ہے۔"
     },
     {
-      "title": "Trump praises potential 2028 GOP candidate John McEntee — but urges him to ‘change’ Iran stance",
-      "desc": "President Donald Trump praised potential 2028 GOP contender John McEntee but warned his former aide to change his stance on Iran policy.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/24/us-news/trump-praises-potential-2028-gop-candidate-john-mcentee/",
-      "time": "2026-12-25T03:50:44",
-      "country": "Iran",
-      "title_ur": "ٹرمپ نے 2028 کے ممکنہ GOP امیدوار جان مکینٹی کی تعریف کی - لیکن ان سے ایران کے موقف کو 'تبدیل' کرنے کی تاکید کی",
-      "desc_ur": "صدر ڈونلڈ ٹرمپ نے 2028 کے GOP کے ممکنہ دعویدار جان مکینٹی کی تعریف کی لیکن اپنے سابق معاون کو خبردار کیا کہ وہ ایران پالیسی پر اپنا موقف تبدیل کریں۔"
-    },
-    {
-      "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-      "desc": "Gadi Eisenkot's office said he 'emphasised that he intends to work to ensure broad American support for Israel.'",
-      "source": "Free Malaysia Today",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties",
-      "time": "2026-12-25T03:41:39",
-      "country": "Israel",
-      "title_ur": "اسرائیلی وزیر اعظم آئزن کوٹ تعلقات کو بحال کرنے کے لیے ڈیموکریٹس جیفریز، شومر سے بات کر رہے ہیں",
-      "desc_ur": "Gadi Eisenkot کے دفتر نے کہا کہ انہوں نے 'اس بات پر زور دیا کہ وہ اسرائیل کے لیے وسیع امریکی حمایت کو یقینی بنانے کے لیے کام کرنے کا ارادہ رکھتے ہیں۔'"
-    },
-    {
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "desc": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-      "time": "2026-12-25T03:16:22",
-      "country": "Russia",
-      "title_ur": "پوپ نے یوکرین اور روس میں جنگ بندی کے دوران 'کرسمس کی امن' کے لیے دعا کی۔",
-      "desc_ur": "پوپ کے تبصرے ایسے وقت میں سامنے آئے ہیں جب روس اور یوکرین کے درمیان کرسمس کی 48 گھنٹے کی جنگ بندی بڑی حد تک برقرار ہے۔"
-    },
-    {
-      "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-      "desc": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel",
-      "time": "2026-12-25T03:07:41",
-      "country": "Israel",
-      "title_ur": "آئزن کوٹ نے اعلیٰ امریکی ڈیموکریٹس کے ساتھ بات چیت کی، اسرائیل کے لیے 'وسیع' حمایت حاصل کی۔",
-      "desc_ur": "آئزن کوٹ نے ڈیموکریٹ قیادت سے الگ بات کی، غزہ کے لیے ٹرمپ کے 20 نکاتی منصوبے کے عزم کا اعادہ کیا۔"
-    },
-    {
-      "title": "Boxing Day test: Mitchell Santner’s sacrifice pays off, arrives in Australia to join Black Caps’ push for series win",
-      "desc": "The 35-year-old rejected hundreds of thousands of dollars to commit to facing Australia.",
-      "source": "New Zealand Herald",
-      "url": "https://www.nzherald.co.nz/sport/boxing-day-test-mitchell-santners-sacrifice-pays-off-arrives-in-australia-in-black-caps-push-for-series-win/QGQKPQ2Q4BHYJAV24BZPPWJMFY/",
-      "time": "2026-12-25T03:01:00",
-      "country": "US",
-      "title_ur": "باکسنگ ڈے ٹیسٹ: مچل سینٹنر کی قربانی رنگ لائی، سیریز جیتنے کے لیے بلیک کیپس کے دباؤ میں شامل ہونے کے لیے آسٹریلیا پہنچ گئے",
-      "desc_ur": "35 سالہ نوجوان نے آسٹریلیا کا سامنا کرنے کے لیے لاکھوں ڈالرز کو مسترد کر دیا۔"
-    },
-    {
-      "title": "Iran denies cyberattacks on France after Macron confrontation",
-      "desc": "Iranian President Masoud Pezeshkian denies responsibility for cyberattacks targeting France after Macron demands an immediate end to Tehran's hostile actions.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439519",
-      "time": "2026-12-25T02:55:15",
-      "country": "Iran",
-      "title_ur": "ایران نے میکرون کے تصادم کے بعد فرانس پر سائبر حملوں کی تردید کی ہے۔",
-      "desc_ur": "میکرون کی جانب سے تہران کے معاندانہ اقدامات کو فوری طور پر بند کرنے کے مطالبے کے بعد ایرانی صدر مسعود پیزشکیان نے فرانس کو نشانہ بنانے والے سائبر حملوں کی ذمہ داری سے انکار کیا۔"
-    },
-    {
-      "title": "India’s teenage sporting stars rewrite records and conquer 2026",
-      "desc": "From cricket and archery to squash, badminton, tennis and motorsport, young Indian athletes delivered historic victories and record-breaking performances.",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/news/sports/indias-teenage-sporting-stars-rewrite-records-and-conquer-2026/article71855438.ece",
-      "time": "2026-12-25T02:53:00",
-      "country": "India",
-      "title_ur": "ہندوستان کے نوعمر کھیل کے ستارے ریکارڈ دوبارہ لکھتے ہیں اور 2026 کو فتح کرتے ہیں۔",
-      "desc_ur": "کرکٹ اور تیر اندازی سے لے کر اسکواش، بیڈمنٹن، ٹینس اور موٹرسپورٹ تک، نوجوان ہندوستانی کھلاڑیوں نے تاریخی فتوحات اور ریکارڈ ساز کارکردگی کا مظاہرہ کیا۔"
-    },
-    {
-      "title": "Iraq estimates losses from attacks on its tankers in Persian Gulf at over $700 million",
-      "desc": "Iraqi officials’ comments come amid an escalation in attacks on oil tankers carrying crude in the Gulf\nThe post Iraq estimates losses from attacks on its tankers in Persian Gulf at over $700 million appeared first on ProtoThema English.",
-      "source": "Protothema.gr",
-      "url": "https://en.protothema.gr/2026/12/25/iraq-estimates-losses-from-attacks-on-its-tankers-in-persian-gulf-at-over-700-million/",
-      "time": "2026-12-25T02:18:38",
-      "country": "Iraq",
-      "title_ur": "عراق نے خلیج فارس میں اپنے ٹینکروں پر حملوں سے ہونے والے نقصانات کا تخمینہ 700 ملین ڈالر سے زیادہ ہے۔",
-      "desc_ur": "عراقی حکام کے تبصرے خلیج میں خام تیل لے جانے والے آئل ٹینکروں پر حملوں میں اضافے کے درمیان سامنے آئے ہیں۔\nThe post عراق نے خلیج فارس میں اپنے ٹینکروں پر حملوں سے 700 ملین ڈالر سے زائد کے نقصانات کا تخمینہ لگایا appeared first on ProtoThema English."
-    },
-    {
-      "title": "Trump says he likes John McEntee but questions 2028 hopeful's position on Iran",
-      "desc": "WEST PALM BEACH, Fla. (AP) — President Donald Trump said Thursday that he likes potential GOP presidential hopeful John McEntee, but that they sharply disagree on Iran policy.\n Trump said he had admonished his former aide in a phone call, \"You’ve got to get y…",
+      "title": "Appeals for unity in 'complicated' world...",
+      "desc": "VATICAN CITY, Dec 24 (Reuters) - Pope Leo on Thursday lamented the \"tangled threads\" of world affairs as he compared current geopolitical tensions to ‌those...",
       "source": "Yahoo Entertainment",
-      "url": "https://www.yahoo.com/news/politics/articles/trump-says-likes-john-mcentee-021045162.html",
-      "time": "2026-12-25T02:10:45",
-      "country": "Iran",
-      "title_ur": "ٹرمپ کا کہنا ہے کہ وہ جان مکینٹی کو پسند کرتے ہیں لیکن ایران کے بارے میں 2028 کے امید مند کے موقف پر سوال اٹھاتے ہیں۔",
-      "desc_ur": "ویسٹ پام بیچ، فلا (اے پی) — صدر ڈونلڈ ٹرمپ نے جمعرات کو کہا کہ وہ GOP کے ممکنہ صدارتی امیدوار جان میک اینٹی کو پسند کرتے ہیں، لیکن وہ ایران کی پالیسی سے سخت اختلاف کرتے ہیں۔\n ٹرمپ نے کہا کہ انہوں نے ایک فون کال میں اپنے سابق معاون کو نصیحت کی تھی، \"آپ کو حاصل کرنا ہوگا…"
+      "url": "https://www.yahoo.com/news/world/articles/pope-leo-christmas-eve-appeals-215237214.html",
+      "time": "2026-12-25T11:00:14",
+      "country": "Europe",
+      "title_ur": "'پیچیدہ' دنیا میں اتحاد کی اپیل...",
+      "desc_ur": "ویٹیکن سٹی، 24 دسمبر (رائٹرز) - پوپ لیو نے جمعرات کو عالمی معاملات کے \"الجھے ہوئے دھاگوں\" پر افسوس کا اظہار کیا کیونکہ انہوں نے موجودہ جغرافیائی سیاسی تناؤ کا موازنہ ان لوگوں سے کیا ہے۔"
     },
     {
-      "title": "Modi honors heroic pilot who saved Israeli passengers",
-      "desc": "Indian Prime Minister Narendra Modi meets Captain Smit Machchhar, praising his extraordinary courage in thwarting a terror attack on a Tel Aviv-bound flight.",
+      "title": "What Has Trump’s Trade War Ever Done For Us?",
+      "desc": "Two years of ever-expanding tariffs haven't achieved the administration's goals.",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/",
+      "time": "2026-12-25T11:00:04",
+      "country": "US",
+      "title_ur": "ٹرمپ کی تجارتی جنگ نے ہمارے لیے کیا کیا ہے؟",
+      "desc_ur": "مسلسل بڑھتے ہوئے ٹیرف کے دو سالوں نے انتظامیہ کے اہداف حاصل نہیں کیے ہیں۔"
+    },
+    {
+      "title": "Florida places sanctions on Ireland over ban on goods from Israeli settlements",
+      "desc": "US state’s €200bn pension fund will no longer be able to invest in Irish government bonds",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/politics/2026/12/25/florida-places-sanctions-on-ireland-over-ban-on-goods-from-israeli-settlements/",
+      "time": "2026-12-25T11:00:00",
+      "country": "Israel",
+      "title_ur": "فلوریڈا نے آئرلینڈ پر اسرائیلی بستیوں سے سامان لانے پر پابندی عائد کردی",
+      "desc_ur": "امریکی ریاست کا 200bn کا پنشن فنڈ اب آئرش حکومت کے بانڈز میں سرمایہ کاری نہیں کر سکے گا"
+    },
+    {
+      "title": "2026 In 20 Crazy Market Stats That Never Happened Before",
+      "desc": "2026 In 20 Crazy Market Stats That Never Happened Before\n\n Pull up a one-year chart of the S&P 500 on New Year's Eve and 2026 will look like a year in which not much happened. The index is up 6.7% through Friday, a little better than cash and a little worse t…",
+      "source": "Zerohedge.com",
+      "url": "https://www.zerohedge.com/markets/2026-20-crazy-market-stats-never-happened",
+      "time": "2026-12-25T11:00:00",
+      "country": "International",
+      "title_ur": "2026 میں 20 کریزی مارکیٹ کے اعدادوشمار جو پہلے کبھی نہیں ہوئے تھے۔",
+      "desc_ur": "2026 میں 20 کریزی مارکیٹ کے اعدادوشمار جو پہلے کبھی نہیں ہوئے تھے۔\n\n نئے سال کے موقع پر S&P 500 کا ایک سال کا چارٹ کھینچیں اور 2026 ایک سال جیسا نظر آئے گا جس میں زیادہ کچھ نہیں ہوا۔ جمعہ تک انڈیکس 6.7 فیصد اوپر ہے، نقد رقم سے تھوڑا بہتر اور قدرے بدتر…"
+    },
+    {
+      "title": "All-Area Football Team: Juniors lead way in underclass-heavy first team",
+      "desc": "The 2026 Orlando Sentinel All-Area football team is loaded with a talented list of underclassmen, with 10 juniors and a sophomore on the list of selections to the first team. There are seven players who are repeat selections from last year’s list with quarter…",
+      "source": "Orlando Sentinel",
+      "url": "https://www.orlandosentinel.com/2026/12/25/all-area-football-team-juniors-lead-way-in-underclass-heavy-first-team/",
+      "time": "2026-12-25T11:00:00",
+      "country": "International",
+      "title_ur": "آل ایریا فٹ بال ٹیم: جونیئرز انڈر کلاس ہیوی فرسٹ ٹیم میں آگے ہیں۔",
+      "desc_ur": "2026 اورلینڈو سینٹینیل آل ایریا فٹ بال ٹیم انڈر کلاس مینوں کی ایک باصلاحیت فہرست سے بھری ہوئی ہے، جس میں 10 جونیئر اور ایک سوفومور پہلی ٹیم کے انتخاب کی فہرست میں شامل ہے۔ سات ایسے کھلاڑی ہیں جو پچھلے سال کی فہرست سے سہ ماہی کے ساتھ دوبارہ انتخاب کر رہے ہیں…"
+    },
+    {
+      "title": "How Pope Leo XIV Filled the Vacuum of Moral Authority",
+      "desc": "Earlier this year, the United States “celebrated” its 250th birthday. I say “celebrated” because it did not feel like much of a celebration. In addition to his other crimes, President Donald Trump personally commandeered the resources and events that Congress…",
+      "source": "The New Republic",
+      "url": "https://newrepublic.com/article/219341/pope-leo-xiv-citizen-year",
+      "time": "2026-12-25T11:00:00",
+      "country": "US",
+      "title_ur": "پوپ لیو XIV نے اخلاقی اتھارٹی کے خلا کو کیسے پُر کیا۔",
+      "desc_ur": "اس سال کے شروع میں، ریاستہائے متحدہ نے اپنی 250 ویں سالگرہ \"منائی\"۔ میں \"منایا\" کہتا ہوں کیونکہ یہ جشن کی طرح محسوس نہیں ہوتا تھا۔ اپنے دیگر جرائم کے علاوہ، صدر ڈونلڈ ٹرمپ نے ذاتی طور پر ان وسائل اور واقعات کی کمانڈ کی جو کانگریس…"
+    },
+    {
+      "title": "‘Because I’m in it’: Trump reminds first lady why Home Alone 2 is better than the original",
+      "desc": "US president spoke to children over the phone for Christmas, mistakenly telling them he was in the White House",
+      "source": "The Irish Times",
+      "url": "https://www.irishtimes.com/world/us/2026/12/25/because-im-in-it-trump-reminds-first-lady-why-home-alone-2-is-better-than-the-original/",
+      "time": "2026-12-25T10:52:37",
+      "country": "US",
+      "title_ur": "'کیونکہ میں اس میں ہوں': ٹرمپ نے خاتون اول کو یاد دلایا کہ ہوم الون 2 اصل سے بہتر کیوں ہے",
+      "desc_ur": "امریکی صدر نے کرسمس کے موقع پر بچوں سے فون پر بات کی، غلطی سے یہ کہہ دیا کہ وہ وائٹ ہاؤس میں ہیں۔"
+    },
+    {
+      "title": "The Kingship in Israel",
+      "desc": "Ya’akov’s prophecies here pertain not to the end of days in the sense of the times of mashiach, but rather to various events which happened at different times throughout Jewish history.",
       "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439517",
-      "time": "2026-12-25T02:08:22",
-      "country": "Iran",
-      "title_ur": "مودی نے بہادر پائلٹ کو خراج تحسین پیش کیا جس نے اسرائیلی مسافروں کو بچایا",
-      "desc_ur": "ہندوستانی وزیر اعظم نریندر مودی نے کیپٹن سمٹ مچھر سے ملاقات کی، تل ابیب جانے والی پرواز پر دہشت گردانہ حملے کو ناکام بنانے میں ان کی غیر معمولی ہمت کی تعریف کی۔"
+      "url": "https://www.israelnationalnews.com/news/439551",
+      "time": "2026-12-25T10:50:06",
+      "country": "Israel",
+      "title_ur": "اسرائیل میں بادشاہت",
+      "desc_ur": "یہاں یعقوف کی پیشین گوئیاں مشیخ کے زمانے کے معنی میں ایام کے اختتام سے متعلق نہیں ہیں، بلکہ مختلف واقعات سے متعلق ہیں جو یہودی تاریخ میں مختلف اوقات میں پیش آئے تھے۔"
     },
     {
-      "title": "(VIDEO) Trump Responds to Reports About Nvidia Chips Found in Iranian Drones: “The Chip Isn’t Working Very Well… They’re Not Doing Much Damage”",
-      "desc": "President Trump on Thursday shrugged off reports that Iran had obtained and used Nvidia chips in military drones that attacked US forces, telling reporters that the older chips weren't \"very good.\" According to the New York Times, Iranian-made drones intercep…",
-      "source": "Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/12/video-trump-responds-reports-about-nvidia-chips-found/",
-      "time": "2026-12-25T02:00:03",
+      "title": "Israel to open Morocco consulate in disputed Western Sahara, Yair Lapid says",
+      "desc": "The foreign minister said Israel had worked with Washington to expand recognition of Moroccan sovereignty over the disputed territory and accused Algeria and Iran of spreading disinformation",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.premium/israel-to-open-morocco-consulate-in-disputed-western-sahara-yair-lapid-says/000001a2-ac8e-de81-a5e2-ad8f1f6c0000",
+      "time": "2026-12-25T10:47:41",
       "country": "Iran",
-      "title_ur": "(ویڈیو) ٹرمپ نے ایرانی ڈرونز میں پائے جانے والے Nvidia چپس کے بارے میں رپورٹس کا جواب دیا: \"چپ بہت اچھی طرح سے کام نہیں کر رہی ہے… وہ زیادہ نقصان نہیں پہنچا رہے ہیں\"",
-      "desc_ur": "صدر ٹرمپ نے جمعرات کو ان خبروں کو مسترد کر دیا کہ ایران نے امریکی افواج پر حملہ کرنے والے فوجی ڈرونز میں Nvidia چپس حاصل کیں اور استعمال کیں، صحافیوں کو بتایا کہ پرانی چپس \"بہت اچھی\" نہیں تھیں۔ نیویارک ٹائمز کے مطابق ایرانی ساختہ ڈرونز نے مداخلت کی…"
+      "title_ur": "Yair Lapid کا کہنا ہے کہ اسرائیل متنازع مغربی صحارا میں مراکش کا قونصل خانہ کھولے گا۔",
+      "desc_ur": "وزیر خارجہ نے کہا کہ اسرائیل نے متنازع علاقے پر مراکش کی خودمختاری کو تسلیم کرنے کے لیے واشنگٹن کے ساتھ مل کر کام کیا ہے اور الجزائر اور ایران پر غلط معلومات پھیلانے کا الزام لگایا ہے۔"
     },
     {
-      "title": "Pope hopes 'peace of Christmas' will spread around the world",
-      "desc": "While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine.",
-      "source": "ABC News (AU)",
-      "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
-      "time": "2026-12-25T01:53:12",
-      "country": "UK",
-      "title_ur": "پوپ کو امید ہے کہ 'کرسمس کا امن' پوری دنیا میں پھیل جائے گا۔",
-      "desc_ur": "جہاں بیت المقدس میں لوگوں نے برسوں کی جنگ کے بعد ایک بہتر مستقبل کی امیدوں کے ساتھ جشن منایا ہے، کرسمس یوکرین میں لڑائی میں وقفہ لے کر آئی ہے۔"
+      "title": "Trump’s farm bill lets farmers borrow nearly twice as much, just as their debt heads for $607 billion",
+      "desc": "The cap on a direct USDA operating loan jumps to $750,000 from $400,000, while farm income is forecast to fall nearly 15% after inflation.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/25/trump-farm-bill-loan-limits-farm-debt-beef-labels/",
+      "time": "2026-12-25T10:42:00",
+      "country": "US",
+      "title_ur": "ٹرمپ کا فارم بل کسانوں کو تقریباً دوگنا قرضہ لینے دیتا ہے، بالکل اسی طرح جیسے ان کا قرض 607 بلین ڈالر کا ہے۔",
+      "desc_ur": "براہ راست USDA آپریٹنگ لون کی حد $400,000 سے بڑھ کر $750,000 ہو جاتی ہے، جبکہ زرعی آمدنی میں افراط زر کے بعد تقریباً 15% گرنے کی پیش گوئی کی جاتی ہے۔"
+    },
+    {
+      "title": "Christmas: Cleric urges leaders to improve Nigerians’ welfare",
+      "desc": "Baba Aladura Elder Israel Akinadewo, in his Christmas message, urges Nigerians to embrace unity and calls on leaders to practise servant leadership.\n\nRead More: https://punchng.com/christmas-cleric-urges-leaders-to-improve-nigerians-welfare/",
+      "source": "The Punch",
+      "url": "https://punchng.com/christmas-cleric-urges-leaders-to-improve-nigerians-welfare/",
+      "time": "2026-12-25T10:40:22",
+      "country": "Israel",
+      "title_ur": "کرسمس: مولوی نے رہنماؤں پر زور دیا کہ وہ نائیجیرین کی فلاح و بہبود کو بہتر بنائیں",
+      "desc_ur": "بابا الادورا ایلڈر اسرائیل اکیناڈیو، اپنے کرسمس کے پیغام میں، نائیجیریا کے باشندوں سے اتحاد کو اپنانے کی تلقین کرتے ہیں اور رہنماؤں سے خدمت گزار قیادت پر عمل کرنے کی اپیل کرتے ہیں۔\n\nمزید پڑھیں: https://punchng.com/christmas-cleric-urges-leaders-to-improve-nigerians-welfare/"
+    },
+    {
+      "title": "Australia cricket team Boxing Day Test record at the MCG by opponent",
+      "desc": "Australia’s complete Boxing Day Test record at the MCG broken down by opponent, including wins, losses and draws across cricket history.",
+      "source": "Cricketnews.com",
+      "url": "https://www.cricketnews.com/en/cricket/news/australia-cricket-team-boxing-day-test-record-mcg-opponent-list/82f41f5f1845193bb225615d",
+      "time": "2026-12-25T10:40:00",
+      "country": "US",
+      "title_ur": "آسٹریلوی کرکٹ ٹیم کا باکسنگ ڈے ٹیسٹ ایم سی جی میں حریف کے ذریعے ریکارڈ",
+      "desc_ur": "MCG میں آسٹریلیا کا باکسنگ ڈے ٹیسٹ کا مکمل ریکارڈ حریف کے ذریعے ٹوٹ گیا، جس میں کرکٹ کی تاریخ میں جیت، ہار اور ڈرا شامل ہیں۔"
+    },
+    {
+      "title": "Israel flouting Trump’s Gaza peace deal – Guardian",
+      "desc": "Israel has failed to meet its humanitarian commitments under Trump’s Gaza peace plan for months, leaving Palestinians exposed to hunger and deadly cold",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/650568-israel-gaza-aid-trump-peace-deal-violations/",
+      "time": "2026-12-25T10:37:37",
+      "country": "Israel",
+      "title_ur": "اسرائیل ٹرمپ کے غزہ امن معاہدے کی خلاف ورزی کر رہا ہے – گارڈین",
+      "desc_ur": "اسرائیل مہینوں سے ٹرمپ کے غزہ امن منصوبے کے تحت اپنے انسانی وعدوں کو پورا کرنے میں ناکام رہا ہے، جس سے فلسطینیوں کو بھوک اور مہلک سردی کا سامنا ہے۔"
+    },
+    {
+      "title": "What’s behind a viral photo Israeli officers took with elderly Palestinian?",
+      "desc": "A selfie two Israeli border police officers took with a slumped Palestinian woman renews scrutiny of abusive posts.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian",
+      "time": "2026-12-25T10:37:24",
+      "country": "Israel",
+      "title_ur": "اسرائیلی افسران کی بزرگ فلسطینی کے ساتھ وائرل ہونے والی تصویر کے پیچھے کیا ہے؟",
+      "desc_ur": "اسرائیلی سرحدی پولیس کے دو اہلکاروں کی ایک فلسطینی خاتون کے ساتھ لی گئی ایک سیلفی نے توہین آمیز پوسٹوں کی جانچ کی تجدید کی ہے۔"
     }
   ],
   "pakistan": [
     {
-      "title": "Bessent challenges IRGC leaders: Come out and face Iran's economic collapse",
-      "desc": "US Treasury Secretary Scott Bessent urges IRGC leaders to emerge from hiding, blaming their corruption and mismanagement for Iran's economic collapse.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439521",
-      "time": "2026-12-25T03:37:28",
+      "title": "Punjab announces winter vacation in schools from December 25; classes to resume on January 4",
+      "desc": "All Punjab schools will observe winter vacations statewide from December 25 through January 3, 2027. Education Minister Harjot Singh Bains said the order covers government, aided, recognised and private schools. Schools will reopen Monday, January 4, 2027, af…",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/education/news/punjab-announces-winter-vacation-in-schools-from-december-25-classes-to-resume-on-january-4/articleshow/137035856.cms",
+      "time": "2026-12-25T08:14:15",
       "country": "Pakistan",
-      "title_ur": "بیسنٹ نے آئی آر جی سی کے رہنماؤں کو چیلنج کیا: باہر نکلیں اور ایران کی اقتصادی تباہی کا سامنا کریں۔",
-      "desc_ur": "امریکی وزیر خزانہ سکاٹ بیسنٹ نے IRGC کے رہنماؤں پر زور دیا کہ وہ ایران کی اقتصادی تباہی کے لیے اپنی بدعنوانی اور بدانتظامی کو ذمہ دار ٹھہراتے ہوئے روپوش ہو جائیں۔"
-    },
-    {
-      "title": "IndiGo extends Riyadh flight suspension until January 15; Dammam services to resume on January 7",
-      "desc": "IndiGo and Akasa Air extend Saudi routes suspensions due to security concerns, with Riyadh/Dammam/Jeddah updates and resumption dates.",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/indigo-extends-riyadh-flight-suspension-until-january-15-dammam-services-to-resume-on-january-7/article71855498.ece",
-      "time": "2026-12-25T03:17:07",
-      "country": "Pakistan",
-      "title_ur": "IndiGo نے ریاض فلائٹ کی معطلی میں 15 جنوری تک توسیع کردی۔ دمام سروسز 7 جنوری سے دوبارہ شروع ہوں گی۔",
-      "desc_ur": "IndiGo اور Akasa Air نے ریاض/دمام/جدہ اپ ڈیٹس اور دوبارہ شروع ہونے کی تاریخوں کے ساتھ، سیکورٹی خدشات کی وجہ سے سعودی روٹس کی معطلی میں توسیع کی ہے۔"
-    },
-    {
-      "title": "Despite Liberman's directive, Zini delays resumption of administrative detention of Jews",
-      "desc": "Shin Bet chief David Zini is delaying recommendations for administrative detention orders against Jews despite Defense Minister Liberman's directive a week ago.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439520",
-      "time": "2026-12-25T03:14:00",
-      "country": "Pakistan",
-      "title_ur": "لبرمین کی ہدایت کے باوجود، زینی نے یہودیوں کی انتظامی حراست کو دوبارہ شروع کرنے میں تاخیر کی",
-      "desc_ur": "شن بیٹ کے سربراہ ڈیوڈ زینی ایک ہفتہ قبل وزیر دفاع لبرمین کی ہدایت کے باوجود یہودیوں کے خلاف انتظامی حراست کے احکامات کی سفارشات میں تاخیر کر رہے ہیں۔"
-    },
-    {
-      "title": "Maldives president pushes to revive South Asian economic bloc",
-      "desc": "BANGKOK -- The president of the Maldives is looking to breathe fresh life into a South Asian economic and political bloc that has been largely dormant for over a decade due to tensions between India and Pakistan, and is touting himself as a potential mediator…",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/8700481a0df13c8c",
-      "time": "2026-12-25T02:23:04",
-      "country": "Pakistan",
-      "title_ur": "مالدیپ کے صدر نے جنوبی ایشیائی اقتصادی بلاک کی بحالی پر زور دیا۔",
-      "desc_ur": "بنکاک -- مالدیپ کے صدر جنوبی ایشیائی اقتصادی اور سیاسی بلاک میں نئی ​​زندگی کا سانس لینے کے درپے ہیں جو ایک دہائی سے زیادہ عرصے سے ہندوستان اور پاکستان کے درمیان کشیدگی کی وجہ سے غیر فعال ہے، اور خود کو ایک ممکنہ ثالث کے طور پر پیش کر رہا ہے…"
-    },
-    {
-      "title": "Full flights and higher fares this Christmas: The five European cities Greeks favour most",
-      "desc": "Demand for air travel remains strong, with Greeks opting for Rome, London, Budapest, Vienna and Paris – Airfares expected to rise by 10% to 15% in 2027\nThe post Full flights and higher fares this Christmas: The five European cities Greeks favour most appeared…",
-      "source": "Protothema.gr",
-      "url": "https://en.protothema.gr/2026/12/25/full-flights-and-higher-fares-this-christmas-the-five-european-cities-greeks-favour-most/",
-      "time": "2026-12-25T02:08:23",
-      "country": "Pakistan",
-      "title_ur": "اس کرسمس میں مکمل پروازیں اور زیادہ کرایے: پانچ یورپی شہر یونانی سب سے زیادہ پسند کرتے ہیں۔",
-      "desc_ur": "ہوائی سفر کی مانگ مضبوط ہے، یونانیوں نے روم، لندن، بوڈاپیسٹ، ویانا اور پیرس کا انتخاب کیا ہے - 2027 میں ہوائی کرایوں میں 10% سے 15% تک اضافہ متوقع ہے\nThe post اس کرسمس میں مکمل پروازیں اور زیادہ کرایے: پانچ یورپی شہر یونانی سب سے زیادہ پسند کرتے ہیں"
-    },
-    {
-      "title": "Group Pushing To \"Freeze\" US AI & Unleash Protests Has Pakistan Link, Raising Foreign Influence Concerns",
-      "desc": "Group Pushing To \"Freeze\" US AI & Unleash Protests Has Pakistan Link, Raising Foreign Influence Concerns\n \nThe AI doomerism information operation bears remarkable similarities to the fear-based climate crisis propaganda driven by left-wing nonprofits and alig…",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/1f73244f740597b1",
-      "time": "2026-12-25T02:07:35",
-      "country": "Pakistan",
-      "title_ur": "گروپ یو ایس اے آئی کو \"منجمد\" کرنے پر زور دے رہا ہے اور مظاہروں کا آغاز پاکستان سے تعلق رکھتا ہے، غیر ملکی اثر و رسوخ کے خدشات کو بڑھا رہا ہے",
-      "desc_ur": "گروپ یو ایس اے آئی کو \"منجمد\" کرنے پر زور دے رہا ہے اور مظاہروں کا آغاز پاکستان سے تعلق رکھتا ہے، غیر ملکی اثر و رسوخ کے خدشات کو بڑھا رہا ہے\n \nAI ڈومرزم انفارمیشن آپریشن خوف پر مبنی آب و ہوا کے بحران کے پروپیگنڈے کے ساتھ نمایاں مماثلت رکھتا ہے جو بائیں بازو کی غیر منفعتی تنظیموں اور علیگ…"
+      "title_ur": "پنجاب کے سکولوں میں 25 دسمبر سے موسم سرما کی تعطیلات کا اعلان کلاسز 4 جنوری کو دوبارہ شروع ہوں گی۔",
+      "desc_ur": "پنجاب کے تمام اسکول 25 دسمبر سے 3 جنوری 2027 تک ریاست بھر میں موسم سرما کی تعطیلات منائیں گے۔ اسکول پیر، جنوری 4، 2027 کو دوبارہ کھلیں گے، AF…"
     }
   ],
   "business": {
@@ -226,17 +176,17 @@
       {
         "date": "2026-12-26",
         "day": "ہفتہ",
-        "high": 19,
+        "high": 18,
         "low": 12,
         "condition": "Light Showers",
         "condition_ur": "ہلکی بارش",
-        "precip": 98
+        "precip": 100
       },
       {
         "date": "2026-12-27",
         "day": "اتوار",
         "high": 18,
-        "low": 10,
+        "low": 8,
         "condition": "Foggy",
         "condition_ur": "دھند",
         "precip": 4
@@ -245,16 +195,16 @@
         "date": "2026-12-28",
         "day": "پیر",
         "high": 16,
-        "low": 6,
-        "condition": "Foggy",
-        "condition_ur": "دھند",
+        "low": 7,
+        "condition": "Clear",
+        "condition_ur": "صاف",
         "precip": 0
       },
       {
         "date": "2026-12-29",
         "day": "منگل",
         "high": 15,
-        "low": 6,
+        "low": 5,
         "condition": "Clear",
         "condition_ur": "صاف",
         "precip": 0
@@ -262,7 +212,7 @@
       {
         "date": "2026-12-30",
         "day": "بدھ",
-        "high": 14,
+        "high": 15,
         "low": 5,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
@@ -271,7 +221,7 @@
       {
         "date": "2026-12-31",
         "day": "جمعرات",
-        "high": 16,
+        "high": 17,
         "low": 5,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
