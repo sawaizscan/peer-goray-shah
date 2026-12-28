@@ -1,193 +1,173 @@
 {
-  "generated": "2026-12-27T22:44:46Z",
+  "generated": "2026-12-28T02:35:45Z",
   "world": [
     {
-      "title": "IDF targets Hezbollah military chief in major strike near Beirut",
-      "desc": "Hezbollah Chief of Staff Bilal Abu Issa was struck in a hideout in Mount Lebanon in order to prevent an \"immediate threat,\" the IDF announced in a post on X.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/26/world-news/israel-targets-hezbollah-chief-of-staff-bilal-abu-issa-in-airstrike-near-beirut/",
-      "time": "2026-12-26T22:36:59",
-      "country": "Lebanon",
-      "title_ur": "آئی ڈی ایف نے بیروت کے قریب حزب اللہ کے فوجی سربراہ کو ایک بڑا حملہ کیا۔",
-      "desc_ur": "آئی ڈی ایف نے X پر ایک پوسٹ میں اعلان کیا کہ حزب اللہ کے چیف آف اسٹاف بلال ابو عیسیٰ کو \"فوری خطرے\" سے بچنے کے لیے ماؤنٹ لبنان میں ایک ٹھکانے پر حملہ کیا گیا۔"
-    },
-    {
-      "title": "Israel says it targeted Hezbollah's chief of staff in strike",
-      "desc": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
-      "time": "2026-12-26T22:32:03",
-      "country": "Israel",
-      "title_ur": "اسرائیل کا کہنا ہے کہ اس نے حملے میں حزب اللہ کے چیف آف اسٹاف کو نشانہ بنایا",
-      "desc_ur": "اسرائیلی فوج نے ہفتے کے روز کہا کہ اس نے لبنانی دارالحکومت بیروت کے جنوب میں ایک فضائی حملے میں عسکریت پسند گروپ حزب اللہ کے عسکری ونگ کے سربراہ کو نشانہ بنایا۔"
-    },
-    {
-      "title": "Vandals Burn Christmas Tree, Threaten “Infidels” at Syrian Church a Day After Trump Praises al-Sharaa",
-      "desc": "Vandals burned a Christmas tree, wrecked a nativity scene and painted threats against Christians at a Greek Orthodox church outside Damascus, two days before Christmas and one day after President Trump praised Syrian leader Ahmed al-Sharaa.\nThe post Vandals B…",
-      "source": "Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/12/vandals-burn-christmas-tree-threaten-infidels-syrian-church/",
-      "time": "2026-12-26T22:20:01",
-      "country": "US",
-      "title_ur": "ٹرمپ کے الشارع کی تعریف کے ایک دن بعد شامی چرچ میں توڑ پھوڑ کرنے والوں نے کرسمس ٹری کو جلایا، \"کافروں\" کو دھمکی دی",
-      "desc_ur": "کرسمس سے دو دن قبل اور صدر ٹرمپ کی جانب سے شامی رہنما احمد الشارع کی تعریف کرنے کے ایک دن بعد، دمشق کے باہر ایک یونانی آرتھوڈوکس چرچ میں توڑ پھوڑ کرنے والوں نے کرسمس کے درخت کو جلایا، پیدائش کا منظر تباہ کیا اور عیسائیوں کے خلاف دھمکیاں دیں۔\nThe post وینڈلز بی…"
-    },
-    {
-      "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad - The Hill",
-      "desc": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in BaghdadThe Hill Iran war live: Kataib Hezbollah issues warning over US embassy in BaghdadAl Jazeera Iraq puts security forces on highest alert after militia threatReuters…",
-      "source": "Slashdot.org",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=187158506",
-      "time": "2026-12-26T22:12:19",
-      "country": "Iran",
-      "title_ur": "ایران کی حمایت یافتہ ملیشیا کی جانب سے بغداد میں امریکی سفارت خانے کو نشانہ بنانے کی دھمکی کے بعد عراق نے سیکورٹی فورسز کو تعینات کر دیا - The Hill",
-      "desc_ur": "ایران کی حمایت یافتہ ملیشیا کی جانب سے بغداد میں امریکی سفارت خانے کو نشانہ بنانے کی دھمکی کے بعد عراق نے سیکیورٹی فورسز کو تعینات کیا پہاڑی ایران جنگ لائیو: کتائب حزب اللہ نے بغداد میں امریکی سفارت خانے پر وارننگ جاری کی الجزیرہ ملیشیا کی دھمکی کے بعد عراق نے سیکیورٹی فورسز کو ہائی الرٹ پر رکھا ہے۔"
-    },
-    {
-      "title": "Netanyahu supporters clash with mounted police in Tel Aviv (VIDEOS)",
-      "desc": "Supporters of former Israeli Prime Minister Benjamin Netanyahu have clashed with mounted police during anti-government protests in Tel Aviv Read Full Article at RT.com",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/news/650610-israel-clashes-tel-aviv/",
-      "time": "2026-12-26T22:02:37",
-      "country": "Israel",
-      "title_ur": "نیتن یاہو کے حامیوں کا تل ابیب میں نصب پولیس سے جھڑپ (ویڈیوز)",
-      "desc_ur": "اسرائیل کے سابق وزیر اعظم بنجمن نیتن یاہو کے حامیوں کی تل ابیب میں حکومت مخالف مظاہروں کے دوران پولیس کے ساتھ جھڑپ ہوئی ہے RT.com پر مکمل مضمون پڑھیں"
-    },
-    {
-      "title": "Israel says it killed head of Hamas' West Bank headquarters in Gaza strike",
-      "desc": "The IDF and Shin Bet said Shakeeb Owewi, released in the 2011 Gilad Shalit prisoner exchange, was involved in attacks that killed seven Israeli civilians",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-27/ty-article/.premium/israel-says-it-killed-head-of-hamas-west-bank-headquarters-in-gaza-strike/000001a2-b45b-da8c-a9e3-feffbf7b0000",
-      "time": "2026-12-26T22:01:42",
-      "country": "Israel",
-      "title_ur": "اسرائیل کا کہنا ہے کہ اس نے غزہ حملے میں حماس کے مغربی کنارے کے ہیڈ کوارٹر کے سربراہ کو ہلاک کر دیا ہے۔",
-      "desc_ur": "آئی ڈی ایف اور شن بیٹ نے کہا کہ شکیب اوویوی، جو 2011 کے گیلاد شالیت قیدیوں کے تبادلے میں رہا ہوا تھا، ان حملوں میں ملوث تھا جس میں سات اسرائیلی شہری ہلاک ہوئے تھے۔"
-    },
-    {
-      "title": "Iran Designates Australian Navy As ‘Terrorist Organization’",
-      "desc": "Dec 25 (Reuters) - Iran has designated the Australian navy as a \"terrorist organization\" in response to Australia's listing of the Islamic Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism, the Iranian foreign ministry said on Friday.",
-      "source": "gcaptain.com",
-      "url": "https://gcaptain.com/iran-designates-australian-navy-as-terrorist-organization/",
-      "time": "2026-12-26T22:00:49",
-      "country": "Iran",
-      "title_ur": "ایران نے آسٹریلوی بحریہ کو دہشت گرد تنظیم قرار دے دیا",
-      "desc_ur": "دسمبر 25 (رائٹرز) – ایران نے آسٹریلیا کی جانب سے اسلامی انقلابی گارڈ کور (IRGC) کو دہشت گردی کے ریاستی سرپرست کے طور پر فہرست میں شامل کرنے کے جواب میں آسٹریلیا کی بحریہ کو ایک \"دہشت گرد تنظیم\" کے طور پر نامزد کیا ہے، ایرانی وزارت خارجہ نے جمعہ کو کہا۔"
-    },
-    {
-      "title": "Israel Targets Top Hezbollah Commander In Massive Beirut Airstrike - First Escalation Under Eisenkot",
-      "desc": "Israel Targets Top Hezbollah Commander In Massive Beirut Airstrike - First Escalation Under Eisenkot\n \nIsrael's military has conducted a huge airstrike near Beirut on Saturday, which marks the first such attack near the capital in several months. It comes as …",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/f4fa8dbc41b4907b",
-      "time": "2026-12-26T21:45:02",
-      "country": "Israel",
-      "title_ur": "اسرائیل نے بڑے پیمانے پر بیروت فضائی حملے میں حزب اللہ کے اعلی کمانڈر کو نشانہ بنایا - آئزن کوٹ کے تحت پہلی شدت",
-      "desc_ur": "اسرائیل نے بڑے پیمانے پر بیروت فضائی حملے میں حزب اللہ کے اعلی کمانڈر کو نشانہ بنایا - آئزن کوٹ کے تحت پہلی شدت\n \nاسرائیلی فوج نے ہفتے کے روز بیروت کے قریب ایک بہت بڑا فضائی حملہ کیا ہے، جو کئی مہینوں میں دارالحکومت کے قریب اس طرح کا پہلا حملہ ہے۔ یہ اس طرح آتا ہے…"
-    },
-    {
-      "title": "Israel kills Hezbollah military chief in first major attack since Eisenkot took office | CNN",
-      "desc": "Hezbollah military commander Bilal Abu Issa was killed in an Israeli strike south of Beirut, Lebanon, on Saturday.",
-      "source": "CNN",
-      "url": "https://www.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl",
-      "time": "2026-12-26T21:38:24",
-      "country": "Israel",
-      "title_ur": "آئزن کوٹ کے اقتدار سنبھالنے کے بعد اسرائیل نے پہلے بڑے حملے میں حزب اللہ کے فوجی سربراہ کو ہلاک کر دیا۔ سی این این",
-      "desc_ur": "حزب اللہ کے فوجی کمانڈر بلال ابو عیسی ہفتے کے روز لبنان کے دارالحکومت بیروت کے جنوب میں اسرائیلی حملے میں مارے گئے۔"
-    },
-    {
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-      "time": "2026-12-26T21:38:10",
-      "country": "Israel",
-      "title_ur": "اسرائیل کا کہنا ہے کہ فضائی حملے میں حزب اللہ کے اعلیٰ فوجی کمانڈر کو نشانہ بنایا گیا۔",
-      "desc_ur": "اس ماہ کے شروع میں گاڈی آئزن کوٹ کے وزیر اعظم بننے کے بعد سے یہ حزب اللہ پر سب سے اہم اسرائیلی حملہ ہے۔"
-    },
-    {
-      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "desc": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "desc": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon",
-      "time": "2026-12-26T21:37:24",
-      "country": "Israel",
-      "title_ur": "اسرائیل کا کہنا ہے کہ اس نے لبنان میں حزب اللہ کے چیف آف اسٹاف کو نشانہ بنایا",
-      "desc_ur": "اسرائیل کا کہنا ہے کہ اس نے لبنان میں حزب اللہ کے چیف آف اسٹاف کو نشانہ بنایا"
-    },
-    {
-      "title": "JUST IN: Israeli Air Force Targets Hezbollah’s Chief Of Staff",
-      "desc": "Hezbollah's chief of staff, Bilal Abu Issa, has reportedly been targeted by the Israeli Air Force on a residential area south of Beirut, Lebanon.\nThe post JUST IN: Israeli Air Force Targets Hezbollah’s Chief Of Staff first appeared on Mediaite.",
-      "source": "Mediaite",
-      "url": "https://www.mediaite.com/media/news/just-in-israeli-air-force-targets-hezbollahs-chief-of-staff/",
-      "time": "2026-12-26T21:37:09",
-      "country": "Israel",
-      "title_ur": "بس میں: اسرائیلی فضائیہ نے حزب اللہ کے چیف آف اسٹاف کو نشانہ بنایا",
-      "desc_ur": "حزب اللہ کے چیف آف اسٹاف بلال ابو عیسیٰ کو مبینہ طور پر اسرائیلی فضائیہ نے لبنان کے شہر بیروت کے جنوب میں ایک رہائشی علاقے پر نشانہ بنایا ہے۔\nThe post JUST IN: اسرائیلی فضائیہ نے حزب اللہ کے چیف آف اسٹاف کو نشانہ بنایا appeared first on Mediaite."
-    },
-    {
-      "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
-      "desc": "The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government.",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/5c53f90a5fa3485d",
-      "time": "2026-12-26T21:29:38",
-      "country": "Israel",
-      "title_ur": "اسرائیل کا کہنا ہے کہ اس نے کئی مہینوں میں لبنان کے دارالحکومت کے قریب پہلے حملے میں حزب اللہ کے ایک اہلکار کو نشانہ بنایا",
-      "desc_ur": "اسرائیلی حملہ لبنان میں بڑھتی ہوئی گھریلو بدامنی کے دوران ہوا ہے، جہاں حزب اللہ حکومت کے ساتھ بڑھتی ہوئی طاقت کی جدوجہد میں مصروف ہے۔"
-    },
-    {
-      "title": "Israel says struck ‘senior’ Hezbollah official in central Lebanon",
-      "desc": "Major Israeli media outlets reported that the target was Bilal Abu Issa, Hezbollah's chief of staff, and that Israel informed the US ahead of the strike.",
-      "source": "Free Malaysia Today",
-      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/27/israel-says-struck-senior-hezbollah-official-in-central-lebanon",
-      "time": "2026-12-26T21:27:10",
-      "country": "Israel",
-      "title_ur": "اسرائیل کا کہنا ہے کہ وسطی لبنان میں حزب اللہ کے ’سینئر‘ اہلکار کو نشانہ بنایا گیا۔",
-      "desc_ur": "بڑے اسرائیلی ذرائع ابلاغ نے رپورٹ کیا کہ ہدف حزب اللہ کے چیف آف سٹاف بلال ابو عیسیٰ تھے اور اسرائیل نے حملے سے پہلے امریکہ کو آگاہ کیا۔"
-    },
-    {
-      "title": "MAGA is tearing itself apart over Cuba [Murica]",
-      "desc": "<table> <tr><td> </td><td> [link] [24 comments] </td></tr></table>",
-      "source": "Fark.com",
-      "url": "https://www.fark.com/comments/14304342/MAGA-is-tearing-itself-apart-over-Cuba",
-      "time": "2026-12-26T21:24:13",
+      "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict",
+      "time": "2026-12-27T02:30:37",
       "country": "International",
-      "title_ur": "MAGA خود کو کیوبا پر پھاڑ رہا ہے [Murica]",
-      "desc_ur": "<ٹیبل> <tr><td> </td><td> [link] [24 تبصرے] </td></tr></table>"
+      "title_ur": "کیا سوڈان کا مشرقی محاذ ایک وسیع علاقائی تنازعہ کو ہوا دے سکتا ہے؟",
+      "desc_ur": "سرحدی جھڑپوں سے یہ خدشہ پیدا ہوتا ہے کہ سوڈان کی جنگ ایتھوپیا اور دیگر علاقائی طاقتوں کو وسیع تر تصادم کی طرف کھینچ سکتی ہے۔"
+    },
+    {
+      "title": "Gold rate in Bengaluru today, 27 December: Check 24K, 22K and 18K prices per 10 grams, plus weekly trend for gold buyers",
+      "desc": "Gold rate in Bengaluru today, 27 December 2026: Check the latest 24K, 22K and 18K gold prices per 10 grams, the weekly price movement, MCX trading status and additional charges buyers should consider before purchasing gold.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-27-december-check-24k-22k-and-18k-prices-per-10-grams-plus-weekly-trend-for-gold-buyers-11798334523268.html",
+      "time": "2026-12-27T02:21:50",
+      "country": "US",
+      "title_ur": "آج، 27 دسمبر، بنگلورو میں سونے کی شرح: 24K، 22K اور 18K قیمتیں فی 10 گرام چیک کریں، علاوہ سونے کے خریداروں کے لیے ہفتہ وار رجحان",
+      "desc_ur": "بنگلورو میں آج سونے کی شرح، 27 دسمبر 2026: 24K، 22K اور 18K فی 10 گرام سونے کی تازہ ترین قیمتیں، ہفتہ وار قیمت کی نقل و حرکت، MCX تجارتی حیثیت اور اضافی چارجز خریداروں کو سونا خریدنے سے پہلے غور کرنا چاہیے۔"
+    },
+    {
+      "title": "Israel claims strike on top Hezbollah commander",
+      "desc": "Israel says it has targeted Hezbollah Chief of Staff Bilal Abu Issa in an airstrike near the Lebanese capital Read Full Article at RT.com",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/650611-israel-claims-strike-hezbollah-commander/",
+      "time": "2026-12-27T02:08:11",
+      "country": "Israel",
+      "title_ur": "اسرائیل نے حزب اللہ کے اعلیٰ کمانڈر پر حملے کا دعویٰ کیا ہے۔",
+      "desc_ur": "اسرائیل کا کہنا ہے کہ اس نے لبنانی دارالحکومت کے قریب ایک فضائی حملے میں حزب اللہ کے چیف آف اسٹاف بلال ابو عیسیٰ کو نشانہ بنایا ہے RT.com پر مکمل مضمون پڑھیں"
+    },
+    {
+      "title": "6,464 French Nationals in Israel’s Army. Who Will Face Justice?",
+      "desc": "Freddie Ponton 21st Century Wire What happens in Gaza does not necessarily stay in Gaza. Palestinian families have described relatives being shot while collecting water or seeking medical help. Their testimony, gathered by Palestinian rights organisations, si…",
+      "source": "Activistpost.com",
+      "url": "https://activistpost.com/6464-french-nationals-in-israels-army-who-will-face-justice/",
+      "time": "2026-12-27T02:08:00",
+      "country": "Israel",
+      "title_ur": "اسرائیل کی فوج میں 6,464 فرانسیسی شہری۔ انصاف کا سامنا کون کرے گا؟",
+      "desc_ur": "Freddie Ponton 21st Century Wire غزہ میں جو کچھ ہوتا ہے ضروری نہیں کہ وہ غزہ میں ہی رہے۔ فلسطینی خاندانوں نے بیان کیا ہے کہ رشتہ داروں کو پانی جمع کرنے یا طبی امداد لینے کے دوران گولی مار دی گئی۔ ان کی گواہی، فلسطینی حقوق کی تنظیموں کی طرف سے جمع کی گئی، si…"
+    },
+    {
+      "title": "Israel says Hamas Judea and Samaria Chief Shakeeb Owewi killed in Gaza airstrike",
+      "desc": "Israeli forces said Hamas commander Shakeeb Owewi was killed in an airstrike in Gaza City. The agencies accused him of directing attacks against civilians and troops while rebuilding Hamas capabilities. They said Owewi had led Hamas's Judea and Samaria headqu…",
+      "source": "Economictimes.com",
+      "url": "https://m.economictimes.com/news/defence/israel-says-hamas-judea-and-samaria-chief-shakeeb-owewi-killed-in-gaza-airstrike/articleshow/137073700.cms",
+      "time": "2026-12-27T02:05:56",
+      "country": "Israel",
+      "title_ur": "اسرائیل کا کہنا ہے کہ حماس یہودیہ اور سامریہ کے سربراہ شکیب عویوی غزہ فضائی حملے میں مارے گئے۔",
+      "desc_ur": "اسرائیلی فورسز نے کہا کہ حماس کے کمانڈر شکیب عویوی غزہ شہر میں ایک فضائی حملے میں مارے گئے۔ ایجنسیوں نے اس پر حماس کی صلاحیتوں کو از سر نو تعمیر کرتے ہوئے شہریوں اور فوجیوں کے خلاف حملوں کی ہدایت کرنے کا الزام لگایا۔ ان کا کہنا تھا کہ اووی نے حماس کے یہودیہ اور سامریہ کے ہیڈکواڈ کی قیادت کی تھی۔"
+    },
+    {
+      "title": "Australia Sends A Warning On The Economy",
+      "desc": "Australia Sends A Warning On The Economy\n\n Submitted by Thomas Kolbe\r\nAustralia's economy is sending recession signals. The resource-rich country is regarded as a reliable seismograph of the global economy. The three major economic regions are at the end of t…",
+      "source": "Zerohedge.com",
+      "url": "https://www.zerohedge.com/markets/australia-sends-warning-economy",
+      "time": "2026-12-27T02:05:00",
+      "country": "US",
+      "title_ur": "آسٹریلیا نے معیشت پر ایک انتباہ بھیجا۔",
+      "desc_ur": "آسٹریلیا نے معیشت پر ایک انتباہ بھیجا۔\n\n تھامس کولبی کے ذریعہ پیش کیا گیا۔\r\nآسٹریلیا کی معیشت کساد بازاری کے اشارے بھیج رہی ہے۔ وسائل سے مالا مال ملک کو عالمی معیشت کا قابل اعتبار سیسموگراف سمجھا جاتا ہے۔ تین بڑے اقتصادی خطے ٹی کے اختتام پر ہیں…"
+    },
+    {
+      "title": "Ayalon Highway reopens after seven hours of clashes, around 100 arrested",
+      "desc": "Ayalon Highway reopens shortly before 4:00 a.m. Around 100 rioters arrested, police vehicle destroyed by fire and a police horse stabbed.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/439596",
+      "time": "2026-12-27T02:01:09",
+      "country": "International",
+      "title_ur": "ایالون ہائی وے سات گھنٹے کی جھڑپوں کے بعد دوبارہ کھل گئی، 100 کے قریب گرفتار",
+      "desc_ur": "عیلون ہائی وے صبح 4:00 بجے سے کچھ دیر پہلے دوبارہ کھل گئی، تقریباً 100 فسادیوں کو گرفتار کیا گیا، پولیس کی گاڑی کو آگ لگنے سے تباہ کر دیا گیا اور پولیس کے گھوڑے کو چاقو مار دیا گیا۔"
+    },
+    {
+      "title": "Laughter erupts as Fox News host falls for obvious joke: 'Confiscate your phone'",
+      "desc": "Fox News host Mark Levin was widely mocked Saturday after he appeared to mix up a Lady Gaga concert with an anti-government uprising.“Your loved ones should confiscate your phone,” wrote\r\n Moshe Emilio Lavi, an Israeli advocate whose brother-in-law was held\r\n…",
+      "source": "Raw Story",
+      "url": "https://www.rawstory.com/mark-levin-2678857716/",
+      "time": "2026-12-27T01:58:25",
+      "country": "Israel",
+      "title_ur": "فاکس نیوز کے میزبان کے واضح مذاق پر گرتے ہی ہنسی پھوٹ پڑی: 'اپنا فون ضبط کریں'",
+      "desc_ur": "فاکس نیوز کے میزبان مارک لیون کا ہفتے کے روز بڑے پیمانے پر مذاق اڑایا گیا جب وہ لیڈی گاگا کے کنسرٹ کو حکومت مخالف بغاوت کے ساتھ ملاتے نظر آئے۔ \"آپ کے چاہنے والوں کو آپ کا فون ضبط کرنا چاہیے،\" لکھا۔\r\n موشے ایمیلیو لاوی، ایک اسرائیلی وکیل جن کے بہنوئی کو رکھا گیا تھا۔\r\n…"
+    },
+    {
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "desc": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet",
+      "time": "2026-12-27T01:53:44",
+      "country": "US",
+      "title_ur": "حزب اللہ کے اب تک کے طویل ترین دھرنے کے باعث بیروت ایئرپورٹ پر پروازیں معطل",
+      "desc_ur": "لبنان کے قومی کیریئر نے 36 پروازیں منسوخ کر دیں کیونکہ حزب اللہ کے حامیوں نے بیروت ہوائی اڈے تک رسائی روک دی تھی۔"
+    },
+    {
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "desc": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel",
+      "time": "2026-12-27T01:37:04",
+      "country": "Israel",
+      "title_ur": "اسرائیل میں حکومت مخالف مظاہروں کے دوران جھڑپیں شروع ہو گئیں۔",
+      "desc_ur": "ہفتے کے روز تل ابیب میں ہزاروں افراد حکومت مخالف مظاہروں میں شامل ہوئے۔"
+    },
+    {
+      "title": "Strait of Hormuz Latest News: Iran Claims More Tankers Hit Mines as Shipping Stays Far Below Normal Levels",
+      "desc": "Iran says a fifth tanker caught fire after striking a naval mine near the Strait of Hormuz, though the US disputes the claims as shipping and oil flows remain disrupted.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/iran-fifth-tanker-fire-strait-hormuz-shipping-restricted-1881990",
+      "time": "2026-12-27T01:34:18",
+      "country": "Iran",
+      "title_ur": "آبنائے ہرمز تازہ ترین خبریں: ایران کا دعویٰ ہے کہ مزید ٹینکر بارودی سرنگوں کو نشانہ بنا رہے ہیں کیونکہ جہاز رانی معمول کی سطح سے بہت نیچے رہتی ہے۔",
+      "desc_ur": "ایران کا کہنا ہے کہ آبنائے ہرمز کے قریب ایک بحریہ کی کان سے ٹکرانے کے بعد پانچویں ٹینکر میں آگ لگ گئی، حالانکہ امریکہ اس دعوے کی تردید کرتا ہے کیونکہ جہاز رانی اور تیل کی ترسیل میں خلل پڑا ہے۔"
+    },
+    {
+      "title": "U.S. lawmakers warn Trump against military action in Cuba",
+      "desc": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+      "time": "2026-12-27T01:31:24",
+      "country": "US",
+      "title_ur": "امریکی قانون سازوں نے ٹرمپ کو کیوبا میں فوجی کارروائی کے خلاف خبردار کیا۔",
+      "desc_ur": "دونوں جماعتوں کے قانون ساز ٹرمپ انتظامیہ کو کیوبا کو نشانہ بنانے والے ممکنہ فوجی آپریشن کے خلاف خبردار کر رہے ہیں، یہ دلیل دیتے ہوئے کہ کانگریس کی منظوری کے بغیر ایسا کرنا غیر آئینی ہو سکتا ہے۔"
+    },
+    {
+      "title": "BBC correspondents' look ahead to 2027",
+      "desc": "BBC correspondents around the world discuss the events set to shape the next 12 months - from the conflicts in Ukraine and the Middle East, to elections across Europe and Africa, and the ongoing fight for AI supremacy. James Coomarasamy is joined by Lyse Douc…",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/programmes/p0pvv258",
+      "time": "2026-12-27T01:30:00",
+      "country": "UK",
+      "title_ur": "بی بی سی کے نامہ نگاروں کی نظریں 2027 تک",
+      "desc_ur": "دنیا بھر میں بی بی سی کے نامہ نگار اگلے 12 مہینوں میں ہونے والے واقعات پر تبادلہ خیال کر رہے ہیں - یوکرین اور مشرق وسطیٰ کے تنازعات سے لے کر یورپ اور افریقہ میں انتخابات تک، اور اے آئی کی بالادستی کے لیے جاری لڑائی۔ جیمز کوماراسامی لائز ڈوک کے ساتھ شامل ہوئے ہیں…"
+    },
+    {
+      "title": "Where to Stay in Phuket in 2027 for Your Family Holiday: Discover Phuket Marriott Resort & Spa, Merlin Beach",
+      "desc": "Families planning a Phuket holiday in 2027 are seeking more than just accommodation. Today's travelers are looking for memorable experiences, spacious ...",
+      "source": "Antaranews.com",
+      "url": "https://en.antaranews.com/news/451556/where-to-stay-in-phuket-in-2027-for-your-family-holiday-discover-phuket-marriott-resort-spa-merlin-beach",
+      "time": "2026-12-27T01:23:27",
+      "country": "UK",
+      "title_ur": "اپنی خاندانی تعطیلات کے لیے 2027 میں فوکٹ میں کہاں رہنا ہے: فوکٹ میریٹ ریزورٹ اینڈ سپا، مرلن بیچ دریافت کریں",
+      "desc_ur": "2027 میں فوکٹ کی چھٹیاں منانے کی منصوبہ بندی کرنے والے خاندان صرف رہائش کے علاوہ اور بھی تلاش کر رہے ہیں۔ آج کے مسافر یادگار تجربات کی تلاش میں ہیں، کشادہ..."
+    },
+    {
+      "title": "Trae Young and Patrick Beverley trade shots on X after Ja Morant question",
+      "desc": "Despite not playing in the NBA, Patrick Beverley is still giving his two pence. Patrick Beverley made a 12-year NBA career out of being a menace on defense, securing three All-Defensive teams across Houston, the Clippers, Minnesota, LA, Chicago, Philly, and M…",
+      "source": "HITC - Football, Gaming, Movies, TV, Music",
+      "url": "https://www.hitc.com/trae-young-and-patrick-beverley-trade-shots-on-x-after-ja-morant-question/",
+      "time": "2026-12-27T01:20:51",
+      "country": "US",
+      "title_ur": "ٹری ینگ اور پیٹرک بیورلی نے جا مورنٹ کے سوال کے بعد ایکس پر تجارتی شاٹس",
+      "desc_ur": "این بی اے میں نہ کھیلنے کے باوجود، پیٹرک بیورلی اب بھی اپنے دو پینس دے رہے ہیں۔ پیٹرک بیورلی نے 12 سالہ این بی اے کیرئیر دفاع کے لیے خطرہ بن کر بنایا، ہیوسٹن، کلیپرز، مینیسوٹا، ایل اے، شکاگو، فلی، اور ایم…"
     }
   ],
   "pakistan": [
     {
-      "title": "US flexes military muscle amid talk of potential Cuba attack | CNN Politics",
-      "desc": "A US Navy warship was spotted off the coast of Cuba this week — part of a show of force as President Donald Trump continues to weigh options for a possible military attack on the island.",
-      "source": "CNN",
-      "url": "https://www.cnn.com/2026/12/26/politics/us-military-cuba",
-      "time": "2026-12-26T20:50:01",
+      "title": "Ex-envoy Veena Sikri calls Sheikh Hasina's ouster a 'regime-change operation', points to Pakistan",
+      "desc": "<p>Former Indian High Commissioner to Bangladesh Veena Sikri has described Sheikh Hasina's ouster as a meticulously planned regime-change operation, alleging the involvement of Jamaat-e-Islami and Pakistan. She also claimed that radical Islamist elements had …",
+      "source": "The Times of India",
+      "url": "https://economictimes.indiatimes.com/news/india/ex-envoy-veena-sikri-calls-sheikh-hasinas-ouster-a-regime-change-operation-points-to-pakistan/videoshow/137073894.cms",
+      "time": "2026-12-27T02:33:01",
       "country": "Pakistan",
-      "title_ur": "ممکنہ کیوبا حملے کی بات کے درمیان امریکہ نے فوجی پٹھوں کو موڑ دیا | سی این این پولیٹکس",
-      "desc_ur": "امریکی بحریہ کا ایک جنگی بحری جہاز اس ہفتے کیوبا کے ساحل پر دیکھا گیا تھا جو کہ طاقت کے مظاہرہ کا حصہ ہے کیونکہ صدر ڈونلڈ ٹرمپ جزیرے پر ممکنہ فوجی حملے کے لیے آپشنز پر غور کر رہے ہیں۔"
-    },
-    {
-      "title": "Pakistan condemns Houthi missile attack on Riyadh",
-      "desc": "Pakistan's Foreign Ministry condemned the Houthis' deadly strike on Riyadh on Saturday, which killed two people and injured 24 others.\"The repeated Houthi attacks against Saudi Arabia, endangering inn...",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/ca9d34854eacd46d",
-      "time": "2026-12-26T20:44:07",
-      "country": "Pakistan",
-      "title_ur": "پاکستان نے ریاض پر حوثیوں کے میزائل حملے کی مذمت کی ہے۔",
-      "desc_ur": "پاکستان کی وزارت خارجہ نے ہفتے کے روز ریاض پر حوثیوں کے مہلک حملے کی مذمت کی، جس میں دو افراد ہلاک اور 24 دیگر زخمی ہوئے۔"
-    },
-    {
-      "title": "Taliban Says Fresh Pakistani Air Strikes Kill Afghan Civilians - Afghan Online Press",
-      "desc": "Daily Updated News On Afghanistan - Taliban News, Afghan Women News, Afghan Sports News, Afghan refugee news, etc.",
-      "source": "Aopnews.com",
-      "url": "https://www.aopnews.com/taliban/taliban-says-fresh-pakistani-air-strikes-kill-afghan-civilians/",
-      "time": "2026-12-26T20:37:31",
-      "country": "Pakistan",
-      "title_ur": "طالبان کا کہنا ہے کہ تازہ پاکستانی فضائی حملے میں افغان شہری مارے گئے - افغان آن لائن پریس",
-      "desc_ur": "افغانستان پر روزانہ تازہ ترین خبریں - طالبان کی خبریں، افغان خواتین کی خبریں، افغان اسپورٹس کی خبریں، افغان مہاجرین کی خبریں، وغیرہ۔"
+      "title_ur": "سابق سفیر وینا سیکری نے شیخ حسینہ کی برطرفی کو 'حکومت کی تبدیلی کی کارروائی' قرار دیا، پاکستان کی طرف اشارہ کیا",
+      "desc_ur": "<p>بنگلہ دیش میں سابق ہندوستانی ہائی کمشنر وینا سیکری نے شیخ حسینہ کی معزولی کو حکومت کی تبدیلی کی ایک منصوبہ بند کارروائی قرار دیا ہے، جس میں جماعت اسلامی اور پاکستان کے ملوث ہونے کا الزام لگایا گیا ہے۔ انہوں نے یہ بھی دعویٰ کیا کہ بنیاد پرست اسلام پسند عناصر نے…"
     }
   ],
   "business": {
-    "quote": "Dream big. Start small. Act now.",
-    "author": "Robin Sharma",
-    "quote_ur": "بڑا خواب دیکھو۔ چھوٹا شروع کرو۔ ابھی عمل کرو۔"
+    "quote": "Your most unhappy customers are your greatest source of learning.",
+    "author": "Bill Gates",
+    "quote_ur": "آپ کے سب سے ناخوش گاہک سیکھنے کا سب سے بڑا ذریعہ ہوتے ہیں۔"
   },
   "weather": {
     "city": "Lahore",
@@ -197,9 +177,9 @@
         "date": "2026-12-28",
         "day": "پیر",
         "high": 17,
-        "low": 6,
-        "condition": "Foggy",
-        "condition_ur": "دھند",
+        "low": 5,
+        "condition": "Light Drizzle",
+        "condition_ur": "ہلکی بوندا باندی",
         "precip": 0
       },
       {
@@ -214,8 +194,8 @@
       {
         "date": "2026-12-30",
         "day": "بدھ",
-        "high": 14,
-        "low": 5,
+        "high": 13,
+        "low": 6,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
         "precip": 0
@@ -225,8 +205,8 @@
         "day": "جمعرات",
         "high": 16,
         "low": 4,
-        "condition": "Partly Cloudy",
-        "condition_ur": "جزوی ابر آلود",
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
         "precip": 0
       },
       {
@@ -241,11 +221,11 @@
       {
         "date": "2027-01-02",
         "day": "ہفتہ",
-        "high": 18,
-        "low": 6,
+        "high": 17,
+        "low": 7,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
-        "precip": 2
+        "precip": 0
       },
       {
         "date": "2027-01-03",
@@ -254,7 +234,7 @@
         "low": 9,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
-        "precip": 10
+        "precip": 8
       }
     ]
   },
