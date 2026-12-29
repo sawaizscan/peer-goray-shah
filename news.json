@@ -1,177 +1,187 @@
 {
-  "generated": "2026-12-29T11:55:46Z",
+  "generated": "2026-12-29T19:31:48Z",
   "world": [
     {
-      "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
-      "desc": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
-      "time": "2026-12-28T11:53:44",
-      "country": "Israel",
-      "title_ur": "غزہ پر اسرائیلی حملوں میں ہسپتال کے جنریٹر فیل ہونے سے ایک شخص ہلاک ہو گیا۔",
-      "desc_ur": "ایندھن کی کمی کے باعث انکلیو کے دو اہم ہسپتالوں میں جنریٹر بند ہیں، جس سے مریضوں کو خطرہ لاحق ہے۔"
-    },
-    {
-      "title": "Trump strikes Cuba: Protest planned for US Embassy in Dublin as Macron condemns attack",
-      "desc": "The Irish government has yet to comment on the airstrikes.",
-      "source": "TheJournal.ie",
-      "url": "https://www.thejournal.ie/cuba-us-embassy-protest-7270330-Dec2026/",
-      "time": "2026-12-28T11:51:52",
-      "country": "US",
-      "title_ur": "ٹرمپ کیوبا پر حملہ: میکرون نے حملے کی مذمت کرتے ہوئے ڈبلن میں امریکی سفارت خانے کے سامنے احتجاج کا منصوبہ بنایا",
-      "desc_ur": "آئرش حکومت نے ابھی تک فضائی حملوں پر کوئی تبصرہ نہیں کیا ہے۔"
-    },
-    {
-      "title": "US Launches Attack Against Cuba Amid Reports Of Military Assistance From Russia And Iran",
-      "desc": "The United States military had launched a \"precision strike\" against Cuba aimed at eliminating the country's \"offensive drone and missile program,\" President Donald Trump wrote in a Truth Social post early on December 28.",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "url": "https://www.rferl.org/a/us-attack--cuba-russia-iran-drones-havana/33929186.html",
-      "time": "2026-12-28T11:50:42",
-      "country": "Iran",
-      "title_ur": "روس اور ایران کی طرف سے فوجی امداد کی اطلاعات کے درمیان امریکہ نے کیوبا کے خلاف حملہ شروع کر دیا",
-      "desc_ur": "صدر ڈونلڈ ٹرمپ نے 28 دسمبر کے اوائل میں ایک سچائی سوشل پوسٹ میں لکھا تھا کہ امریکی فوج نے کیوبا کے خلاف ایک \"پریسن سٹرائیک\" شروع کی تھی جس کا مقصد ملک کے \"جارحانہ ڈرون اور میزائل پروگرام\" کو ختم کرنا تھا۔"
-    },
-    {
-      "title": "Donald Trump’s Justifications for Bombing Cuba Are Wild",
-      "desc": "At a press conference, Donald Trump provides a few wild, unsubstantiated reasons for why the U.S. just bombed Cuba.",
-      "source": "Jezebel",
-      "url": "https://www.jezebel.com/donald-trump-justifications-for-bombing-cuba-are-wild",
-      "time": "2026-12-28T11:48:11",
-      "country": "US",
-      "title_ur": "کیوبا پر بمباری کے لیے ڈونلڈ ٹرمپ کے جواز جنگلی ہیں۔",
-      "desc_ur": "ایک پریس کانفرنس میں، ڈونلڈ ٹرمپ نے چند جنگلی، غیر مصدقہ وجوہات فراہم کیں کہ امریکہ نے کیوبا پر بمباری کیوں کی۔"
-    },
-    {
-      "title": "Impeachment cries ring out as Trump bombs Cuba: 'Must be removed from power IMMEDIATELY'",
-      "desc": "An overnight military strike close to American shores had President Donald Trump's critics calling for his removal from office before the sun came up Monday.\"President Trump must be removed from power IMMEDIATELY,\" wrote Brett Erickson, a consultant who heads…",
-      "source": "Raw Story",
-      "url": "https://www.rawstory.com/cuba-2678870058/",
-      "time": "2026-12-28T11:45:47",
-      "country": "US",
-      "title_ur": "مواخذے کی آواز سنائی دی جب ٹرمپ نے کیوبا پر بمباری کی: 'فوری طور پر اقتدار سے ہٹا دیا جانا چاہیے'",
-      "desc_ur": "امریکی ساحلوں کے قریب راتوں رات ہونے والے فوجی حملے میں صدر ڈونلڈ ٹرمپ کے ناقدین نے پیر کو سورج نکلنے سے پہلے ان کے عہدے سے ہٹانے کا مطالبہ کیا تھا۔\"صدر ٹرمپ کو فوری طور پر اقتدار سے ہٹا دیا جانا چاہیے،\" بریٹ ایرکسن نے لکھا، ایک مشیر جو سربراہ…"
-    },
-    {
-      "title": "The Feast Day of the Holy Innocents",
-      "desc": "On the Fourth Day of Christmas Matthew's Gospel gave to me / The story of a divine refugee",
-      "source": "Patheos",
-      "url": "https://www.patheos.com/blogs/slacktivist/2026/12/28/the-feast-day-of-the-holy-innocents/",
-      "time": "2026-12-28T11:45:05",
+      "title": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
+      "desc": "The U.S. goods trade deficit hit an all-time high of $162.7 billion in November, the same month crude exports from the Gulf Coast slumped as high tanker rates drove away Asian buyers. The gap between the goods the U.S. imports and those it exports widened by …",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html",
+      "time": "2026-12-28T19:30:00",
       "country": "International",
-      "title_ur": "مقدس معصومین کی عید کا دن",
-      "desc_ur": "کرسمس کے چوتھے دن میتھیو کی انجیل مجھے دی گئی / ایک الہی پناہ گزین کی کہانی"
+      "title_ur": "خلیجی ساحلی خام برآمدات میں کمی کے باعث امریکی اشیا کا تجارتی خسارہ ریکارڈ پر پہنچ گیا",
+      "desc_ur": "امریکی اشیا کا تجارتی خسارہ نومبر میں 162.7 بلین ڈالر کی بلند ترین سطح پر پہنچ گیا، اسی ماہ خلیجی ساحل سے خام برآمدات میں کمی آئی کیونکہ ٹینکر کے بلند نرخوں نے ایشیائی خریداروں کو دور کر دیا۔ امریکی درآمدات اور اس کی برآمدات کے درمیان فاصلہ بڑھ گیا…"
     },
     {
-      "title": "World reacts to US military attack on Cuba",
-      "desc": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
-      "time": "2026-12-28T11:43:04",
-      "country": "US",
-      "title_ur": "کیوبا پر امریکی فوجی حملے پر دنیا کا ردعمل",
-      "desc_ur": "امریکی حملوں کو بین الاقوامی قوانین کی خلاف ورزی اور کیوبا کی خودمختاری پر حملہ قرار دیا گیا۔"
-    },
-    {
-      "title": "War Walrus: Drumph is what Lenin called a \"useful idiot\" of the west [Obvious]",
-      "desc": "War Walrus: Drumph is what Lenin called a \"useful idiot\" of the west",
-      "source": "Fark.com",
-      "url": "https://www.fark.com/comments/14305342/War-Walrus-Drumph-is-what-Lenin-called-a-useful-idiot-of-west",
-      "time": "2026-12-28T11:42:00",
-      "country": "US",
-      "title_ur": "وار والرس: ڈرمف وہ ہے جسے لینن نے مغرب کا \"مفید بیوقوف\" کہا [واضح]",
-      "desc_ur": "وار والرس: ڈرمف وہ ہے جسے لینن نے مغرب کا \"مفید بیوقوف\" کہا"
-    },
-    {
-      "title": "‘Homeland or death’: Cuba reacts to US attack",
-      "desc": "Cuba’s deputy foreign minister invoked Fidel Castro’s revolutionary slogan after Donald Trump announced a US strike on a military facility in Havana",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/news/650666-cuba-response-us-attack/",
-      "time": "2026-12-28T11:40:58",
-      "country": "US",
-      "title_ur": "'وطن یا موت': کیوبا کا امریکی حملے پر ردعمل",
-      "desc_ur": "ڈونلڈ ٹرمپ کی جانب سے ہوانا میں فوجی تنصیب پر امریکی حملے کے اعلان کے بعد کیوبا کے نائب وزیر خارجہ نے فیڈل کاسترو کا انقلابی نعرہ لگایا۔"
-    },
-    {
-      "title": "Trump Warns of 'Inevitable' China Attack on Taiwan Over AI Chip Bill He Won't Sign but Will Let Become Law",
-      "desc": "President Donald Trump says he will not sign a bill restricting China's access to advanced chips but will let it become law, escalating tensions with Beijing and Taiwan.",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101",
-      "time": "2026-12-28T11:40:50",
-      "country": "China",
-      "title_ur": "ٹرمپ نے اے آئی چپ بل پر تائیوان پر 'ناگزیر' چین کے حملے سے خبردار کیا ہے وہ دستخط نہیں کریں گے لیکن قانون بننے دیں گے",
-      "desc_ur": "صدر ڈونلڈ ٹرمپ کا کہنا ہے کہ وہ کسی ایسے بل پر دستخط نہیں کریں گے جس میں چین کی ایڈوانس چپس تک رسائی کو محدود کیا جائے لیکن وہ اسے قانون بننے دیں گے، جس سے بیجنگ اور تائیوان کے ساتھ کشیدگی بڑھے گی۔"
-    },
-    {
-      "title": "Startling pattern emerges in Trump's attacks on Cuba, Iran and Venezuela",
-      "desc": "President Donald Trump's middle-of-the-night attack on Cuba is the latest sign that the old rules for when America goes to war are dead, a Middle East analyst declared early Monday.Seth Frantzman, a senior Middle East analyst at The Jerusalem Post and an adju…",
-      "source": "Raw Story",
-      "url": "https://www.rawstory.com/trump-cuba-2678870052/",
-      "time": "2026-12-28T11:38:04",
+      "title": "Air Force Was Unprepared For Iran, Secret RAND Study Finds",
+      "desc": "Air Force Was Unprepared For Iran, Secret RAND Study Finds\n\n The Air Force went into the war with Iran short of the staff, munitions planning and backup communications needed for a bombing campaign of that size, according to a classified RAND study that warns…",
+      "source": "Zerohedge.com",
+      "url": "https://www.zerohedge.com/geopolitical/air-force-was-unprepared-iran-secret-rand-study-finds",
+      "time": "2026-12-28T19:30:00",
       "country": "Iran",
-      "title_ur": "کیوبا، ایران اور وینزویلا پر ٹرمپ کے حملوں میں چونکا دینے والا نمونہ ابھرتا ہے۔",
-      "desc_ur": "کیوبا پر صدر ڈونلڈ ٹرمپ کا درمیانی رات کا حملہ اس بات کی تازہ ترین علامت ہے کہ جب امریکہ جنگ میں جاتا ہے تو اس کے پرانے قوانین ختم ہو چکے ہیں، ایک مشرق وسطیٰ کے تجزیہ کار نے پیر کے اوائل میں اعلان کیا۔"
+      "title_ur": "خفیہ رینڈ کے مطالعے سے پتہ چلتا ہے کہ فضائیہ ایران کے لیے تیار نہیں تھی۔",
+      "desc_ur": "خفیہ رینڈ کے مطالعے سے پتہ چلتا ہے کہ فضائیہ ایران کے لیے تیار نہیں تھی۔\n\n فضائیہ ایران کے ساتھ جنگ میں اس سائز کی بمباری کی مہم کے لیے درکار عملے، جنگی سازوسامان کی منصوبہ بندی اور بیک اپ کمیونیکیشنز کی کمی تھی، ایک درجہ بند RAND مطالعہ کے مطابق جس میں خبردار کیا گیا ہے…"
     },
     {
-      "title": "jewcal 1.2.0",
-      "desc": "Jewish (Hebrew) calendar library & CLI for Python: dates, Shabbos & Yom Tov, Issur Melacha, and zmanim (Diaspora/Israel).",
-      "source": "Pypi.org",
-      "url": "https://pypi.org/project/jewcal/1.2.0/",
-      "time": "2026-12-28T11:37:46",
+      "title": "Trump Lashes Out at Reporter Who Asked Which Countries Supplied Weapons to Cuba During Press Conference: 'None of Your Business!'",
+      "desc": "During a press conference, Trump snapped at a reporter who refused to let him brush off questions about the United States' strikes on Cuba.",
+      "source": "Radaronline.com",
+      "url": "https://radaronline.com/p/trump-lashes-out-reporter-weapons-cuba-none-of-business/",
+      "time": "2026-12-28T19:30:00",
+      "country": "US",
+      "title_ur": "ٹرمپ نے صحافی پر تنقید کی جس نے پریس کانفرنس کے دوران پوچھا کہ کن ممالک نے کیوبا کو ہتھیار فراہم کیے: 'آپ کا کوئی کام نہیں!'",
+      "desc_ur": "ایک پریس کانفرنس کے دوران، ٹرمپ نے ایک رپورٹر پر طنز کیا جس نے اسے کیوبا پر امریکہ کے حملوں کے بارے میں سوالات کو دور کرنے سے انکار کر دیا۔"
+    },
+    {
+      "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+      "desc": "Democrats are pushing back on President Donald Trump's overnight strikes on Cuba just days before they take control of the House and Senate",
+      "source": "Abcnews.com",
+      "url": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879",
+      "time": "2026-12-28T19:28:30",
+      "country": "US",
+      "title_ur": "ڈیموکریٹس نے کانگریس میں اقتدار سنبھالنے کے بعد ٹرمپ کو کیوبا پر فوری طور پر روکنے کا عہد کیا۔",
+      "desc_ur": "ڈیموکریٹس ایوان اور سینیٹ کا کنٹرول سنبھالنے سے چند روز قبل صدر ڈونلڈ ٹرمپ کی کیوبا پر راتوں رات حملوں کو پیچھے دھکیل رہے ہیں۔"
+    },
+    {
+      "title": "Gaza death toll from Israeli attacks reaches 75,000",
+      "desc": "Gaza's health ministry has announced that 75,000 people have been killed in the Palestinian territory since the start of Israel's war with Hamas more than three years ago.",
+      "source": "RTE",
+      "url": "https://www.rte.ie/news/world/2026/1228/1604186-gaza-israel-attacks/",
+      "time": "2026-12-28T19:27:26",
       "country": "Israel",
-      "title_ur": "jewcal 1.2.0",
-      "desc_ur": "Python کے لیے یہودی (عبرانی) کیلنڈر لائبریری اور CLI: تاریخیں، شببوس اور یوم توو، اسور میلاچا، اور زمانیم (ڈائیاسپورا/اسرائیل)۔"
+      "title_ur": "غزہ میں اسرائیلی حملوں میں مرنے والوں کی تعداد 75000 تک پہنچ گئی۔",
+      "desc_ur": "غزہ کی وزارت صحت نے اعلان کیا ہے کہ تین سال سے زیادہ عرصہ قبل حماس کے ساتھ اسرائیل کی جنگ کے آغاز کے بعد سے فلسطینی علاقے میں 75,000 افراد ہلاک ہو چکے ہیں۔"
     },
     {
-      "title": "Israeli strikes add to Lebanon tensions amid Hezbollah protests",
-      "desc": "The killing of a senior Hezbollah commander in the latest Israeli strike has stoked fears among Lebanese, as tensions were already running high following weeks of protests involving the Iran-backed group.",
-      "source": "Hurriyet Daily News",
-      "url": "https://www.hurriyetdailynews.com/israeli-strikes-add-to-lebanon-tensions-amid-hezbollah-protests-231114",
-      "time": "2026-12-28T11:32:42",
-      "country": "Iran",
-      "title_ur": "حزب اللہ کے مظاہروں کے درمیان اسرائیلی حملوں سے لبنان میں کشیدگی میں اضافہ ہوا ہے۔",
-      "desc_ur": "تازہ ترین اسرائیلی حملے میں حزب اللہ کے ایک سینئر کمانڈر کی ہلاکت نے لبنانیوں میں خوف و ہراس پھیلا دیا ہے، کیونکہ ایران کے حمایت یافتہ گروپ میں شامل ہفتوں کے مظاہروں کے بعد پہلے ہی کشیدگی عروج پر تھی۔"
+      "title": "Long before 9/11, Israel helped shape American Islamophobia, Rozina Ali says",
+      "desc": "For journalist Rozina Ali, author of 'Seasons of Fury,' the current wave of anti-Muslim hate cannot be understood without examining decades of U.S. policies targeting Palestinians and their supporters",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/us-news/2026-12-28/ty-article-magazine/.premium/long-before-9-11-israel-helped-shape-american-islamophobia-rozina-ali-says/000001a2-b9e1-df37-aff6-bbf300230000",
+      "time": "2026-12-28T19:27:22",
+      "country": "Israel",
+      "title_ur": "روزینہ علی کہتی ہیں کہ 9/11 سے بہت پہلے، اسرائیل نے امریکی اسلامو فوبیا کو شکل دینے میں مدد کی۔",
+      "desc_ur": "صحافی روزینہ علی، 'سیزن آف فیوری' کی مصنفہ کے لیے، مسلم مخالف نفرت کی موجودہ لہر کو فلسطینیوں اور ان کے حامیوں کو نشانہ بنانے والی امریکی پالیسیوں کی دہائیوں کی جانچ کیے بغیر نہیں سمجھا جا سکتا۔"
     },
     {
-      "title": "Iran reports new Hormuz tanker mine strikes: How do they impact India?",
-      "desc": "India's crude oil supply continues to be affected by the situation around the strait",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/blueprint-defence-magazine/reports/iran-reports-new-hormuz-tanker-mine-strikes-how-do-they-impact-india-126122800764_1.html",
-      "time": "2026-12-28T11:31:16",
-      "country": "Iran",
-      "title_ur": "ایران نے ہرمز ٹینکر کی کان پر حملے کی اطلاع دی: ان کا ہندوستان پر کیا اثر پڑتا ہے؟",
-      "desc_ur": "آبنائے کے آس پاس کی صورتحال سے ہندوستان کی خام تیل کی سپلائی بدستور متاثر ہو رہی ہے۔"
-    },
-    {
-      "title": "Stock futures slip after the US military strikes Cuba",
-      "desc": "President Donald Trump said that the US had launched a \"precision strike\" on Cuba on Monday.",
-      "source": "Business Insider",
-      "url": "https://www.businessinsider.com/stock-markets-change-us-military-strike-cuba-trump-drone-missile-2026-12",
-      "time": "2026-12-28T11:30:45",
+      "title": "Inside Trump’s decision to attack Cuba, and what might come next",
+      "desc": "Trump came to believe that he needed to demonstrate he was serious in his threats against Cuba",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/12/28/politics/trump-cuba-us-attack",
+      "time": "2026-12-28T19:25:29",
       "country": "US",
-      "title_ur": "امریکی فوج کے کیوبا پر حملے کے بعد اسٹاک فیوچر میں کمی",
-      "desc_ur": "صدر ڈونالڈ ٹرمپ نے کہا کہ امریکہ نے پیر کو کیوبا پر ’’پریسن سٹرائیک‘‘ شروع کی تھی۔"
+      "title_ur": "کیوبا پر حملہ کرنے کے ٹرمپ کے فیصلے کے اندر، اور آگے کیا ہو سکتا ہے۔",
+      "desc_ur": "ٹرمپ کو یقین آیا کہ انہیں یہ ظاہر کرنے کی ضرورت ہے کہ وہ کیوبا کے خلاف اپنی دھمکیوں میں سنجیدہ ہیں۔"
+    },
+    {
+      "title": "Donald Trump Faces Fresh Calls for Impeachment Following U.S. Military Strikes on Cuba — as America Remains Embroiled in War With Iran",
+      "desc": "President Donald Trump is facing criticism from both Democrats and Republicans after launching an attack on Cuba.",
+      "source": "Radaronline.com",
+      "url": "https://radaronline.com/p/donald-trump-faces-fresh-calls-impeachment-military-strikes-cuba/",
+      "time": "2026-12-28T19:22:23",
+      "country": "Iran",
+      "title_ur": "کیوبا پر امریکی فوجی حملوں کے بعد ڈونلڈ ٹرمپ کو مواخذے کے لیے نئے مطالبات کا سامنا ہے – جب کہ امریکہ ایران کے ساتھ جنگ ​​میں الجھا ہوا ہے۔",
+      "desc_ur": "کیوبا پر حملے کے بعد صدر ڈونلڈ ٹرمپ کو ڈیموکریٹس اور ریپبلکن دونوں کی جانب سے تنقید کا سامنا ہے۔"
+    },
+    {
+      "title": "Report: F1 Discusses Swapping Saudi Arabian and Qatar GPs for 2027 Amid Tension",
+      "desc": "Formula 1 is reportedly in early discussions about swapping the Saudi Arabian GP and Qatar GP on the 2027 calendar, according to Italian outlet AutoRacer, amid continued conflict in the Middle East. The war between the USA/Israel and Iran this…",
+      "source": "Yahoo Entertainment",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_1916478d-1595-4ad2-91fd-2c01b7287652",
+      "time": "2026-12-28T19:20:00",
+      "country": "Iran",
+      "title_ur": "رپورٹ: F1 کشیدگی کے درمیان 2027 کے لیے سعودی عرب اور قطر کے جی پیز کو تبدیل کرنے پر تبادلہ خیال کرتا ہے",
+      "desc_ur": "اطالوی آؤٹ لیٹ AutoRacer کے مطابق، مشرق وسطیٰ میں جاری تنازعات کے درمیان، فارمولہ 1 مبینہ طور پر 2027 کیلنڈر پر سعودی عرب GP اور قطر GP کو تبدیل کرنے کے بارے میں ابتدائی بات چیت میں ہے۔ امریکہ/اسرائیل اور ایران کے درمیان جنگ یہ…"
+    },
+    {
+      "title": "IDF sharply reduces troop levels in Gaza amid manpower shortage",
+      "desc": "A shortage of combat troops and the need to ease the strain on reservists have forced the IDF to reduce its forces in Gaza. Southern Command is preparing to adjust troop deployments, and communities near Gaza are expressing concern.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/439813",
+      "time": "2026-12-28T19:17:12",
+      "country": "Israel",
+      "title_ur": "افرادی قوت کی کمی کے درمیان IDF نے غزہ میں فوجیوں کی تعداد میں تیزی سے کمی کی۔",
+      "desc_ur": "جنگی دستوں کی کمی اور ریزروسٹوں پر دباؤ کم کرنے کی ضرورت نے آئی ڈی ایف کو غزہ میں اپنی افواج کو کم کرنے پر مجبور کر دیا ہے۔ سدرن کمانڈ فوجیوں کی تعیناتی کو ایڈجسٹ کرنے کی تیاری کر رہی ہے، اور غزہ کے قریب کمیونٹیز تشویش کا اظہار کر رہی ہیں۔"
+    },
+    {
+      "title": "The invisible threat targeting Britain's critical infrastructure",
+      "desc": "Britain is racing to prepare for a growing threat of cyber attacks on its critical infrastructure. Experts warn Australia risks falling behind.",
+      "source": "ABC News (AU)",
+      "url": "https://www.abc.net.au/news/2026-12-29/uk-races-to-defend-from-increasing-cyber-attack-threat/107532358",
+      "time": "2026-12-28T19:15:13",
+      "country": "UK",
+      "title_ur": "برطانیہ کے اہم انفراسٹرکچر کو نشانہ بنانے والا پوشیدہ خطرہ",
+      "desc_ur": "برطانیہ اپنے اہم انفراسٹرکچر پر سائبر حملوں کے بڑھتے ہوئے خطرے سے نمٹنے کے لیے تیاری کر رہا ہے۔ ماہرین نے خبردار کیا ہے کہ آسٹریلیا کے پیچھے پڑنے کا خطرہ ہے۔"
+    },
+    {
+      "title": "Israel to reconsider asylum claims handled by official who threatened applicants",
+      "desc": "Salmon Assefa Wobo has been detained since September, when his asylum application was rejected by official Frewyni Solomon, whom Haaretz exposed for threatening and humiliating asylum seekers during interviews",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-28/ty-article/.premium/israel-to-reconsider-asylum-claims-handled-by-official-who-threatened-applicants/000001a2-bd3c-da91-afeb-fdbf1eb30000",
+      "time": "2026-12-28T19:12:12",
+      "country": "Israel",
+      "title_ur": "اسرائیل درخواست دہندگان کو دھمکیاں دینے والے اہلکار کے ذریعے ہینڈل کیے گئے سیاسی پناہ کے دعووں پر دوبارہ غور کرے گا۔",
+      "desc_ur": "سالمن آصفہ ووبو کو ستمبر سے حراست میں لیا گیا ہے، جب اس کی پناہ کی درخواست سرکاری فریوینی سولومن نے مسترد کر دی تھی، جسے ہاریٹز نے انٹرویو کے دوران پناہ کے متلاشیوں کو دھمکیاں دینے اور ان کی تذلیل کرنے کا انکشاف کیا تھا۔"
+    },
+    {
+      "title": "'Insane standard': Expert appalled after Trump insider reveals Cuba strike motive",
+      "desc": "Immigration policy expert Aaron Reichlin-Melnick on Monday sounded the alarm over a reported rationale for the Trump administration's strike on Cuba.Reichlin-Melnick, a senior fellow at the American Immigration Council, was responding to a social media post f…",
+      "source": "Raw Story",
+      "url": "https://www.rawstory.com/tru-2678873471/",
+      "time": "2026-12-28T19:11:18",
+      "country": "US",
+      "title_ur": "'دیوانہ معیار': ٹرمپ کے اندرونی ذرائع کے کیوبا کے حملے کے مقصد کے انکشاف کے بعد ماہر حیران",
+      "desc_ur": "امیگریشن پالیسی کے ماہر آرون ریچلن میلنک نے پیر کو کیوبا پر ٹرمپ انتظامیہ کی ہڑتال کے بارے میں ایک مبینہ دلیل پر خطرے کی گھنٹی بجا دی۔ امریکن امیگریشن کونسل کے ایک سینئر فیلو ریچلن میلنک ایک سوشل میڈیا پوسٹ کا جواب دے رہے تھے۔"
+    },
+    {
+      "title": "The US and Cuba's fraught diplomacy stretches back more than a century",
+      "desc": "From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US.",
+      "source": "ABC News (AU)",
+      "url": "https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540",
+      "time": "2026-12-28T19:05:31",
+      "country": "US",
+      "title_ur": "امریکہ اور کیوبا کی بھر پور سفارت کاری ایک صدی سے زیادہ پرانی ہے۔",
+      "desc_ur": "کیوبا کی جنگ آزادی سے لے کر ڈونلڈ ٹرمپ کے اقدامات تک، یہاں کیوبا اور امریکہ کے درمیان ایک صدی سے زیادہ کے تعلقات کے کچھ واضح واقعات ہیں۔"
+    },
+    {
+      "title": "Cuba hopes international pressure will prevent further US attacks",
+      "desc": "Cuba is seeking to capitalise on growing international condemnation of the US strikes.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c6vggm2gk4edo",
+      "time": "2026-12-28T19:01:33",
+      "country": "US",
+      "title_ur": "کیوبا کو امید ہے کہ بین الاقوامی دباؤ مزید امریکی حملوں کو روکے گا۔",
+      "desc_ur": "کیوبا امریکی حملوں کی بڑھتی ہوئی بین الاقوامی مذمت کا فائدہ اٹھانے کی کوشش کر رہا ہے۔"
     }
   ],
   "pakistan": [
     {
-      "title": "Top 10 Biblical Archaeology Stories of 2026",
-      "desc": "From remarkable archaeological discoveries to new insights into familiar biblical figures and events, 2026 produced much to be excited about. Excavations, newly deciphered inscriptions, and […]\nThe post Top 10 Biblical Archaeology Stories of 2026 appeared fir…",
-      "source": "Biblicalarchaeology.org",
-      "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/top-10-biblical-archaeology-stories-of-2026/",
-      "time": "2026-12-28T11:45:43",
+      "title": "Did Trump Just Trade Cuba for Taiwan?",
+      "desc": "John Avlon: “As Donald Trump drops bombs on Cuba without credible evidence of a threat to justify the pre-emptive attack, it’s worth remembering how many people were duped into believing that Trump was a candidate of peace committed to ending America’s foreve…",
+      "source": "Politicalwire.com",
+      "url": "https://politicalwire.com/2026/12/28/did-trump-just-trade-cuba-for-taiwan/",
+      "time": "2026-12-28T19:23:55",
       "country": "Pakistan",
-      "title_ur": "2026 کی 10 سرفہرست بائبل کے آثار قدیمہ کی کہانیاں",
-      "desc_ur": "قابل ذکر آثار قدیمہ کی دریافتوں سے لے کر مانوس بائبل کے اعداد و شمار اور واقعات کی نئی بصیرت تک، 2026 نے بہت زیادہ پرجوش ہونے کے لیے پیدا کیا۔ کھدائی، نئے سمجھے ہوئے نوشتہ جات، اور […]\nThe post 2026 کی سب سے اوپر 10 بائبل کے آثار قدیمہ کی کہانیاں شائع ہوئی…"
+      "title_ur": "کیا ٹرمپ نے صرف تائیوان کے لیے کیوبا کی تجارت کی؟",
+      "desc_ur": "جان ایولن: \"جیسا کہ ڈونالڈ ٹرمپ کیوبا پر بم گراتے ہیں بغیر کسی خطرے کے پیشگی حملے کو جواز فراہم کرنے کے لیے، یہ یاد رکھنے کے قابل ہے کہ کتنے لوگوں کو یہ یقین کرنے میں دھوکہ دیا گیا تھا کہ ٹرمپ امریکہ کو ہمیشہ کے لیے ختم کرنے کے لیے پرعزم امن کے امیدوار تھے…"
     },
     {
-      "title": "Russia condemns US air strike on Cuba: Putin's adviser brands military action an 'unprovoked act of aggression' and accuses Trump of breaking international law",
-      "desc": "Vladimir Putin was in the Kremlin today meeting Slovak Prime Minister Robert Fico, but left his aides and foreign ministry to accuse Washington of attempting to destroy Cuba's communist system.",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16397333/Russia-condemns-US-air-strike-Cuba-Putins-adviser-brands-military-action-unprovoked-act-aggression-accuses-Trump-breaking-international-law.html",
-      "time": "2026-12-28T11:21:04",
+      "title": "Analysts Underwhelmed So Far by Photos of Cuba's Drones",
+      "desc": "President Trump says the US struck Cuba because Havana had a large stash of sophisticated drones and weaponry that posed a direct threat to the US. But, so far, the images released by Trump on Truth Social have left analysts skeptical about that. The photos s…",
+      "source": "Newser",
+      "url": "https://www.newser.com/story/402384/analysts-underwhelmed-so-far-by-photos-of-cubas-drones.html",
+      "time": "2026-12-28T19:03:00",
       "country": "Pakistan",
-      "title_ur": "روس نے کیوبا پر امریکی فضائی حملے کی مذمت کی: پوتن کے مشیر نے فوجی کارروائی کو 'غیر اشتعال انگیز کارروائی' قرار دیا اور ٹرمپ پر بین الاقوامی قانون کی خلاف ورزی کا الزام لگایا",
-      "desc_ur": "ولادیمیر پوتن آج کریملن میں سلوواکی وزیر اعظم رابرٹ فیکو سے ملاقات کر رہے تھے، لیکن انہوں نے اپنے معاونین اور وزارت خارجہ کو چھوڑ کر واشنگٹن پر الزام لگایا کہ وہ کیوبا کے کمیونسٹ نظام کو تباہ کرنے کی کوشش کر رہا ہے۔"
+      "title_ur": "کیوبا کے ڈرونز کی تصاویر سے تجزیہ کار اب تک پریشان ہیں۔",
+      "desc_ur": "صدر ٹرمپ کا کہنا ہے کہ امریکہ نے کیوبا پر حملہ کیا کیونکہ ہوانا میں جدید ترین ڈرونز اور ہتھیاروں کا ایک بڑا ذخیرہ تھا جو امریکہ کے لیے براہ راست خطرہ تھا۔ لیکن، اب تک ٹرمپ کی جانب سے ٹروتھ سوشل پر جاری کی گئی تصاویر نے تجزیہ کاروں کو اس بارے میں شکوک و شبہات کا شکار کر رکھا ہے۔ تصاویر s…"
+    },
+    {
+      "title": "Petrol and Diesel Prices Remain Unchanged in Pakistan",
+      "desc": "Petrol remains at 305 rupees per liter and diesel at 314 rupees per liter in Pakistan; the latest update on global crude oil prices and the situation in the Middle East.",
+      "source": "Dailypost.com.pk",
+      "url": "https://dailypost.com.pk/business/pakistan-petrol-diesel-prices-december-29-2026/",
+      "time": "2026-12-28T18:59:25",
+      "country": "Pakistan",
+      "title_ur": "پاکستان میں پٹرول اور ڈیزل کی قیمتیں بدستور برقرار ہیں۔",
+      "desc_ur": "پاکستان میں پٹرول 305 روپے فی لیٹر اور ڈیزل 314 روپے فی لیٹر پر برقرار ہے۔ عالمی خام تیل کی قیمتوں اور مشرق وسطیٰ کی صورتحال پر تازہ ترین اپ ڈیٹ۔"
     }
   ],
   "business": {
@@ -183,15 +193,6 @@
     "city": "Lahore",
     "city_ur": "لاہور",
     "forecast": [
-      {
-        "date": "2026-12-29",
-        "day": "منگل",
-        "high": 15,
-        "low": 6,
-        "condition": "Clear",
-        "condition_ur": "صاف",
-        "precip": 0
-      },
       {
         "date": "2026-12-30",
         "day": "بدھ",
@@ -205,7 +206,7 @@
         "date": "2026-12-31",
         "day": "جمعرات",
         "high": 16,
-        "low": 6,
+        "low": 5,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
         "precip": 0
@@ -222,7 +223,7 @@
       {
         "date": "2027-01-02",
         "day": "ہفتہ",
-        "high": 16,
+        "high": 14,
         "low": 7,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
@@ -231,26 +232,35 @@
       {
         "date": "2027-01-03",
         "day": "اتوار",
-        "high": 18,
+        "high": 17,
         "low": 9,
-        "condition": "Partly Cloudy",
-        "condition_ur": "جزوی ابر آلود",
-        "precip": 25
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
+        "precip": 2
       },
       {
         "date": "2027-01-04",
         "day": "پیر",
+        "high": 19,
+        "low": 8,
+        "condition": "Clear",
+        "condition_ur": "صاف",
+        "precip": 2
+      },
+      {
+        "date": "2027-01-05",
+        "day": "منگل",
         "high": 18,
-        "low": 6,
-        "condition": "Foggy",
-        "condition_ur": "دھند",
-        "precip": 21
+        "low": 7,
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
+        "precip": 0
       }
     ]
   },
   "date": {
-    "gregorian": "Tuesday, 29 December 2026",
-    "hijri": "20 Rajab 1448",
-    "hijri_ur": "20 رَجَب 1448"
+    "gregorian": "Wednesday, 30 December 2026",
+    "hijri": "21 Rajab 1448",
+    "hijri_ur": "21 رَجَب 1448"
   }
 }
