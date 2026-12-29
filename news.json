@@ -1,167 +1,177 @@
 {
-  "generated": "2026-12-29T03:50:41Z",
+  "generated": "2026-12-29T11:55:46Z",
   "world": [
     {
-      "title": "No Anonymity: This Dystopian Bill Wants Your Name, Phone And IP Address If You Download Chinese AI",
-      "desc": "No Anonymity: This Dystopian Bill Wants Your Name, Phone And IP Address If You Download Chinese AI\n\n A bipartisan House bill would make sites where people share AI software, like Hugging Face and GitHub, collect your name, country, email and phone number befo…",
-      "source": "Zerohedge.com",
-      "url": "https://www.zerohedge.com/ai/no-anonymity-dystopian-bill-wants-your-name-phone-and-ip-address-if-you-download-chinese-ai",
-      "time": "2026-12-28T03:45:00",
-      "country": "US",
-      "title_ur": "کوئی نام ظاہر نہ کریں: اگر آپ چینی AI ڈاؤن لوڈ کرتے ہیں تو یہ ڈسٹوپین بل آپ کا نام، فون اور آئی پی ایڈریس چاہتا ہے۔",
-      "desc_ur": "کوئی نام ظاہر نہ کریں: اگر آپ چینی AI ڈاؤن لوڈ کرتے ہیں تو یہ ڈسٹوپین بل آپ کا نام، فون اور آئی پی ایڈریس چاہتا ہے۔\n\n ایک دو طرفہ ہاؤس بل ایسی سائٹس بنائے گا جہاں لوگ AI سافٹ ویئر کا اشتراک کرتے ہیں، جیسے ہیگنگ فیس اور گِٹ ہب، آپ کا نام، ملک، ای میل اور فون نمبر پہلے جمع کرتے ہیں…"
-    },
-    {
-      "title": "Goldman Sachs CEO tells PE managers to stop blaming market and sell assets",
-      "desc": "This year, an estimated 25% of US private equity-backed firms were held for eight years or longer, compared with 19% on average from 2012 to 2024, according to a report by iCapital",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/world-news/goldman-sachs-ceo-tells-pe-managers-to-stop-blaming-market-and-sell-assets-126122800126_1.html",
-      "time": "2026-12-28T03:40:55",
-      "country": "US",
-      "title_ur": "گولڈمین سیکس کے سی ای او نے پی ای مینیجرز سے کہا کہ وہ مارکیٹ پر الزام تراشی بند کریں اور اثاثے فروخت کریں۔",
-      "desc_ur": "آئی کیپیٹل کی ایک رپورٹ کے مطابق، اس سال، اندازے کے مطابق 25% امریکی نجی ایکویٹی کی حمایت یافتہ فرموں کو آٹھ سال یا اس سے زیادہ عرصے کے لیے رکھا گیا، جبکہ 2012 سے 2024 کے درمیان اوسطاً 19% تھا۔"
-    },
-    {
-      "title": "Gold drops as investors track impact of rising West Asia tensions",
-      "desc": "Bullion slipped as much as 1% to near $3,600 an ounce, extending three straight weeks of decline.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
-      "time": "2026-12-28T03:40:51",
-      "country": "International",
-      "title_ur": "سونا گرا کیونکہ سرمایہ کار مغربی ایشیا میں بڑھتی ہوئی کشیدگی کے اثرات کا سراغ لگا رہے ہیں۔",
-      "desc_ur": "بلین 1٪ سے زیادہ سے 3,600 ڈالر فی اونس کے قریب پھسل گیا، جس نے مسلسل تین ہفتوں کی کمی کو بڑھایا۔"
-    },
-    {
-      "title": "Iran Believes US Not Ready for Serious Negotiations - Reports",
-      "desc": "Iran believes that the United States is still not prepared for serious negotiations, and the leak of a letter from US Vice President JD Vance and Treasury Secretary Scott Bessent suggests that Washington intends to exert pressure on Tehran, the Lebanese broad…",
-      "source": "Sputnikglobe.com",
-      "url": "https://sputnikglobe.com/20261228/iran-believes-us-not-ready-for-serious-negotiations---reports-1125311312.html",
-      "time": "2026-12-28T03:38:00",
-      "country": "Iran",
-      "title_ur": "ایران کا ماننا ہے کہ امریکہ سنجیدہ مذاکرات کے لیے تیار نہیں - رپورٹس",
-      "desc_ur": "ایران کا خیال ہے کہ امریکہ اب بھی سنجیدہ مذاکرات کے لیے تیار نہیں ہے، اور امریکی نائب صدر جے ڈی وینس اور وزیر خزانہ سکاٹ بیسنٹ کے خط کے لیک ہونے سے پتہ چلتا ہے کہ واشنگٹن تہران پر دباؤ ڈالنے کا ارادہ رکھتا ہے، لبنانی وسیع…"
-    },
-    {
-      "title": "Billboards across Spain fight antisemitism after soccer abuse",
-      "desc": "Jewish advocacy group JewBelong launches a billboard campaign across Spain, rallying behind Israeli soccer player Orian Goren after antisemitic abuse.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439731",
-      "time": "2026-12-28T03:29:00",
+      "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+      "desc": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+      "time": "2026-12-28T11:53:44",
       "country": "Israel",
-      "title_ur": "پورے سپین میں بل بورڈز فٹ بال کی بدسلوکی کے بعد سام دشمنی کا مقابلہ کر رہے ہیں۔",
-      "desc_ur": "یہودیوں کی وکالت کرنے والے گروپ JewBelong نے پورے سپین میں ایک بل بورڈ مہم کا آغاز کیا، جو یہودیوں کے خلاف بدسلوکی کے بعد اسرائیلی فٹ بال کھلاڑی اورین گورین کی پشت پناہی کر رہا ہے۔"
+      "title_ur": "غزہ پر اسرائیلی حملوں میں ہسپتال کے جنریٹر فیل ہونے سے ایک شخص ہلاک ہو گیا۔",
+      "desc_ur": "ایندھن کی کمی کے باعث انکلیو کے دو اہم ہسپتالوں میں جنریٹر بند ہیں، جس سے مریضوں کو خطرہ لاحق ہے۔"
     },
     {
-      "title": "Humans really need to get busy — plummeting birth rates put race on path to extinction",
-      "desc": "South Korea saw its fertility rate crash to 0.76 children per woman by 2023, marking a massive demographic reversal.",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/27/opinion/humans-really-need-to-get-busy-plummeting-birth-rates-put-race-on-path-to-extinction/",
-      "time": "2026-12-28T03:26:21",
+      "title": "Trump strikes Cuba: Protest planned for US Embassy in Dublin as Macron condemns attack",
+      "desc": "The Irish government has yet to comment on the airstrikes.",
+      "source": "TheJournal.ie",
+      "url": "https://www.thejournal.ie/cuba-us-embassy-protest-7270330-Dec2026/",
+      "time": "2026-12-28T11:51:52",
       "country": "US",
-      "title_ur": "انسانوں کو واقعی مصروف رہنے کی ضرورت ہے - شرح پیدائش میں کمی نسل کو معدومیت کے راستے پر ڈال دیتی ہے۔",
-      "desc_ur": "جنوبی کوریا نے 2023 تک اس کی زرخیزی کی شرح 0.76 فی عورت تک گر کر دیکھی، جس سے آبادی کے لحاظ سے بڑے پیمانے پر تبدیلی آئی۔"
+      "title_ur": "ٹرمپ کیوبا پر حملہ: میکرون نے حملے کی مذمت کرتے ہوئے ڈبلن میں امریکی سفارت خانے کے سامنے احتجاج کا منصوبہ بنایا",
+      "desc_ur": "آئرش حکومت نے ابھی تک فضائی حملوں پر کوئی تبصرہ نہیں کیا ہے۔"
     },
     {
-      "title": "Explained: Why is Sheikh Hasina's planned return to Bangladesh contentious?",
-      "desc": "Ousted Bangladesh Prime Minister Sheikh Hasina plans to return from India through a land border crossing on Monday, more than two years after fleeing the country following the 2024 student-led uprising that ended her 15-year rule. Her return could trigger fre…",
-      "source": "Economictimes.com",
-      "url": "https://m.economictimes.com/news/international/world-news/explained-why-is-sheikh-hasinas-planned-return-to-bangladesh-contentious/articleshow/137095650.cms",
-      "time": "2026-12-28T03:19:28",
-      "country": "India",
-      "title_ur": "وضاحت: شیخ حسینہ کی بنگلہ دیش واپسی کا منصوبہ متنازعہ کیوں ہے؟",
-      "desc_ur": "بنگلہ دیش کی معزول وزیر اعظم شیخ حسینہ پیر کے روز زمینی سرحدی گزرگاہ کے ذریعے ہندوستان سے واپس آنے کا ارادہ رکھتی ہیں، 2024 کے طلبہ کی قیادت میں ہونے والی بغاوت کے بعد ملک سے فرار ہونے کے دو سال بعد جس نے ان کی 15 سالہ حکمرانی کا خاتمہ کیا۔ اس کی واپسی مفت کو متحرک کر سکتی ہے…"
+      "title": "US Launches Attack Against Cuba Amid Reports Of Military Assistance From Russia And Iran",
+      "desc": "The United States military had launched a \"precision strike\" against Cuba aimed at eliminating the country's \"offensive drone and missile program,\" President Donald Trump wrote in a Truth Social post early on December 28.",
+      "source": "Radio Free Europe/ Radio Liberty",
+      "url": "https://www.rferl.org/a/us-attack--cuba-russia-iran-drones-havana/33929186.html",
+      "time": "2026-12-28T11:50:42",
+      "country": "Iran",
+      "title_ur": "روس اور ایران کی طرف سے فوجی امداد کی اطلاعات کے درمیان امریکہ نے کیوبا کے خلاف حملہ شروع کر دیا",
+      "desc_ur": "صدر ڈونلڈ ٹرمپ نے 28 دسمبر کے اوائل میں ایک سچائی سوشل پوسٹ میں لکھا تھا کہ امریکی فوج نے کیوبا کے خلاف ایک \"پریسن سٹرائیک\" شروع کی تھی جس کا مقصد ملک کے \"جارحانہ ڈرون اور میزائل پروگرام\" کو ختم کرنا تھا۔"
     },
     {
-      "title": "Conservatives flag 'treason' double standard as Trump war fears mount: 'This is far worse'",
-      "desc": "President Donald Trump faced significant criticism from conservative political analysts on Sunday as he appeared to be dragging the U.S. toward another war. Trump told Fox News on Sunday that he isn't \"happy\" that Cuba is amassing suspected drones and other m…",
+      "title": "Donald Trump’s Justifications for Bombing Cuba Are Wild",
+      "desc": "At a press conference, Donald Trump provides a few wild, unsubstantiated reasons for why the U.S. just bombed Cuba.",
+      "source": "Jezebel",
+      "url": "https://www.jezebel.com/donald-trump-justifications-for-bombing-cuba-are-wild",
+      "time": "2026-12-28T11:48:11",
+      "country": "US",
+      "title_ur": "کیوبا پر بمباری کے لیے ڈونلڈ ٹرمپ کے جواز جنگلی ہیں۔",
+      "desc_ur": "ایک پریس کانفرنس میں، ڈونلڈ ٹرمپ نے چند جنگلی، غیر مصدقہ وجوہات فراہم کیں کہ امریکہ نے کیوبا پر بمباری کیوں کی۔"
+    },
+    {
+      "title": "Impeachment cries ring out as Trump bombs Cuba: 'Must be removed from power IMMEDIATELY'",
+      "desc": "An overnight military strike close to American shores had President Donald Trump's critics calling for his removal from office before the sun came up Monday.\"President Trump must be removed from power IMMEDIATELY,\" wrote Brett Erickson, a consultant who heads…",
       "source": "Raw Story",
-      "url": "https://www.rawstory.com/trump-cuba-2678867556/",
-      "time": "2026-12-28T03:08:16",
+      "url": "https://www.rawstory.com/cuba-2678870058/",
+      "time": "2026-12-28T11:45:47",
       "country": "US",
-      "title_ur": "قدامت پسندوں نے 'غداری' کے دوہرے معیار کو جھنڈا دیا کیونکہ ٹرمپ کی جنگ کا خدشہ بڑھتا ہے: 'یہ اس سے بھی بدتر ہے'",
-      "desc_ur": "صدر ڈونلڈ ٹرمپ کو اتوار کے روز قدامت پسند سیاسی تجزیہ کاروں کی جانب سے خاصی تنقید کا سامنا کرنا پڑا کیونکہ وہ امریکہ کو ایک اور جنگ کی طرف گھسیٹتے ہوئے دکھائی دے رہے تھے۔ ٹرمپ نے اتوار کو فاکس نیوز کو بتایا کہ وہ اس بات سے \"خوش\" نہیں ہیں کہ کیوبا مشتبہ ڈرون اور دیگر ایم…"
+      "title_ur": "مواخذے کی آواز سنائی دی جب ٹرمپ نے کیوبا پر بمباری کی: 'فوری طور پر اقتدار سے ہٹا دیا جانا چاہیے'",
+      "desc_ur": "امریکی ساحلوں کے قریب راتوں رات ہونے والے فوجی حملے میں صدر ڈونلڈ ٹرمپ کے ناقدین نے پیر کو سورج نکلنے سے پہلے ان کے عہدے سے ہٹانے کا مطالبہ کیا تھا۔\"صدر ٹرمپ کو فوری طور پر اقتدار سے ہٹا دیا جانا چاہیے،\" بریٹ ایرکسن نے لکھا، ایک مشیر جو سربراہ…"
     },
     {
-      "title": "Hackaday Links: December 27, 2026",
-      "desc": "If you’ve found yourself thinking that what they’re charging for storage these days is highway robbery, you may be more right than you realized: A group of well-organized thieves has …read more",
-      "source": "Hackaday",
-      "url": "https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/",
-      "time": "2026-12-28T03:00:31",
+      "title": "The Feast Day of the Holy Innocents",
+      "desc": "On the Fourth Day of Christmas Matthew's Gospel gave to me / The story of a divine refugee",
+      "source": "Patheos",
+      "url": "https://www.patheos.com/blogs/slacktivist/2026/12/28/the-feast-day-of-the-holy-innocents/",
+      "time": "2026-12-28T11:45:05",
       "country": "International",
-      "title_ur": "ہیکاڈے لنکس: 27 دسمبر 2026",
-      "desc_ur": "اگر آپ نے خود کو یہ سوچتے ہوئے پایا ہے کہ ان دنوں اسٹوریج کے لیے جو کچھ وصول کر رہے ہیں وہ ہائی وے ڈکیتی ہے، تو ہو سکتا ہے کہ آپ اس سے کہیں زیادہ درست ہوں جس کا آپ نے اندازہ لگایا ہے: منظم چوروں کے ایک گروپ نے … مزید پڑھیں"
+      "title_ur": "مقدس معصومین کی عید کا دن",
+      "desc_ur": "کرسمس کے چوتھے دن میتھیو کی انجیل مجھے دی گئی / ایک الہی پناہ گزین کی کہانی"
     },
     {
-      "title": "Oil falls as US push for direct talks with Iran reduces West Asia tensions",
-      "desc": "Brent futures were down 55 cents, or 0.61%, at $90.25 a ‌barrel at 0139 GMT, while US West Texas Intermediate futures were down 50 cents, or 0.62%, at $80.43",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/commodities/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-west-asia-tensions-126122800078_1.html",
-      "time": "2026-12-28T02:54:58",
-      "country": "Iran",
-      "title_ur": "ایران کے ساتھ براہ راست مذاکرات کے لیے امریکی دباؤ سے مغربی ایشیا میں کشیدگی کم ہونے سے تیل کی قیمت میں کمی آئی ہے۔",
-      "desc_ur": "برینٹ فیوچرز 55 سینٹ، یا 0.61% کم ہو کر 0139 GMT پر 90.25 ڈالر فی بیرل پر تھے، جبکہ یو ایس ویسٹ ٹیکساس انٹرمیڈیٹ فیوچر 50 سینٹ، یا 0.62% کم ہو کر 80.43 ڈالر پر تھے۔"
-    },
-    {
-      "title": "Two African Nations Appear To Be At War After Cross-Border Attacks",
-      "desc": "Sudan and Ethiopia have locked horns as internecine conflict in Sudan spilled over to the border between both countries.",
-      "source": "The Daily Caller",
-      "url": "https://dailycaller.com/2026/12/27/sudan-ethiopia-border-conflict-rapid-support-forces/",
-      "time": "2026-12-28T02:49:29",
-      "country": "International",
-      "title_ur": "سرحد پار حملوں کے بعد دو افریقی ممالک جنگ میں دکھائی دیتے ہیں۔",
-      "desc_ur": "سوڈان اور ایتھوپیا نے سینگ بند کر دیے ہیں کیونکہ سوڈان میں آپسی تنازعہ دونوں ممالک کی سرحد تک پھیل گیا ہے۔"
-    },
-    {
-      "title": "Revisiting last week: Diplomacy, politics and challenges",
-      "desc": "KATHMANDU: The past week was marked by a series of significant developments that brought national security, diplomatic accountability, political stability and governance into public focus. While the tragic deaths of four Nepali peacekeepers serving under the …",
-      "source": "Khabarhub.com",
-      "url": "https://english.khabarhub.com/2026/28/581154/",
-      "time": "2026-12-28T02:45:09",
+      "title": "World reacts to US military attack on Cuba",
+      "desc": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+      "time": "2026-12-28T11:43:04",
       "country": "US",
-      "title_ur": "پچھلے ہفتے دوبارہ دیکھنا: سفارت کاری، سیاست اور چیلنجز",
-      "desc_ur": "کھٹمنڈو: گزشتہ ہفتہ کئی اہم پیش رفتوں کے ساتھ نشان زد ہوا جس نے قومی سلامتی، سفارتی احتساب، سیاسی استحکام اور حکمرانی کو عوام کی توجہ میں لایا۔ جب کہ زیرانتظام خدمات انجام دینے والے چار نیپالی امن فوجیوں کی المناک موت…"
+      "title_ur": "کیوبا پر امریکی فوجی حملے پر دنیا کا ردعمل",
+      "desc_ur": "امریکی حملوں کو بین الاقوامی قوانین کی خلاف ورزی اور کیوبا کی خودمختاری پر حملہ قرار دیا گیا۔"
     },
     {
-      "title": "Abdul El-Sayed warns against military action in Cuba, vows accountability for 'illegal, unjustifiable wars'",
-      "desc": "Michigan Democratic Sen.-elect Abdul El-Sayed vowed to hold the Trump administration accountable for unjustifiable wars in response to a possible U.S. strike on Cuba.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/media/abdul-el-sayed-warns-against-military-action-cuba-vows-accountability-illegal-unjustifiable-wars",
-      "time": "2026-12-28T02:41:51",
+      "title": "War Walrus: Drumph is what Lenin called a \"useful idiot\" of the west [Obvious]",
+      "desc": "War Walrus: Drumph is what Lenin called a \"useful idiot\" of the west",
+      "source": "Fark.com",
+      "url": "https://www.fark.com/comments/14305342/War-Walrus-Drumph-is-what-Lenin-called-a-useful-idiot-of-west",
+      "time": "2026-12-28T11:42:00",
       "country": "US",
-      "title_ur": "عبد السید نے کیوبا میں فوجی کارروائی کے خلاف انتباہ کیا، 'غیر قانونی، ناقابل جواز جنگوں' کے لیے احتساب کا عہد کیا",
-      "desc_ur": "مشی گن کے ڈیموکریٹک سینیٹ کے منتخب عبد السید نے کیوبا پر ممکنہ امریکی حملے کے جواب میں ٹرمپ انتظامیہ کو بلاجواز جنگوں کے لیے جوابدہ ٹھہرانے کا عزم کیا۔"
+      "title_ur": "وار والرس: ڈرمف وہ ہے جسے لینن نے مغرب کا \"مفید بیوقوف\" کہا [واضح]",
+      "desc_ur": "وار والرس: ڈرمف وہ ہے جسے لینن نے مغرب کا \"مفید بیوقوف\" کہا"
     },
     {
-      "title": "Vance asked Iran for direct talks 3 weeks ago, senior Tehran official says",
-      "desc": "By Parisa Hafezi and Tim Reid DUBAI, Dec 27 (Reuters) - US Vice President JD Vance proposed direct talks with Iran earlier ‌this month to try to break a diplomatic stalemate and ‌avert renewed fighting, a senior Iranian official told Reuters on Sunday, but Te…",
-      "source": "Yahoo Entertainment",
-      "url": "https://ca.news.yahoo.com/us-asked-iran-direct-talks-202525727.html",
-      "time": "2026-12-28T02:41:39",
-      "country": "Iran",
-      "title_ur": "تہران کے سینیئر اہلکار کا کہنا ہے کہ وینس نے 3 ہفتے قبل ایران سے براہ راست بات چیت کے لیے کہا تھا۔",
-      "desc_ur": "پیرسہ حفیظی اور ٹم ریڈ دبئی، 27 دسمبر (رائٹرز) - امریکی نائب صدر جے ڈی وینس نے سفارتی تعطل کو توڑنے اور نئے سرے سے لڑائی کو روکنے کی کوشش کرنے کے لیے اس ماہ کے شروع میں ایران کے ساتھ براہ راست بات چیت کی تجویز پیش کی، ایک سینئر ایرانی اہلکار نے اتوار کو رائٹرز کو بتایا، لیکن وہ…"
+      "title": "‘Homeland or death’: Cuba reacts to US attack",
+      "desc": "Cuba’s deputy foreign minister invoked Fidel Castro’s revolutionary slogan after Donald Trump announced a US strike on a military facility in Havana",
+      "source": "Rt-english.com",
+      "url": "https://rt-english.com/news/650666-cuba-response-us-attack/",
+      "time": "2026-12-28T11:40:58",
+      "country": "US",
+      "title_ur": "'وطن یا موت': کیوبا کا امریکی حملے پر ردعمل",
+      "desc_ur": "ڈونلڈ ٹرمپ کی جانب سے ہوانا میں فوجی تنصیب پر امریکی حملے کے اعلان کے بعد کیوبا کے نائب وزیر خارجہ نے فیڈل کاسترو کا انقلابی نعرہ لگایا۔"
     },
     {
-      "title": "Stock Market LIVE: GIFT Nifty rises 100pts; Asia mkts fall as US puts curbs on chip exports to China",
-      "desc": "Sensex Today | Stock Market LIVE Updates Monday: The GIFT Nifty indicated that the Nifty50 may open sharply higher. Asian markets were trading lower",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html",
-      "time": "2026-12-28T02:28:55",
+      "title": "Trump Warns of 'Inevitable' China Attack on Taiwan Over AI Chip Bill He Won't Sign but Will Let Become Law",
+      "desc": "President Donald Trump says he will not sign a bill restricting China's access to advanced chips but will let it become law, escalating tensions with Beijing and Taiwan.",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101",
+      "time": "2026-12-28T11:40:50",
       "country": "China",
-      "title_ur": "اسٹاک مارکیٹ لائیو: گفٹ نفٹی میں 100 پوائنٹس کا اضافہ؛ امریکہ کی طرف سے چین کو چپس کی برآمدات پر پابندی کے باعث ایشیائی مارکیٹس گر گئے۔",
-      "desc_ur": "سینسیکس آج | سٹاک مارکیٹ لائیو اپڈیٹس پیر: گفٹ نفٹی نے اشارہ کیا کہ نفٹی 50 تیزی سے اوپر کھل سکتا ہے۔ ایشیائی بازاروں میں مندی کا رجحان رہا۔"
+      "title_ur": "ٹرمپ نے اے آئی چپ بل پر تائیوان پر 'ناگزیر' چین کے حملے سے خبردار کیا ہے وہ دستخط نہیں کریں گے لیکن قانون بننے دیں گے",
+      "desc_ur": "صدر ڈونلڈ ٹرمپ کا کہنا ہے کہ وہ کسی ایسے بل پر دستخط نہیں کریں گے جس میں چین کی ایڈوانس چپس تک رسائی کو محدود کیا جائے لیکن وہ اسے قانون بننے دیں گے، جس سے بیجنگ اور تائیوان کے ساتھ کشیدگی بڑھے گی۔"
+    },
+    {
+      "title": "Startling pattern emerges in Trump's attacks on Cuba, Iran and Venezuela",
+      "desc": "President Donald Trump's middle-of-the-night attack on Cuba is the latest sign that the old rules for when America goes to war are dead, a Middle East analyst declared early Monday.Seth Frantzman, a senior Middle East analyst at The Jerusalem Post and an adju…",
+      "source": "Raw Story",
+      "url": "https://www.rawstory.com/trump-cuba-2678870052/",
+      "time": "2026-12-28T11:38:04",
+      "country": "Iran",
+      "title_ur": "کیوبا، ایران اور وینزویلا پر ٹرمپ کے حملوں میں چونکا دینے والا نمونہ ابھرتا ہے۔",
+      "desc_ur": "کیوبا پر صدر ڈونلڈ ٹرمپ کا درمیانی رات کا حملہ اس بات کی تازہ ترین علامت ہے کہ جب امریکہ جنگ میں جاتا ہے تو اس کے پرانے قوانین ختم ہو چکے ہیں، ایک مشرق وسطیٰ کے تجزیہ کار نے پیر کے اوائل میں اعلان کیا۔"
+    },
+    {
+      "title": "jewcal 1.2.0",
+      "desc": "Jewish (Hebrew) calendar library & CLI for Python: dates, Shabbos & Yom Tov, Issur Melacha, and zmanim (Diaspora/Israel).",
+      "source": "Pypi.org",
+      "url": "https://pypi.org/project/jewcal/1.2.0/",
+      "time": "2026-12-28T11:37:46",
+      "country": "Israel",
+      "title_ur": "jewcal 1.2.0",
+      "desc_ur": "Python کے لیے یہودی (عبرانی) کیلنڈر لائبریری اور CLI: تاریخیں، شببوس اور یوم توو، اسور میلاچا، اور زمانیم (ڈائیاسپورا/اسرائیل)۔"
+    },
+    {
+      "title": "Israeli strikes add to Lebanon tensions amid Hezbollah protests",
+      "desc": "The killing of a senior Hezbollah commander in the latest Israeli strike has stoked fears among Lebanese, as tensions were already running high following weeks of protests involving the Iran-backed group.",
+      "source": "Hurriyet Daily News",
+      "url": "https://www.hurriyetdailynews.com/israeli-strikes-add-to-lebanon-tensions-amid-hezbollah-protests-231114",
+      "time": "2026-12-28T11:32:42",
+      "country": "Iran",
+      "title_ur": "حزب اللہ کے مظاہروں کے درمیان اسرائیلی حملوں سے لبنان میں کشیدگی میں اضافہ ہوا ہے۔",
+      "desc_ur": "تازہ ترین اسرائیلی حملے میں حزب اللہ کے ایک سینئر کمانڈر کی ہلاکت نے لبنانیوں میں خوف و ہراس پھیلا دیا ہے، کیونکہ ایران کے حمایت یافتہ گروپ میں شامل ہفتوں کے مظاہروں کے بعد پہلے ہی کشیدگی عروج پر تھی۔"
+    },
+    {
+      "title": "Iran reports new Hormuz tanker mine strikes: How do they impact India?",
+      "desc": "India's crude oil supply continues to be affected by the situation around the strait",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/blueprint-defence-magazine/reports/iran-reports-new-hormuz-tanker-mine-strikes-how-do-they-impact-india-126122800764_1.html",
+      "time": "2026-12-28T11:31:16",
+      "country": "Iran",
+      "title_ur": "ایران نے ہرمز ٹینکر کی کان پر حملے کی اطلاع دی: ان کا ہندوستان پر کیا اثر پڑتا ہے؟",
+      "desc_ur": "آبنائے کے آس پاس کی صورتحال سے ہندوستان کی خام تیل کی سپلائی بدستور متاثر ہو رہی ہے۔"
+    },
+    {
+      "title": "Stock futures slip after the US military strikes Cuba",
+      "desc": "President Donald Trump said that the US had launched a \"precision strike\" on Cuba on Monday.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-markets-change-us-military-strike-cuba-trump-drone-missile-2026-12",
+      "time": "2026-12-28T11:30:45",
+      "country": "US",
+      "title_ur": "امریکی فوج کے کیوبا پر حملے کے بعد اسٹاک فیوچر میں کمی",
+      "desc_ur": "صدر ڈونالڈ ٹرمپ نے کہا کہ امریکہ نے پیر کو کیوبا پر ’’پریسن سٹرائیک‘‘ شروع کی تھی۔"
     }
   ],
   "pakistan": [
     {
-      "title": "Pakistan to start televised LPG auction in January, minister says",
-      "desc": "Petroleum Minister Ali Pervaiz Malik says Pakistan's open LPG auction starts in January, with proceeds meant to fund cheaper cylinders for poor homes.",
-      "source": "Khabdan.com",
-      "url": "https://khabdan.com/business/pakistan-to-start-televised-lpg-auction-in-january-minister-says",
-      "time": "2026-12-28T03:20:04",
+      "title": "Top 10 Biblical Archaeology Stories of 2026",
+      "desc": "From remarkable archaeological discoveries to new insights into familiar biblical figures and events, 2026 produced much to be excited about. Excavations, newly deciphered inscriptions, and […]\nThe post Top 10 Biblical Archaeology Stories of 2026 appeared fir…",
+      "source": "Biblicalarchaeology.org",
+      "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/top-10-biblical-archaeology-stories-of-2026/",
+      "time": "2026-12-28T11:45:43",
       "country": "Pakistan",
-      "title_ur": "وزیر کا کہنا ہے کہ پاکستان جنوری میں ٹیلی ویژن ایل پی جی کی نیلامی شروع کرے گا۔",
-      "desc_ur": "وزیر پٹرولیم علی پرویز ملک کا کہنا ہے کہ پاکستان میں ایل پی جی کی کھلی نیلامی جنوری میں شروع ہو رہی ہے، جس سے حاصل ہونے والی رقم کا مقصد غریب گھروں کے لیے سستے سلنڈر فراہم کرنا ہے۔"
+      "title_ur": "2026 کی 10 سرفہرست بائبل کے آثار قدیمہ کی کہانیاں",
+      "desc_ur": "قابل ذکر آثار قدیمہ کی دریافتوں سے لے کر مانوس بائبل کے اعداد و شمار اور واقعات کی نئی بصیرت تک، 2026 نے بہت زیادہ پرجوش ہونے کے لیے پیدا کیا۔ کھدائی، نئے سمجھے ہوئے نوشتہ جات، اور […]\nThe post 2026 کی سب سے اوپر 10 بائبل کے آثار قدیمہ کی کہانیاں شائع ہوئی…"
+    },
+    {
+      "title": "Russia condemns US air strike on Cuba: Putin's adviser brands military action an 'unprovoked act of aggression' and accuses Trump of breaking international law",
+      "desc": "Vladimir Putin was in the Kremlin today meeting Slovak Prime Minister Robert Fico, but left his aides and foreign ministry to accuse Washington of attempting to destroy Cuba's communist system.",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16397333/Russia-condemns-US-air-strike-Cuba-Putins-adviser-brands-military-action-unprovoked-act-aggression-accuses-Trump-breaking-international-law.html",
+      "time": "2026-12-28T11:21:04",
+      "country": "Pakistan",
+      "title_ur": "روس نے کیوبا پر امریکی فضائی حملے کی مذمت کی: پوتن کے مشیر نے فوجی کارروائی کو 'غیر اشتعال انگیز کارروائی' قرار دیا اور ٹرمپ پر بین الاقوامی قانون کی خلاف ورزی کا الزام لگایا",
+      "desc_ur": "ولادیمیر پوتن آج کریملن میں سلوواکی وزیر اعظم رابرٹ فیکو سے ملاقات کر رہے تھے، لیکن انہوں نے اپنے معاونین اور وزارت خارجہ کو چھوڑ کر واشنگٹن پر الزام لگایا کہ وہ کیوبا کے کمیونسٹ نظام کو تباہ کرنے کی کوشش کر رہا ہے۔"
     }
   ],
   "business": {
@@ -212,29 +222,29 @@
       {
         "date": "2027-01-02",
         "day": "ہفتہ",
-        "high": 15,
+        "high": 16,
         "low": 7,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
-        "precip": 2
+        "precip": 0
       },
       {
         "date": "2027-01-03",
         "day": "اتوار",
-        "high": 19,
+        "high": 18,
         "low": 9,
-        "condition": "Heavy Drizzle",
-        "condition_ur": "تیز بوندا باندی",
-        "precip": 20
+        "condition": "Partly Cloudy",
+        "condition_ur": "جزوی ابر آلود",
+        "precip": 25
       },
       {
         "date": "2027-01-04",
         "day": "پیر",
         "high": 18,
-        "low": 7,
-        "condition": "Clear",
-        "condition_ur": "صاف",
-        "precip": 12
+        "low": 6,
+        "condition": "Foggy",
+        "condition_ur": "دھند",
+        "precip": 21
       }
     ]
   },
