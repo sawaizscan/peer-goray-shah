@@ -1,158 +1,169 @@
 {
-  "generated": "2026-12-30T16:21:10Z",
+  "generated": "2026-12-30T22:16:29Z",
   "world": [
     {
-      "title": "Iran and Hezbollah Accuse Trump of Violating International Law with Cuba Strike",
-      "desc": "The regime in Tehran and its Lebanese terrorist proxy Hezbollah both condemned President Donald Trump’s limited strike on Cuba’s drone stockpile as a violation of international law, and urged other governments to join in the condemnation.\nThe post Iran and He…",
-      "source": "Breitbart News",
-      "url": "https://www.breitbart.com/middle-east/2026/12/29/iran-and-hezbollah-accuse-trump-of-violating-international-law-with-cuba-strike/",
-      "time": "2026-12-29T16:17:23",
-      "country": "Iran",
-      "title_ur": "ایران اور حزب اللہ نے ٹرمپ پر کیوبا ہڑتال کے ساتھ بین الاقوامی قانون کی خلاف ورزی کا الزام لگایا",
-      "desc_ur": "تہران کی حکومت اور اس کی لبنانی دہشت گرد پراکسی حزب اللہ دونوں نے کیوبا کے ڈرون ذخیرے پر صدر ڈونلڈ ٹرمپ کے محدود حملے کو بین الاقوامی قانون کی خلاف ورزی قرار دیتے ہوئے مذمت کی اور دیگر حکومتوں پر زور دیا کہ وہ اس مذمت میں شامل ہوں۔\nThe post ایران اور وہ…"
-    },
-    {
-      "title": "Trump's 3rd Regime-Change Gamble: Cuba",
-      "desc": "The president is ending 2026 with an attempt to redo his Venezuelan success—and redeem his Iranian failure.",
-      "source": "Reason",
-      "url": "https://reason.com/2026/12/29/trumps-3rd-regime-change-gamble-cuba/",
-      "time": "2026-12-29T16:17:06",
-      "country": "Iran",
-      "title_ur": "ٹرمپ کا تیسرا رجیم چینج گیمبل: کیوبا",
-      "desc_ur": "صدر 2026 کا اختتام اپنی وینزویلا کی کامیابی کو دوبارہ کرنے کی کوشش کے ساتھ کر رہے ہیں — اور اپنی ایرانی ناکامی کو چھڑا رہے ہیں۔"
-    },
-    {
-      "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
-      "desc": "Persistent drone strikes in the Strait of Hormuz limited Brent’s downside in thin holiday trading as oil markets largely shrugged off Trump’s attack on Cuba. Russia’s LNG Turns East as Europe Shuts the Door to Moscow - The European Union’s ban on Russian liqu…",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
-      "time": "2026-12-29T16:15:00",
-      "country": "Russia",
-      "title_ur": "ہرمز تناؤ برینٹ کو سال کے آخر تک $90 سے اوپر رکھیں",
-      "desc_ur": "آبنائے ہرمز میں مسلسل ڈرون حملوں نے چھٹیوں کے کاروبار میں برینٹ کی کمی کو محدود کر دیا کیونکہ تیل کی منڈیوں نے بڑے پیمانے پر کیوبا پر ٹرمپ کے حملے کو روک دیا۔ روس کی LNG مشرق کا رخ کرتی ہے کیونکہ یورپ نے ماسکو کا دروازہ بند کر دیا - یورپی یونین کی روسی شراب پر پابندی…"
-    },
-    {
-      "title": "Israel's national security adviser Nitzan Alon to meet U.S. Vice President Vance",
-      "desc": "Vance has distanced himself from Trump's policies towards Israel and Iran, citing them as reasons for the Republicans' midterm defeat in November",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-29/ty-article/.premium/israels-national-security-adviser-nitzan-alon-to-meet-u-s-vice-president-vance/000001a2-c284-da8c-a9e3-dafed8db0000",
-      "time": "2026-12-29T16:14:51",
-      "country": "Iran",
-      "title_ur": "اسرائیل کے قومی سلامتی کے مشیر نطزان ایلون امریکی نائب صدر وانس سے ملاقات کریں گے۔",
-      "desc_ur": "وینس نے اسرائیل اور ایران کے بارے میں ٹرمپ کی پالیسیوں سے خود کو دور کر لیا ہے، انہیں نومبر میں ریپبلکنز کی وسط مدتی شکست کی وجہ بتاتے ہوئے"
-    },
-    {
-      "title": "From Shock and Awe to Loot and Pillage",
-      "desc": "Americans have many reasons to doubt the president’s motives for military action in Cuba.",
-      "source": "The Atlantic",
-      "url": "https://www.theatlantic.com/ideas/2026/12/trump-war-cuba-strikes-justification/689987/?utm_source=feed",
-      "time": "2026-12-29T16:12:15",
-      "country": "US",
-      "title_ur": "صدمے اور خوف سے لوٹ مار تک",
-      "desc_ur": "امریکیوں کے پاس کیوبا میں فوجی کارروائی کے صدر کے مقاصد پر شک کرنے کی بہت سی وجوہات ہیں۔"
-    },
-    {
-      "title": "Gaza war death toll hits 75,000 – health ministry",
-      "desc": "Gaza’s death toll has reached 75,000 since Israel launched its war on the enclave in October 2023, the Hamas-controlled Health Ministry says Read Full Article at RT.com",
-      "source": "Rt-english.com",
-      "url": "https://rt-english.com/news/650785-gaza-war-death-toll/",
-      "time": "2026-12-29T16:10:54",
-      "country": "Israel",
-      "title_ur": "غزہ جنگ میں ہلاکتوں کی تعداد 75,000 تک پہنچ گئی – وزارت صحت",
-      "desc_ur": "حماس کے زیر کنٹرول وزارت صحت کا کہنا ہے کہ اکتوبر 2023 میں اسرائیل کی جانب سے انکلیو پر جنگ شروع کرنے کے بعد سے غزہ کی ہلاکتوں کی تعداد 75,000 تک پہنچ گئی ہے، RT.com پر مکمل مضمون پڑھیں"
-    },
-    {
-      "title": "Vance likely to meet Israeli national security adviser",
-      "desc": "United States Vice President JD Vance could meet Israeli National Security Adviser Nitzan Alon to discuss the Iran war and other regional issues on Tuesday, sources told Axios. United States Special E...",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/e334af42a2118a26",
-      "time": "2026-12-29T16:09:48",
-      "country": "Iran",
-      "title_ur": "وینس کی اسرائیلی قومی سلامتی کے مشیر سے ملاقات کا امکان ہے۔",
-      "desc_ur": "ذرائع نے Axios کو بتایا کہ ریاستہائے متحدہ کے نائب صدر JD Vance منگل کو اسرائیل کے قومی سلامتی کے مشیر نطزان ایلون سے ایران جنگ اور دیگر علاقائی مسائل پر بات چیت کر سکتے ہیں۔ امریکی خصوصی ای..."
-    },
-    {
-      "title": "With Strikes on Cuba, Trump Is Reminding Putin Who Calls The Shots",
-      "desc": "Last year, Vladimir Putin sought to deepen Russia’s ties with America’s principal antagonists in his pursuit of a multipolar world no longer presided over by a U.S. judge, jury, and executioner.\nIn April 2025, the Russian president ratified a comprehensive st…",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/0a9dba931280f765",
-      "time": "2026-12-29T16:09:39",
-      "country": "Russia",
-      "title_ur": "کیوبا پر حملوں کے ساتھ، ٹرمپ پیوٹن کو یاد دلا رہے ہیں جو شاٹس کہتے ہیں۔",
-      "desc_ur": "پچھلے سال، ولادیمیر پوتن نے ایک کثیر قطبی دنیا کی جستجو میں امریکہ کے اصل مخالفوں کے ساتھ روس کے تعلقات کو مزید گہرا کرنے کی کوشش کی جس کی صدارت اب کوئی امریکی جج، جیوری اور جلاد نہیں کرتا ہے۔\nاپریل 2025 میں، روسی صدر نے ایک جامع سینٹ کی توثیق کی…"
-    },
-    {
-      "title": "Trump accuses Democrats of prolonging war with Iran",
-      "desc": "US President Donald Trump stated on Tuesday that the Democrats are obstructing the end of the war with Iran. According to Trump's post on Truth Social, Tehran is willing to make a deal, but the Democr...",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/163b737fc49d08a9",
-      "time": "2026-12-29T16:09:33",
-      "country": "Iran",
-      "title_ur": "ٹرمپ نے ڈیموکریٹس پر ایران کے ساتھ جنگ ​​کو طول دینے کا الزام لگایا",
-      "desc_ur": "امریکی صدر ڈونلڈ ٹرمپ نے منگل کو کہا کہ ڈیموکریٹس ایران کے ساتھ جنگ ​​کے خاتمے میں رکاوٹ ہیں۔ ٹروتھ سوشل پر ٹرمپ کی پوسٹ کے مطابق تہران معاہدہ کرنے کے لیے تیار ہے لیکن ڈیموکر..."
-    },
-    {
-      "title": "Gaza strike kills terrorist who took part in Nir Yitzhak massacre",
-      "desc": "IDF: Five Hamas terrorists killed, including Muhammad Khalaf, who took part in the deadly Oct. 7 attack on Kibbutz Nir Yitzhak.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439897",
-      "time": "2026-12-29T16:09:19",
-      "country": "Israel",
-      "title_ur": "غزہ حملے میں نیر یتزک کے قتل عام میں حصہ لینے والے دہشت گرد کو ہلاک کر دیا گیا۔",
-      "desc_ur": "IDF: حماس کے پانچ دہشت گرد مارے گئے، بشمول محمد خلف، جنہوں نے 7 اکتوبر کو کبوتز نیر یتزاک پر مہلک حملے میں حصہ لیا تھا۔"
-    },
-    {
-      "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
-      "desc": "Qatar’s liquefied natural gas shipping fleet is coming under increasingly frequent attack as Iran’s campaign against commercial shipping intensifies in the final days of 2026, with another Nakilat LNG carrier struck in the Strait of Hormuz on Monday.",
-      "source": "gcaptain.com",
-      "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
-      "time": "2026-12-29T16:08:35",
-      "country": "Iran",
-      "title_ur": "قطر کا ایل این جی بحری بیڑا بڑھتے ہوئے حملے کی زد میں آ گیا کیونکہ ہرمز شپنگ بحران گہرا ہوتا جا رہا ہے",
-      "desc_ur": "قطر کا مائع قدرتی گیس کی ترسیل کا بیڑا مسلسل حملوں کی زد میں آ رہا ہے کیونکہ 2026 کے آخری دنوں میں تجارتی جہاز رانی کے خلاف ایران کی مہم میں شدت آتی جا رہی ہے، پیر کے روز آبنائے ہرمز میں ایک اور نکیلات ایل این جی کیرئیر کو نشانہ بنایا گیا۔"
-    },
-    {
-      "title": "Vance Meets Israeli Security Chief",
-      "desc": "“Vice President Vance is expected to meet with Israeli national security adviser Nitzan Alon on Tuesday to discuss the way forward in the Iran war and other regional issues,” Axios reports.",
-      "source": "Politicalwire.com",
-      "url": "https://politicalwire.com/2026/12/29/vance-meets-israeli-security-chief/",
-      "time": "2026-12-29T16:07:01",
-      "country": "Iran",
-      "title_ur": "وانس نے اسرائیلی سکیورٹی چیف سے ملاقات کی۔",
-      "desc_ur": "Axios کی رپورٹ کے مطابق، \"نائب صدر Vance کی منگل کو اسرائیل کے قومی سلامتی کے مشیر نطزان ایلون سے ملاقات متوقع ہے تاکہ ایران جنگ اور دیگر علاقائی مسائل میں آگے بڑھنے کے راستے پر تبادلہ خیال کیا جا سکے۔\""
-    },
-    {
-      "title": "Report: Cuba's Former President Raul Castro Wants Family to Kill Him If U.S. Attempts to Capture Him",
-      "desc": "Former Cuban president Raúl Castro is reportedly willing to take extreme measures if the United States tries to capture him.\nThe post Report: Cuba’s Former President Raúl Castro Wants Family to Kill Him If U.S. Attempts to Capture Him appeared first on Breitb…",
-      "source": "Breitbart News",
-      "url": "https://www.breitbart.com/latin-america/2026/12/29/report-cubas-former-president-raul-castro-wants-family-kill-him-if-u-s-attempts-capture-him/",
-      "time": "2026-12-29T16:06:28",
-      "country": "US",
-      "title_ur": "رپورٹ: کیوبا کے سابق صدر راؤل کاسترو کا خاندان چاہتا ہے کہ اگر امریکہ نے اسے پکڑنے کی کوشش کی تو وہ اسے مار ڈالیں",
-      "desc_ur": "کیوبا کے سابق صدر راؤل کاسترو مبینہ طور پر اگر امریکہ نے انہیں پکڑنے کی کوشش کی تو وہ انتہائی اقدام اٹھانے کو تیار ہیں۔\nThe post رپورٹ: کیوبا کے سابق صدر راؤل کاسترو کا خاندان چاہتا ہے کہ اگر امریکہ نے اسے پکڑنے کی کوشش کی تو وہ اسے مار ڈالے appeared first on Breitb…"
-    },
-    {
-      "title": "Long-Hoped-For Bombing Of Cuba Doubling As Viagra For Right-Wing Weirdos",
-      "desc": "If your erection lasts more than 65 years, consult a doctor.",
-      "source": "Wonkette.com",
-      "url": "https://www.wonkette.com/p/long-hoped-for-bombing-of-cuba-doubling",
-      "time": "2026-12-29T16:01:46",
+      "title": "Key questions for Wednesday's Scottish Premiership",
+      "desc": "What should we look out for in Wednesday's six Scottish Premiership fixtures?",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/sport/football/articles/cq200gxy4r3jo",
+      "time": "2026-12-29T22:10:17",
       "country": "International",
-      "title_ur": "کیوبا پر بمباری کی طویل امیدیں دائیں بازو کے عجیب و غریب افراد کے لیے ویاگرا کی طرح دگنی ہو رہی ہیں۔",
-      "desc_ur": "اگر آپ کا عضو تناسل 65 سال سے زیادہ رہتا ہے تو ڈاکٹر سے رجوع کریں۔"
+      "title_ur": "بدھ کی سکاٹش پریمیئر شپ کے لیے اہم سوالات",
+      "desc_ur": "ہمیں بدھ کے چھ سکاٹش پریمیئر شپ فکسچر میں کس چیز کا خیال رکھنا چاہیے؟"
     },
     {
-      "title": "伊朗影子艦隊規避制裁 美軍加強海上封鎖",
-      "desc": "記者賴韋廷／綜合報導 總部位於英國倫敦的「伊朗國際電視臺」（Iran",
-      "source": "Yahoo Entertainment",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_262e90c5-2615-4efb-a335-d85e8475d8a4",
-      "time": "2026-12-29T16:00:00",
+      "title": "Report: Israeli intelligence warned Trump of Iranian drones in Cuba",
+      "desc": "Reuters reports that Trump was briefed in 2025 on Israeli intelligence suggesting Iran supplied Cuba with drones capable of threatening American targets.",
+      "source": "Israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/439930",
+      "time": "2026-12-29T22:07:26",
       "country": "Iran",
-      "title_ur": "伊朗影子艦隊規避制裁 美軍加強海上封鎖",
-      "desc_ur": "記者賴韋廷／綜合報導 總部位於英國倫敦的「伊朗國際電視臺」（ایران"
+      "title_ur": "رپورٹ: اسرائیلی انٹیلی جنس نے ٹرمپ کو کیوبا میں ایرانی ڈرون کے بارے میں خبردار کیا۔",
+      "desc_ur": "رائٹرز نے رپورٹ کیا ہے کہ ٹرمپ کو 2025 میں اسرائیلی انٹیلی جنس کے بارے میں بریف کیا گیا تھا جس میں بتایا گیا تھا کہ ایران نے کیوبا کو ایسے ڈرون فراہم کیے ہیں جو امریکی اہداف کو خطرہ بنا سکتے ہیں۔"
+    },
+    {
+      "title": "Number of Afghans with most severe needs continues to rise, UN says",
+      "desc": "The number of people in Afghanistan facing “extreme needs” for humanitarian assistance is expected to rise to about 7.5 million, a 30 percent increase from 5 million in 2026, the United Nations Office for the Coordination of Humanitarian Affairs said Monday.",
+      "source": "VOA News",
+      "url": "https://www.voanews.com/a/number-of-afghans-with-most-severe-needs-continues-to-rise-un-says/8241526.html",
+      "time": "2026-12-29T22:01:54",
+      "country": "Afghanistan",
+      "title_ur": "اقوام متحدہ کا کہنا ہے کہ شدید ترین ضروریات کے حامل افغانوں کی تعداد میں مسلسل اضافہ ہو رہا ہے۔",
+      "desc_ur": "اقوام متحدہ کے دفتر برائے رابطہ برائے انسانی امور نے پیر کو کہا کہ افغانستان میں انسانی امداد کے لیے \"انتہائی ضروریات\" کا سامنا کرنے والے افراد کی تعداد تقریباً 7.5 ملین تک بڑھنے کی توقع ہے، جو کہ 2026 میں 5 ملین سے 30 فیصد زیادہ ہے۔"
+    },
+    {
+      "title": "Ali Sethi & Gregory Rogove – Room Jhoom (2026)",
+      "desc": "The only Indian track on NASA’s Voyager Golden Record, curated by Carl Sagan in 1977 and currently drifting billions of kilometers away from Earth, is Kesarbai Kerkar’s “Jaat Kahan Ho.” There are moments in the song when the Hindustani classical vocalist is a…",
+      "source": "Exystence.net",
+      "url": "https://exystence.net/blog/2026/12/29/ali-sethi-gregory-rogove-room-jhoom-2026/",
+      "time": "2026-12-29T22:00:38",
+      "country": "India",
+      "title_ur": "علی سیٹھی اور گریگوری روگو - کمرہ جھوم (2026)",
+      "desc_ur": "NASA کے وائجر گولڈن ریکارڈ پر واحد ہندوستانی ٹریک، جو کارل ساگن نے 1977 میں تیار کیا تھا اور فی الحال زمین سے اربوں کلومیٹر دور جا رہا ہے، کیسربائی کیرکر کا \"جات کہاں ہو\" ہے۔ گانے میں ایسے لمحات ہیں جب ہندوستانی کلاسیکی گلوکار ایک…"
+    },
+    {
+      "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+      "desc": "The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes aimed at eliminating Cuban drone capabilities without presenting proof of those. According to U.S.…",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+      "time": "2026-12-29T22:00:00",
+      "country": "US",
+      "title_ur": "تجزیہ کار امریکی تیل اور ایل این جی کی برآمدات کے لیے کیوبا کے خطرے پر سوال اٹھاتے ہیں۔",
+      "desc_ur": "اس پیر کو کیوبا پر امریکی حملوں نے تیل کی قیمتوں میں اضافے کے امکانات کی وجہ سے مختصر اضافہ کیا۔ خود صدر ٹرمپ کے بقول، حملوں کا مقصد کیوبا کی ڈرون صلاحیتوں کو ان کا ثبوت پیش کیے بغیر ختم کرنا تھا۔ امریکہ کے مطابق…"
+    },
+    {
+      "title": "Mark Kelly Delivers Stark Warning About Cuba Attack: ‘Stop This Reckless President’",
+      "desc": "Arizona Sen. Mark Kelly isn't just another politician criticizing Donald J. Trump. He's a retired Navy captain, combat veteran, and former astronaut who understands the consequences of military action. Kelly, who serves on the Senate Armed Services and Intell…",
+      "source": "Crooksandliars.com",
+      "url": "https://crooksandliars.com/2026/12/mark-kelly-delivers-stark-warning-about",
+      "time": "2026-12-29T21:57:53",
+      "country": "US",
+      "title_ur": "مارک کیلی نے کیوبا حملے کے بارے میں سٹارک وارننگ دی: 'اس لاپرواہ صدر کو روکو'",
+      "desc_ur": "ایریزونا سین۔ مارک کیلی صرف ایک اور سیاست دان نہیں ہیں جو ڈونلڈ جے ٹرمپ پر تنقید کرتے ہیں۔ وہ بحریہ کے ایک ریٹائرڈ کپتان، جنگی تجربہ کار، اور سابق خلاباز ہیں جو فوجی کارروائی کے نتائج کو سمجھتے ہیں۔ کیلی، جو سینیٹ کی آرمڈ سروسز اور انٹیلی جنس پر کام کرتی ہیں…"
+    },
+    {
+      "title": "You'd think that the lone Senate Democrat who supports the Iran war would be the last person chosen to be on the Committee on Foreign Relations, but apparently Schumer couldn't find a better man [Stupid]",
+      "desc": "You'd think that the lone Senate Democrat who supports the Iran war would be the last person chosen to be on the Committee on Foreign Relations, but apparently Schumer couldn't find a better man",
+      "source": "Fark.com",
+      "url": "https://www.fark.com/comments/14306962/Youd-think-that-lone-Senate-Democrat-who-supports-Iran-war-would-be-last-person-chosen-to-be-on-Committee-on-Foreign-Relations-but-apparently-Schumer-couldnt-find-a-better-man",
+      "time": "2026-12-29T21:55:51",
+      "country": "Iran",
+      "title_ur": "آپ کو لگتا ہے کہ ایران جنگ کی حمایت کرنے والا واحد سینیٹ ڈیموکریٹ وہ آخری شخص ہوگا جسے خارجہ تعلقات کی کمیٹی میں شامل کرنے کے لیے منتخب کیا گیا تھا، لیکن بظاہر شومر کو اس سے بہتر آدمی نہیں مل سکا۔",
+      "desc_ur": "آپ کو لگتا ہے کہ ایران جنگ کی حمایت کرنے والا واحد سینیٹ ڈیموکریٹ وہ آخری شخص ہوگا جسے خارجہ تعلقات کی کمیٹی میں شامل کرنے کے لیے منتخب کیا گیا تھا، لیکن بظاہر شومر کو اس سے بہتر آدمی نہیں مل سکا۔"
+    },
+    {
+      "title": "Trump was briefed on Israeli intel about Iranian drones in Cuba, sources say",
+      "desc": "Mar-a-Lago could have been a target, two sources say of the Israeli intelligence, but the U.S. has not corroborated that Iran delivered drones to Cuba or planned to attack from there",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/us-news/2026-12-29/ty-article/trump-was-briefed-on-israeli-intel-about-iranian-drones-in-cuba-sources-say/000001a2-c3c4-df37-aff6-dbf637060000",
+      "time": "2026-12-29T21:54:33",
+      "country": "Iran",
+      "title_ur": "ذرائع کا کہنا ہے کہ ٹرمپ کو کیوبا میں ایرانی ڈرونز کے بارے میں اسرائیلی انٹیلی جنس پر بریفنگ دی گئی۔",
+      "desc_ur": "اسرائیلی انٹیلی جنس کے دو ذرائع کا کہنا ہے کہ مار-اے-لاگو کو نشانہ بنایا جا سکتا تھا، لیکن امریکہ نے اس بات کی تصدیق نہیں کی کہ ایران نے کیوبا کو ڈرون فراہم کیے یا وہاں سے حملے کا منصوبہ بنایا۔"
+    },
+    {
+      "title": "Trump's Rationale for Attacking Cuba: 'Something Would Have Happened at Some Point'",
+      "desc": "Without evidence of an imminent threat, the president has struggled to explain why he did not need congressional approval for the operation.",
+      "source": "Reason",
+      "url": "https://reason.com/2026/12/29/trumps-rationale-for-attacking-cuba-something-would-have-happened-at-some-point/",
+      "time": "2026-12-29T21:49:53",
+      "country": "US",
+      "title_ur": "کیوبا پر حملہ کرنے کا ٹرمپ کا استدلال: 'کچھ موقع پر کچھ ہوتا'",
+      "desc_ur": "کسی آسنن خطرے کے ثبوت کے بغیر، صدر نے یہ بتانے کے لیے جدوجہد کی ہے کہ انھیں آپریشن کے لیے کانگریس کی منظوری کی ضرورت کیوں نہیں تھی۔"
+    },
+    {
+      "title": "Any country would recoil in horror at the prospect of Donald Trump redecorating",
+      "desc": "In case you’re still wondering why we bombed Cuba (which would be foolish: the simple answer is that he’s a delusional idiot), here are two more explanations. 1. It’s his vanity. He desperately wants to leave behind a legacy from his presidency, which is why …",
+      "source": "Freethoughtblogs.com",
+      "url": "https://freethoughtblogs.com/pharyngula/2026/12/29/any-country-would-recoil-in-horror-at-the-prospect-of-donald-trump-redecorating/",
+      "time": "2026-12-29T21:48:58",
+      "country": "US",
+      "title_ur": "کوئی بھی ملک ڈونلڈ ٹرمپ کے دوبارہ سجاوٹ کے امکان سے خوفزدہ ہو کر پیچھے ہٹ جائے گا۔",
+      "desc_ur": "اگر آپ اب بھی سوچ رہے ہیں کہ ہم نے کیوبا پر بمباری کیوں کی (جو کہ بے وقوفی ہوگی: سادہ جواب یہ ہے کہ وہ ایک فریب خوردہ بیوقوف ہے)، یہاں دو مزید وضاحتیں ہیں۔ 1. یہ اس کی باطل ہے۔ وہ شدت سے اپنی صدارت سے ایک میراث چھوڑنا چاہتے ہیں، یہی وجہ ہے کہ…"
+    },
+    {
+      "title": "'Are you against it?' CNN anchor grills incoming lawmaker as Trump impeachment in focus",
+      "desc": "Congressman-elect Luke Bronin (D-CT) tried to dodge a question from CNN's Brianna Keilar on Tuesday when the longtime anchor put him on the spot about whether he would vote to impeach President Donald Trump.Keilar spoke to Bronin during a live interview a day…",
+      "source": "Raw Story",
+      "url": "https://www.rawstory.com/trump-impeachment-2678886473/",
+      "time": "2026-12-29T21:48:24",
+      "country": "UK",
+      "title_ur": "'کیا تم اس کے خلاف ہو؟' سی این این کے اینکر نے آنے والے قانون ساز کو ٹرمپ کے مواخذے کے طور پر فوکس کیا۔",
+      "desc_ur": "کانگریس کے منتخب رکن لیوک برونن (D-CT) نے منگل کے روز CNN کی برائنا کیلر سے ایک سوال کو چکما دینے کی کوشش کی جب دیرینہ اینکر نے انہیں موقع پر ہی اس بارے میں کہا کہ آیا وہ صدر ڈونلڈ ٹرمپ کے مواخذے کے لیے ووٹ دیں گے۔ کیلر نے ایک دن ایک لائیو انٹرویو کے دوران برونن سے بات کی…"
+    },
+    {
+      "title": "US and Cuban Diplomats Spar at United Nations Over Airstrikes",
+      "desc": "U.S. representative to the U.N. Mike Waltz told his counterparts that Cuba had stockpiled drone technology that threatened his home state of Florida.",
+      "source": "Military.com",
+      "url": "https://www.military.com/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes",
+      "time": "2026-12-29T21:47:13",
+      "country": "US",
+      "title_ur": "امریکی اور کیوبا کے سفارت کاروں نے فضائی حملوں پر اقوام متحدہ میں حصہ لیا۔",
+      "desc_ur": "اقوام متحدہ میں امریکی نمائندے مائیک والٹز نے اپنے ہم منصبوں کو بتایا کہ کیوبا نے ڈرون ٹیکنالوجی کا ذخیرہ کر رکھا ہے جس سے ان کی آبائی ریاست فلوریڈا کو خطرہ ہے۔"
+    },
+    {
+      "title": "Trump Was Briefed On Israeli Intelligence Asserting A Cuba Drone Threat: Report",
+      "desc": "Members of Trump’s national security team informed him of the Israeli intelligence over the summer of 2025 during a series of Oval Office meetings.",
+      "source": "HuffPost",
+      "url": "https://www.huffpost.com/entry/trump-israel-intelligence-cuba-drone-threat_n_6b342768e4b01dd576d7ec6b",
+      "time": "2026-12-29T21:42:52",
+      "country": "Israel",
+      "title_ur": "ٹرمپ کو اسرائیلی انٹیلی جنس کے بارے میں بریفنگ دی گئی جس میں کیوبا ڈرون کے خطرے کا دعوی کیا گیا: رپورٹ",
+      "desc_ur": "ٹرمپ کی قومی سلامتی ٹیم کے ارکان نے انہیں 2025 کے موسم گرما میں اوول آفس میٹنگز کے دوران اسرائیلی انٹیلی جنس کے بارے میں آگاہ کیا۔"
+    },
+    {
+      "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+      "desc": "By Erin Banco and Gram Slattery Dec 29 (Reuters) - US President Donald Trump received information last year from Israeli intelligence that indicated Iran had delivered drones to Cuba, which could use them to attack the United States, according to three people…",
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/news/politics/articles/exclusive-trump-briefed-israeli-intelligence-213639401.html",
+      "time": "2026-12-29T21:42:00",
+      "country": "Iran",
+      "title_ur": "ذرائع کا کہنا ہے کہ ٹرمپ کو اسرائیلی انٹیلی جنس کے بارے میں بریفنگ دی گئی تھی جس میں کیوبا ڈرون کے خطرے کا دعوی کیا گیا تھا۔",
+      "desc_ur": "ایرن بینکو اور گرام سلیٹری کی طرف سے دسمبر 29 (رائٹرز) - امریکی صدر ڈونلڈ ٹرمپ کو گزشتہ سال اسرائیلی انٹیلی جنس سے معلومات موصول ہوئی تھیں جس میں اشارہ کیا گیا تھا کہ ایران نے کیوبا کو ڈرون فراہم کیے ہیں، جو انہیں امریکہ پر حملہ کرنے کے لیے استعمال کر سکتے ہیں، تین افراد کے مطابق…"
+    },
+    {
+      "title": "The new face of cyber intruders",
+      "desc": "Nextgov/FCW examined 2026’s major cyber incidents that took advantage of familiar security failures. AI fast-tracked many of those exploitations and, in some cases, became an intruder itself.",
+      "source": "Nextgov",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/new-face-cyber-intruders/418016/",
+      "time": "2026-12-29T21:42:00",
+      "country": "International",
+      "title_ur": "سائبر گھسنے والوں کا نیا چہرہ",
+      "desc_ur": "Nextgov/FCW نے 2026 کے بڑے سائبر واقعات کا جائزہ لیا جنہوں نے سیکیورٹی کی جانی پہچانی ناکامیوں کا فائدہ اٹھایا۔ AI نے ان میں سے بہت سے استحصال کو تیزی سے ٹریک کیا اور، بعض صورتوں میں، خود ایک گھسنے والا بن گیا۔"
     }
   ],
-  "pakistan": [],
+  "pakistan": [
+    {
+      "title": "Cuba’s Leading Neuroscientist on the Global Health Impacts of Trump’s Blockade",
+      "desc": "Mitchell Valdés-Sosa says escalating U.S. pressure is disrupting medical supplies, threatening the lives of Cubans, and disrupting groundbreaking collaboration with scientists around the world.",
+      "source": "Progressive.org",
+      "url": "https://progressive.org/latest/cubas-leading-neuroscientist-on-the-global-health-impacts-of-trumps-blockade-escalante-122826/",
+      "time": "2026-12-29T21:24:53",
+      "country": "Pakistan",
+      "title_ur": "ٹرمپ کی ناکہ بندی کے عالمی صحت کے اثرات پر کیوبا کے معروف نیورو سائنسدان",
+      "desc_ur": "مچل والڈیس سوسا کا کہنا ہے کہ امریکی دباؤ میں اضافہ طبی سپلائی میں خلل ڈال رہا ہے، کیوبا کی زندگیوں کو خطرہ لاحق ہے، اور دنیا بھر کے سائنسدانوں کے ساتھ زمینی تعاون کو متاثر کر رہا ہے۔"
+    }
+  ],
   "business": {
     "quote": "The best investment you can make is in yourself.",
     "author": "Warren Buffett",
@@ -162,15 +173,6 @@
     "city": "Lahore",
     "city_ur": "لاہور",
     "forecast": [
-      {
-        "date": "2026-12-30",
-        "day": "بدھ",
-        "high": 15,
-        "low": 6,
-        "condition": "Overcast",
-        "condition_ur": "ابر آلود",
-        "precip": 0
-      },
       {
         "date": "2026-12-31",
         "day": "جمعرات",
@@ -183,7 +185,7 @@
       {
         "date": "2027-01-01",
         "day": "جمعہ",
-        "high": 17,
+        "high": 18,
         "low": 6,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
@@ -192,8 +194,8 @@
       {
         "date": "2027-01-02",
         "day": "ہفتہ",
-        "high": 16,
-        "low": 7,
+        "high": 17,
+        "low": 8,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
         "precip": 2
@@ -201,17 +203,17 @@
       {
         "date": "2027-01-03",
         "day": "اتوار",
-        "high": 18,
-        "low": 8,
-        "condition": "Partly Cloudy",
-        "condition_ur": "جزوی ابر آلود",
+        "high": 19,
+        "low": 9,
+        "condition": "Light Drizzle",
+        "condition_ur": "ہلکی بوندا باندی",
         "precip": 16
       },
       {
         "date": "2027-01-04",
         "day": "پیر",
-        "high": 17,
-        "low": 8,
+        "high": 18,
+        "low": 7,
         "condition": "Foggy",
         "condition_ur": "دھند",
         "precip": 8
@@ -224,12 +226,21 @@
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
         "precip": 0
+      },
+      {
+        "date": "2027-01-06",
+        "day": "بدھ",
+        "high": 19,
+        "low": 8,
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
+        "precip": 2
       }
     ]
   },
   "date": {
-    "gregorian": "Wednesday, 30 December 2026",
-    "hijri": "21 Rajab 1448",
-    "hijri_ur": "21 رَجَب 1448"
+    "gregorian": "Thursday, 31 December 2026",
+    "hijri": "22 Rajab 1448",
+    "hijri_ur": "22 رَجَب 1448"
   }
 }
