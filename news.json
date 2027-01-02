@@ -1,197 +1,177 @@
 {
-  "generated": "2027-01-02T08:01:04Z",
+  "generated": "2027-01-02T15:37:07Z",
   "world": [
     {
-      "title": "False logic and kumbaya",
-      "desc": "The real danger to Israel lies in an infinite capacity for self-delusion, starting with those in charge. Opinion.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/440182",
-      "time": "2027-01-01T08:00:00",
-      "country": "Israel",
-      "title_ur": "جھوٹی منطق اور کمبایہ",
-      "desc_ur": "اسرائیل کے لیے اصل خطرہ خود فریبی کی لامحدود صلاحیت میں ہے، جس کی شروعات ذمہ داروں سے ہوتی ہے۔ رائے۔"
-    },
-    {
-      "title": "Hostile weather slows Kashmir avalanche rescue as toll climbs",
-      "desc": "Avalanche rescue efforts in Kashmir face delays due to hostile weather as the toll rises and dozens more remain missing.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/india-rescue-teams-hostile-weather-kashmir-avalanche-death-toll",
-      "time": "2027-01-01T07:56:31",
-      "country": "Saudi Arabia",
-      "title_ur": "مخالف موسم نے کشمیر میں برفانی تودہ گرنے سے بچاؤ کو سست کر دیا کیونکہ تعداد بڑھ رہی ہے۔",
-      "desc_ur": "کشمیر میں برفانی تودے سے بچاؤ کی کوششوں میں خراب موسم کی وجہ سے تاخیر کا سامنا ہے کیونکہ تعداد میں اضافہ ہو رہا ہے اور درجنوں لاپتہ ہیں۔"
-    },
-    {
-      "title": "Budget FY28 may skip broad tariff overhaul, stick to input duty cuts",
-      "desc": "Budget FY28 to target selective import duty cuts for manufacturing; broad tariff overhaul unlikely amid ongoing FTAs.",
-      "source": "BusinessLine",
-      "url": "https://www.thehindubusinessline.com/economy/budget-fy28-may-skip-broad-tariff-overhaul-stick-to-input-duty-cuts/article71879473.ece",
-      "time": "2027-01-01T07:55:37",
-      "country": "International",
-      "title_ur": "FY28 کا بجٹ وسیع ٹیرف اوور ہال کو چھوڑ سکتا ہے، ان پٹ ڈیوٹی میں کمی پر قائم رہ سکتا ہے",
-      "desc_ur": "بجٹ FY28 مینوفیکچرنگ کے لیے منتخب درآمدی ڈیوٹی میں کٹوتیوں کا ہدف بنائے گا۔ جاری FTAs ​​کے درمیان وسیع ٹیرف کی اوور ہال کا امکان نہیں ہے۔"
-    },
-    {
-      "title": "India's heaviest snowfall in decades claims 65 lives in Kashmir",
-      "desc": "At least 65 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after \"too much snow\" fell.",
-      "source": "ABC News (AU)",
-      "url": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254",
-      "time": "2027-01-01T07:47:51",
-      "country": "India",
-      "title_ur": "بھارت میں دہائیوں میں ہونے والی سب سے زیادہ برف باری نے کشمیر میں 65 افراد کی جان لے لی",
-      "desc_ur": "ہندوستان کے زیر انتظام کشمیر کے ایک دور افتادہ گاؤں میں \"بہت زیادہ برف\" گرنے کے بعد برفانی تودہ گرنے سے کم از کم 65 افراد ہلاک ہو گئے ہیں۔"
-    },
-    {
-      "title": "UAE urges Iran to show diplomatic flexibility",
-      "desc": "United Arab Emirates President Sheikh Mohamed bin Zayed Al Nahyan's diplomatic advisor, Anwar Gargash (pictured), urged Iran on Friday to show greater flexibility regarding its peace conditions.\"The e...",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/3b8dd9532656c9f0",
-      "time": "2027-01-01T07:35:03",
-      "country": "Iran",
-      "title_ur": "متحدہ عرب امارات نے ایران پر زور دیا کہ وہ سفارتی لچک دکھائے۔",
-      "desc_ur": "متحدہ عرب امارات کے صدر شیخ محمد بن زید النہیان کے سفارتی مشیر انور قرقاش (تصویر میں) نے جمعہ کے روز ایران پر زور دیا کہ وہ اپنی امن کی صورتحال کے حوالے سے زیادہ لچک دکھائے۔"
-    },
-    {
-      "title": "The media myth of “Right-wing riots\" in Israel",
-      "desc": "Conservative protests are violence, leftist protests are free speech. Opinion.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/flashes/702234",
-      "time": "2027-01-01T07:34:18",
-      "country": "Israel",
-      "title_ur": "اسرائیل میں \"دائیں بازو کے فسادات\" کا میڈیا افسانہ",
-      "desc_ur": "قدامت پسند احتجاج تشدد ہے، بائیں بازو کے احتجاج آزادی اظہار ہیں۔ رائے۔"
-    },
-    {
-      "title": "MK Eitam says halting enforcement leaves the Negev unprotected",
-      "desc": "MK Itamar Eitam toured the Negev by air with Regavim CEO Meir Deutsch amid fears of planting delays and a freeze on demolitions of illegal structures. Eitam wants Minister Yair Golan called to the Knesset, saying illegal building has resumed even at cleared s…",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/440177",
-      "time": "2027-01-01T07:34:13",
-      "country": "Europe",
-      "title_ur": "MK Eitam کا کہنا ہے کہ نفاذ کو روکنے سے Negev غیر محفوظ ہو جاتا ہے۔",
-      "desc_ur": "MK Itamar Eitam نے Regavim کے CEO Meir Deutsch کے ساتھ ہوائی جہاز کے ذریعے نیگیو کا دورہ کیا، پودے لگانے میں تاخیر اور غیر قانونی تعمیرات کے مسمار ہونے کے خدشات کے درمیان۔ ایٹم چاہتا ہے کہ وزیر یائر گولن کو نیسیٹ میں بلایا جائے، یہ کہتے ہوئے کہ غیر قانونی عمارت کلیئر ہونے پر بھی دوبارہ شروع ہو گئی ہے…"
-    },
-    {
-      "title": "World welcomes 2027 with spectacular fireworks displays",
-      "desc": "Sydney celebrated with its biggest-ever harbour fireworks display.",
-      "source": "TheJournal.ie",
-      "url": "https://www.thejournal.ie/world-welcomes-2027-fireworks-happy-new-year-7272239-Jan2027/",
-      "time": "2027-01-01T07:27:28",
-      "country": "International",
-      "title_ur": "دنیا نے شاندار آتش بازی کے ساتھ 2027 کا استقبال کیا۔",
-      "desc_ur": "سڈنی نے اپنے اب تک کے سب سے بڑے ہاربر آتش بازی کے ساتھ جشن منایا۔"
-    },
-    {
-      "title": "VIDEO: US-Cuba Crisis: What Jimoh Ibrahim said that led to his recall",
-      "desc": "Tinubu recalled Jimoh Ibrahim, Nigeria’s UN envoy, after he condemned the US attack on Cuba. The FG says his remarks were not authorised. See what he said.\n\nRead More: https://punchng.com/video-us-cuba-crisis-what-jimoh-ibrahim-said-that-led-to-his-recall/",
-      "source": "The Punch",
-      "url": "https://punchng.com/video-us-cuba-crisis-what-jimoh-ibrahim-said-that-led-to-his-recall/",
-      "time": "2027-01-01T07:22:47",
+      "title": "JD Vance glaringly missing from Trump's lavish New Year's Eve bash as potential 2028 rival Marco Rubio parties at Mar-a-Lago... and his face says it all in rowdy video.",
+      "desc": "While roughly 700 MAGA loyalists packed the Palm Beach resort to welcome the new year, Vance was conspicuously missing in action.",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16405771/Marco-Rubio-Mar-Lago-NYE-2028-Vance.html",
+      "time": "2027-01-01T15:36:40",
       "country": "US",
-      "title_ur": "ویڈیو: امریکہ-کیوبا بحران: جموہ ابراہیم نے کیا کہا جس کی وجہ سے اسے واپس بلایا گیا",
-      "desc_ur": "ٹینوبو نے کیوبا پر امریکی حملے کی مذمت کے بعد نائجیریا کے اقوام متحدہ کے ایلچی جموہ ابراہیم کو واپس بلا لیا۔ ایف جی کا کہنا ہے کہ ان کے ریمارکس کی اجازت نہیں تھی۔ دیکھیں اس نے کیا کہا۔\n\nمزید پڑھیں: https://punchng.com/video-us-cuba-crisis-what-jimoh-ibrahim-said-that-led-to-his-recall/"
+      "title_ur": "JD Vance Mar-a-Lago میں 2028 کے ممکنہ حریف مارکو روبیو پارٹیوں کے طور پر ٹرمپ کے نئے سال کی شاندار تقریب سے واضح طور پر غائب ہے... اور اس کا چہرہ یہ سب کچھ بدتمیز ویڈیو میں کہتا ہے۔",
+      "desc_ur": "تقریباً 700 MAGA کے وفاداروں نے نئے سال کا استقبال کرنے کے لیے پام بیچ ریزورٹ کو بھرا ہوا تھا، Vance واضح طور پر کارروائی میں غائب تھا۔"
     },
     {
-      "title": "Shomron slams Uvda report, denies Mordechai David was a Shin Bet agent",
-      "desc": "Strategic adviser Amnon Shomron criticized Uvda’s report on right-wing activist Mordechai David and his past ties to the Shin Bet. He accused the program of trying to undermine David’s protest, presenting open conversations as if filmed covertly, and using bi…",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/440176",
-      "time": "2027-01-01T07:13:16",
-      "country": "US",
-      "title_ur": "شمرون نے Uvda رپورٹ پر تنقید کی، موردچائی ڈیوڈ شن بیٹ ایجنٹ کی تردید کی",
-      "desc_ur": "اسٹریٹجک مشیر امنون شمرون نے دائیں بازو کے کارکن مورڈیچائی ڈیوڈ اور شن بیٹ کے ساتھ اس کے ماضی کے تعلقات پر Uvda کی رپورٹ پر تنقید کی۔ اس نے پروگرام پر الزام لگایا کہ وہ ڈیوڈ کے احتجاج کو کمزور کرنے کی کوشش کر رہا ہے، کھلی گفتگو کو اس طرح پیش کر رہا ہے جیسے چھپ کر فلمایا گیا ہو، اور دو…"
-    },
-    {
-      "title": "Eisenkot is carrying on Netanyahu’s settlement project",
-      "desc": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project",
-      "time": "2027-01-01T07:10:41",
-      "country": "Israel",
-      "title_ur": "آئزن کوٹ نیتن یاہو کے سیٹلمنٹ پروجیکٹ کو آگے بڑھا رہا ہے۔",
-      "desc_ur": "اسرائیل کے اتحادی فلسطینیوں کے حوالے سے پالیسی میں تبدیلی کا مطالبہ کیے بغیر قیادت میں تبدیلی کا صلہ دے رہے ہیں۔"
-    },
-    {
-      "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
-      "desc": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump",
-      "time": "2027-01-01T07:06:38",
-      "country": "US",
-      "title_ur": "لاطینی امریکہ کی کیوبا پر ایک ساتھ کھڑے ہونے میں ناکامی نے ٹرمپ کو حوصلہ دیا۔",
-      "desc_ur": "امریکی فوجی مداخلت پسندی کو قبول کرتے ہوئے، لاطینی امریکی حکومتیں اپنی خودمختاری کو خطرے میں ڈال رہی ہیں۔"
-    },
-    {
-      "title": "Cuba detained me over Israel",
-      "desc": "My experience shows what happens when ideology governs the treatment of individuals. Trump should back regime change. Opinion.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/440181",
-      "time": "2027-01-01T07:06:00",
-      "country": "Israel",
-      "title_ur": "کیوبا نے مجھے اسرائیل پر حراست میں لے لیا۔",
-      "desc_ur": "میرا تجربہ بتاتا ہے کہ جب نظریہ افراد کے ساتھ سلوک پر حکومت کرتا ہے تو کیا ہوتا ہے۔ ٹرمپ کو حکومت کی تبدیلی کی حمایت کرنی چاہیے۔ رائے۔"
-    },
-    {
-      "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
-      "desc": "Ali al-Zaidi's efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance",
-      "time": "2027-01-01T07:04:16",
+      "title": "Israeli attacks in Gaza kill 15, including two children - Al Jazeera",
+      "desc": "Israeli attacks in Gaza kill 15, including two childrenAl Jazeera Israeli Strikes Kill 14 People in Gaza, Health Officials SayThe New York Times Israeli strikes in Gaza kill at least 14The Guardian Iran will meet with regional foreign ministers as tensions ri…",
+      "source": "Slashdot.org",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187219364",
+      "time": "2027-01-01T15:33:01",
       "country": "Iran",
-      "title_ur": "تخفیف اسلحہ کے دباؤ کے درمیان اہم شیعہ اتحاد کے ساتھ عراقی وزیر اعظم کی دراڑ گہری ہوتی جا رہی ہے۔",
-      "desc_ur": "علی الزیدی کی ایرانی اثر و رسوخ کو روکنے کی کوششیں ان جماعتوں کے ساتھ تعلقات کشیدہ کر رہی ہیں جنہوں نے ان کی تقرری کی حمایت کی تھی۔"
+      "title_ur": "غزہ میں اسرائیلی حملوں میں دو بچوں سمیت 15 افراد ہلاک - الجزیرہ",
+      "desc_ur": "غزہ میں اسرائیلی حملوں میں دو بچوں سمیت 15 افراد ہلاکالجزیرہ غزہ میں اسرائیلی حملوں میں 14 افراد ہلاک، صحت کے حکام کا کہنا ہے کہ نیویارک ٹائمز غزہ میں اسرائیلی حملوں میں کم از کم 14 ہلاک گارڈین ایران کشیدگی کے باعث علاقائی وزرائے خارجہ سے ملاقات کرے گا۔"
     },
     {
-      "title": "Higher fares and cyber threats: air travel in 2027",
-      "desc": "Without a doubt, 2026 was a challenging year for airlines and passengers. The US-Israeli war with Iran sent jet fuel prices soaring, while technical glitches disrupted travel for tens of thousands of passengers worldwide.",
-      "source": "RTE",
-      "url": "https://www.rte.ie/news/business/2027/0101/1603905-aviation-outlook-2027/",
-      "time": "2027-01-01T07:00:16",
+      "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
+      "desc": "Cuba has been developing a drone program since at least 2019, and has been relying on China and possibly Russia for components and technical support, according to newly declassified intelligence sent by the Trump administration to Congressional intelligence c…",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352",
+      "time": "2027-01-01T15:31:51",
+      "country": "Russia",
+      "title_ur": "ٹرمپ حکام کا کہنا ہے کہ چین، ممکنہ طور پر روس ڈرون کے ذریعے کیوبا کی مدد کر رہے ہیں۔",
+      "desc_ur": "کیوبا کم از کم 2019 سے ایک ڈرون پروگرام تیار کر رہا ہے، اور پرزوں اور تکنیکی مدد کے لیے چین اور ممکنہ طور پر روس پر انحصار کر رہا ہے، ٹرمپ انتظامیہ کی طرف سے کانگریس کی انٹیلی جنس کو بھیجی گئی نئی ڈی کلاسیفائیڈ انٹیلی جنس کے مطابق…"
+    },
+    {
+      "title": "2027 will be the year of the AI backlash",
+      "desc": "A relatively slow week closing out 2026 left room for a lot of people to muse on how artificial intelligence will be less humanity’s big opportunity in 2027 than its biggest challenge. And it’s one that by most accounts we’re unprepared to meet. Wherever you …",
+      "source": "SiliconANGLE News",
+      "url": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/",
+      "time": "2027-01-01T15:30:56",
+      "country": "US",
+      "title_ur": "2027 AI ردعمل کا سال ہوگا۔",
+      "desc_ur": "2026 کو بند کرنے والے ایک نسبتاً سست ہفتہ نے بہت سارے لوگوں کے لیے اس بات پر غور کرنے کی گنجائش چھوڑ دی کہ کس طرح مصنوعی ذہانت 2027 میں انسانیت کے لیے اس کے سب سے بڑے چیلنج سے کم بڑا موقع ہوگا۔ اور یہ وہ ہے جس سے زیادہ تر اکاؤنٹس کے مطابق ہم ملنے کے لیے تیار نہیں ہیں۔ جہاں بھی آپ…"
+    },
+    {
+      "title": "The Deeper Roots of Trump’s Cuban Folly",
+      "desc": "This was much more than just the flailing of a waning president.",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2027/01/01/trump-cuba-deeper-roots-monroe-doctrine/",
+      "time": "2027-01-01T15:24:57",
+      "country": "US",
+      "title_ur": "ٹرمپ کی کیوبا کی حماقت کی گہری جڑیں۔",
+      "desc_ur": "یہ صرف ایک زوال پذیر صدر کے بھڑکنے سے کہیں زیادہ تھا۔"
+    },
+    {
+      "title": "Trump erupts at Iran’s ‘misbehaving’ mullahs — and plays coy about whether he’ll ramp up strikes",
+      "desc": "\"They even used my term 'locked and loaded.' They copied my term,\" a tuxedoed Trump told reporters as he arrived to ring in 2027 at his Mar-a-Lago club.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2027/01/01/us-news/trump-erupts-at-irans-misbehaving-mullahs-and-plays-coy-about-whether-hell-ramp-up-strikes/",
+      "time": "2027-01-01T15:24:18",
       "country": "Iran",
-      "title_ur": "زیادہ کرایہ اور سائبر خطرات: 2027 میں ہوائی سفر",
-      "desc_ur": "بلا شبہ، 2026 ایئر لائنز اور مسافروں کے لیے ایک مشکل سال تھا۔ ایران کے ساتھ امریکہ اسرائیل جنگ نے جیٹ ایندھن کی قیمتوں میں اضافہ کردیا، جبکہ تکنیکی خرابیوں نے دنیا بھر میں دسیوں ہزار مسافروں کے سفر میں خلل ڈالا۔"
+      "title_ur": "ٹرمپ ایران کے 'بدتمیزی' کرنے والے ملاؤں پر بھڑک اٹھے - اور اس بارے میں نرمی کا مظاہرہ کیا کہ آیا وہ حملوں کو تیز کریں گے",
+      "desc_ur": "یہاں تک کہ انہوں نے میری اصطلاح 'لاک اینڈ لوڈڈ' استعمال کی۔ انہوں نے میری اصطلاح کی نقل کی،\" ایک ٹکسڈوڈ ٹرمپ نے نامہ نگاروں کو بتایا جب وہ 2027 میں اپنے مار-اے-لاگو کلب میں گھنٹی بجنے پہنچے تھے۔"
+    },
+    {
+      "title": "Inside The Church That Israeli Settlers Attacked In Palestine",
+      "desc": "The smell of tar and ash hangs in the air to this day at a Church in Taybeh that was recently attacked by Israeli settlers.",
+      "source": "The Daily Caller",
+      "url": "https://dailycaller.com/2027/01/01/church-israeli-settlers-attack/",
+      "time": "2027-01-01T15:24:01",
+      "country": "Israel",
+      "title_ur": "چرچ کے اندر جس پر اسرائیلی آباد کاروں نے فلسطین میں حملہ کیا۔",
+      "desc_ur": "طیبہ کے ایک چرچ جس پر حال ہی میں اسرائیلی آباد کاروں نے حملہ کیا تھا، تارکول اور راکھ کی بو آج تک ہوا میں معلق ہے۔"
+    },
+    {
+      "title": "Woke NYC mayor spent twice as much time talking about Israel as he did subway crime in 2026, as killings including stomping of Jacky Liang horrified city",
+      "desc": "According to an analysis of posts made to his official X account, he passed comment on Israel 1,255 times compared to just 640 mentions of subway crime in 2026.",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16405631/Woke-NYC-mayor-Israel-subway-crime.html",
+      "time": "2027-01-01T15:22:42",
+      "country": "Israel",
+      "title_ur": "ویک NYC کے میئر نے اسرائیل کے بارے میں بات کرنے سے دوگنا وقت گزارا جتنا کہ اس نے 2026 میں سب وے کرائم کیا تھا، جیسا کہ جیکی لیانگ کی سٹمپنگ سمیت ہلاکتوں نے شہر کو خوف زدہ کر دیا تھا۔",
+      "desc_ur": "اس کے آفیشل ایکس اکاؤنٹ پر کی گئی پوسٹس کے تجزیے کے مطابق، اس نے 2026 میں سب وے کرائم کے صرف 640 تذکروں کے مقابلے میں 1,255 بار اسرائیل پر تبصرہ کیا۔"
+    },
+    {
+      "title": "Bettina Trump leads best dressed MAGA WAGs at Mar-a-Lago New Year's Eve party as Lara dazzles in sparkles",
+      "desc": "The Trump women looked stunning as they arrived at the Palm Beach private club's red carpet event on Thursday evening with their respective partners.",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/lifestyle/fashion/article-16405737/bettina-trump-lara-mar-lago-new-years-eve-party-best-dressed.html",
+      "time": "2027-01-01T15:18:30",
+      "country": "US",
+      "title_ur": "مار-اے-لاگو نئے سال کی شام کی پارٹی میں بیٹینا ٹرمپ بہترین لباس پہنے ہوئے MAGA WAGs کی قیادت کر رہی ہیں جب لارا چمک رہی ہے۔",
+      "desc_ur": "جمعرات کی شام پام بیچ پرائیویٹ کلب کے ریڈ کارپٹ ایونٹ میں اپنے متعلقہ پارٹنرز کے ساتھ پہنچنے پر ٹرمپ کی خواتین شاندار نظر آئیں۔"
+    },
+    {
+      "title": "Tens of thousands rally in Istanbul in support of Palestine",
+      "desc": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine",
+      "time": "2027-01-01T15:14:24",
+      "country": "Israel",
+      "title_ur": "استنبول میں ہزاروں افراد نے فلسطین کی حمایت میں ریلی نکالی۔",
+      "desc_ur": "ترکی میں نئے سال کے چوتھے دن کی ریلی غزہ میں اسرائیل کی نسل کشی کی جنگ کے خاتمے کا مطالبہ کرتی ہے۔"
+    },
+    {
+      "title": "What does Trump want from Cuba?",
+      "desc": "There are plenty of precedents for this week’s strikes on Cuba (Libya in 1986, Sudan in 1998). The US has always demanded the freedom to bomb any...",
+      "source": "London Review of Books",
+      "url": "https://www.lrb.co.uk/blog/2027/january/what-does-trump-want-from-cuba",
+      "time": "2027-01-01T15:13:54",
+      "country": "US",
+      "title_ur": "ٹرمپ کیوبا سے کیا چاہتے ہیں؟",
+      "desc_ur": "کیوبا (1986 میں لیبیا، 1998 میں سوڈان) پر اس ہفتے کے حملوں کی بہت سی مثالیں موجود ہیں۔ امریکہ نے ہمیشہ کسی بھی بمباری کی آزادی کا مطالبہ کیا ہے..."
+    },
+    {
+      "title": "Can Eisenkot make Hezbollah obsolete?",
+      "desc": "As Israel strikes Lebanon and Hezbollah refuses to disarm, the prime minister has an opportunity to undermine the group's very rationale for existence",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/opinion/2027-01-01/ty-article-opinion/.premium/can-eisenkot-make-hezbollah-obsolete/000001a2-d1bd-dc56-a5ef-d7bd20380000",
+      "time": "2027-01-01T15:12:37",
+      "country": "Israel",
+      "title_ur": "کیا آئزن کوٹ حزب اللہ کو متروک کر سکتا ہے؟",
+      "desc_ur": "جیسا کہ اسرائیل نے لبنان پر حملہ کیا اور حزب اللہ کو غیر مسلح کرنے سے انکار کر دیا، وزیر اعظم کے پاس اس گروپ کے وجود کے بہت ہی معقول جواز کو کمزور کرنے کا ایک موقع ہے۔"
+    },
+    {
+      "title": "Eisenkot vows 2027 turning point for Israel, warns war is not over",
+      "desc": "In a New Year's message, the prime minister pledged that his government would make decisions based on Israel's long-term interests, not political considerations. He also warned that lies and political spin would intensify in the coming weeks",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2027-01-01/ty-article/.premium/eisenkot-vows-2027-turning-point-for-israel-warns-war-is-not-over/000001a2-d167-d304-a5e7-f9e71c2c0000",
+      "time": "2027-01-01T15:12:29",
+      "country": "Israel",
+      "title_ur": "آئزن کوٹ نے اسرائیل کے لیے 2027 کے اہم موڑ کا عہد کیا، خبردار کیا کہ جنگ ختم نہیں ہوئی۔",
+      "desc_ur": "نئے سال کے پیغام میں وزیراعظم نے عہد کیا کہ ان کی حکومت اسرائیل کے طویل مدتی مفادات کی بنیاد پر فیصلے کرے گی نہ کہ سیاسی مفادات کی بنیاد پر۔ انہوں نے یہ بھی متنبہ کیا کہ آنے والے ہفتوں میں جھوٹ اور سیاسی گھماؤ شدت اختیار کرے گا۔"
+    },
+    {
+      "title": "Dems plan votes to shutter Trump's agenda within 100 hours of taking power: Politico",
+      "desc": "House Democrats plan votes to end the Iran war and roll back President Donald Trump's tariffs within 100 hours of taking power Sunday, Politico reported.Democrats are poised to make Rep. Hakeem Jeffries (D-NY) the first Black House speaker in history on Sunda…",
+      "source": "Raw Story",
+      "url": "https://www.rawstory.com/democrats-congress/",
+      "time": "2027-01-01T15:09:04",
+      "country": "Iran",
+      "title_ur": "ڈیمز نے اقتدار سنبھالنے کے 100 گھنٹوں کے اندر ٹرمپ کے ایجنڈے کو ختم کرنے کے لیے ووٹوں کا منصوبہ بنایا: پولیٹیکو",
+      "desc_ur": "ہاؤس ڈیموکریٹس نے اتوار کو اقتدار سنبھالنے کے 100 گھنٹے کے اندر ایران جنگ کے خاتمے اور صدر ڈونلڈ ٹرمپ کے محصولات واپس لینے کے لیے ووٹنگ کا منصوبہ بنایا، پولیٹیکو نے رپورٹ کیا۔ ڈیموکریٹس نمائندہ حکیم جیفریز (D-NY) کو سنڈا پر تاریخ کا پہلا بلیک ہاؤس اسپیکر بنانے کے لیے تیار ہیں۔"
+    },
+    {
+      "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+      "desc": "Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment",
+      "time": "2027-01-01T14:51:36",
+      "country": "Israel",
+      "title_ur": "ڈاکٹرز ودآؤٹ بارڈرز نے اسرائیل کے یونیسیف بورڈ کی تقرری کا مطالبہ کیا۔",
+      "desc_ur": "ڈاکٹرز ودآؤٹ بارڈرز کی صدر ازابیل ڈیفورنی نے یونیسیف کے ایگزیکٹو بورڈ میں اسرائیل کی تقرری پر تنقید کی ہے۔"
     }
   ],
   "pakistan": [
     {
-      "title": "Wall Street suffered some nasty surprises in 2026: From a recession to oil at $60 a barrel, these are the 2027 shocks analysts want to get ahead of",
-      "desc": "An optimistic investor may hope for a calmer ride next year, but more realistic analysts are already prepping for a shock or two.",
-      "source": "Fortune",
-      "url": "https://fortune.com/2027/01/01/wall-street-2027-surprise-predictions-oil-recession-fed/",
-      "time": "2027-01-01T08:00:00",
+      "title": "Wishlist for all major international teams: What every cricket team will want in 2027",
+      "desc": "From BGT 2027 and the WTC Final to the Ashes and ODI World Cup, here is the complete 2027 wishlist for India, Australia, England, SA, NZ, Pakistan & SL.",
+      "source": "Cricketnews.com",
+      "url": "https://www.cricketnews.com/en/cricket/news/wishlist-international-teams-what-every-cricket-team-want-2027/6732f032930d3865bcb4f1af",
+      "time": "2027-01-01T15:15:26",
       "country": "Pakistan",
-      "title_ur": "وال اسٹریٹ کو 2026 میں کچھ ناگوار حیرت کا سامنا کرنا پڑا: کساد بازاری سے تیل $60 فی بیرل تک، یہ 2027 کے جھٹکے ہیں جو تجزیہ کار آگے حاصل کرنا چاہتے ہیں۔",
-      "desc_ur": "ایک پرامید سرمایہ کار اگلے سال پرسکون سفر کی امید کر سکتا ہے، لیکن زیادہ حقیقت پسند تجزیہ کار پہلے ہی ایک یا دو جھٹکے کی تیاری کر رہے ہیں۔"
+      "title_ur": "تمام بڑی بین الاقوامی ٹیموں کی خواہش کی فہرست: 2027 میں ہر کرکٹ ٹیم کیا چاہے گی۔",
+      "desc_ur": "BGT 2027 اور WTC فائنل سے لے کر ایشز اور ODI ورلڈ کپ تک، یہاں بھارت، آسٹریلیا، انگلینڈ، SA، NZ، پاکستان اور SL کے لیے 2027 کی مکمل خواہش کی فہرست ہے۔"
     },
     {
-      "title": "Iran to welcome six foreign ministers in next few days",
-      "desc": "The Iranian Foreign Ministry's spokesman Esmaeil Baghaei (pictured) announced on Friday that the foreign ministers of Egypt, Pakistan, Qatar, Saudi Arabia, and Turkey will visit Tehran in the next few...",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/5ef443db01ee941e",
-      "time": "2027-01-01T07:04:46",
+      "title": "Economia mondială va înregistra pentru 2026 o creștere mai mare decât cea anticipată, în ciuda unui “șoc petrolier istoric”. De fapt, aceasta a forțat o creștere a eficienței energetice pe toate planurile, nu numai prin investiții în regenerabile, ci și prin optimizarea transportului naval, lungirea trenurilor și chiar reproiectarea componentelor aeronavelor, toate pentru a obține consumuri mai reduse, arată o analiză WSJ.",
+      "desc": "The Wall Street Journal scria, în ultima zi a anului 2026, că “șocul petrolier istoric” din acest an a forțat o creștere a eficienței energetice care, în final, nu numai că a făcut ca economia mondială să nu intre în recesiune, dar chiar este acum proiectată …",
+      "source": "Biziday.ro",
+      "url": "https://www.biziday.ro/380731-2/",
+      "time": "2027-01-01T13:56:52",
       "country": "Pakistan",
-      "title_ur": "ایران آئندہ چند دنوں میں چھ وزرائے خارجہ کا استقبال کرے گا۔",
-      "desc_ur": "ایرانی وزارت خارجہ کے ترجمان اسماعیل بغائی (تصویر میں) نے جمعہ کے روز اعلان کیا کہ مصر، پاکستان، قطر، سعودی عرب اور ترکی کے وزرائے خارجہ آئندہ چند دنوں میں تہران کا دورہ کریں گے۔"
-    },
-    {
-      "title": "Iran confirms six countries will take part in regional summit",
-      "desc": "Iranian Foreign Ministry spokesperson Esmail Baghaei said on Friday that the foreign ministers of Pakistan, Turkey, Egypt, Saudi Arabia, and Qatar are expected to arrive in Tehran for a regional summi...",
-      "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/1e84228ec45b85a7",
-      "time": "2027-01-01T06:18:07",
-      "country": "Pakistan",
-      "title_ur": "ایران نے تصدیق کی ہے کہ علاقائی سربراہی اجلاس میں چھ ممالک شرکت کریں گے۔",
-      "desc_ur": "ایرانی وزارت خارجہ کے ترجمان اسماعیل باغی نے جمعہ کے روز کہا کہ پاکستان، ترکی، مصر، سعودی عرب اور قطر کے وزرائے خارجہ علاقائی سربراہی اجلاس میں شرکت کے لیے تہران پہنچیں گے۔"
-    },
-    {
-      "title": "Zvika Mor pushes bill to limit Israeli concessions in future hostage deals",
-      "desc": "Zvika Mor, whose son Eitan was freed from captivity in Gaza, is advancing a bill that would set limits on what Israel can concede in future hostage deals.",
-      "source": "Israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/flashes/702228",
-      "time": "2027-01-01T06:08:18",
-      "country": "Pakistan",
-      "title_ur": "Zvika Mor مستقبل میں یرغمالیوں کے سودوں میں اسرائیلی مراعات کو محدود کرنے کے لیے بل پیش کرتی ہے۔",
-      "desc_ur": "زویکا مور، جس کے بیٹے ایتان کو غزہ کی قید سے آزاد کیا گیا تھا، ایک بل پیش کر رہی ہے جو اس بات کی حد مقرر کرے گا کہ اسرائیل مستقبل میں یرغمالیوں کے سودے میں کیا مان سکتا ہے۔"
+      "title_ur": "Economia mondială va înregistra pentru 2026 o creștere mai mare decât cea anticipată, în ciuda unui “șoc petrolier istoric”. De fapt, aceasta a forțat o creștere a eficienței energetice pe toate planurile, nu numai prin investiții în regenerabile, ci și prin optimizarea transportului naval, lungirea trenurilor și chiarpronélétérétérétérétérétérétére și A obține consumuri mai reduse, arată o analiză WSJ.",
+      "desc_ur": "The Wall Street Journal scria, în ultima zi a anului 2026, că “șocul petrolier istoric” din acest an a forțat o creștere a eficienței energetice care, în final, nu numai căa a făcut ca inuănăuănăsia ,reconomia. dar chiar este acum proiectată …"
     }
   ],
   "business": {
@@ -208,18 +188,18 @@
         "day": "ہفتہ",
         "high": 16,
         "low": 10,
-        "condition": "Light Drizzle",
-        "condition_ur": "ہلکی بوندا باندی",
-        "precip": 6
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
+        "precip": 8
       },
       {
         "date": "2027-01-03",
         "day": "اتوار",
         "high": 20,
-        "low": 10,
-        "condition": "Partly Cloudy",
-        "condition_ur": "جزوی ابر آلود",
-        "precip": 4
+        "low": 9,
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
+        "precip": 0
       },
       {
         "date": "2027-01-04",
@@ -228,13 +208,13 @@
         "low": 8,
         "condition": "Clear",
         "condition_ur": "صاف",
-        "precip": 2
+        "precip": 0
       },
       {
         "date": "2027-01-05",
         "day": "منگل",
         "high": 18,
-        "low": 8,
+        "low": 7,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
         "precip": 0
@@ -242,7 +222,7 @@
       {
         "date": "2027-01-06",
         "day": "بدھ",
-        "high": 17,
+        "high": 18,
         "low": 10,
         "condition": "Overcast",
         "condition_ur": "ابر آلود",
@@ -252,7 +232,7 @@
         "date": "2027-01-07",
         "day": "جمعرات",
         "high": 18,
-        "low": 9,
+        "low": 10,
         "condition": "Light Drizzle",
         "condition_ur": "ہلکی بوندا باندی",
         "precip": 14
@@ -260,11 +240,11 @@
       {
         "date": "2027-01-08",
         "day": "جمعہ",
-        "high": 20,
+        "high": 17,
         "low": 9,
-        "condition": "Foggy",
-        "condition_ur": "دھند",
-        "precip": 1
+        "condition": "Overcast",
+        "condition_ur": "ابر آلود",
+        "precip": 0
       }
     ]
   },
